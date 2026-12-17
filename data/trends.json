@@ -1,0 +1,221 @@
+{
+ "date": "2026-12-17",
+ "items": [
+  {
+   "query": "bread recall aluminum contamination",
+   "volume": 200000,
+   "increase": 1000,
+   "related": [
+    "bread recall",
+    "dave's killer bread recall",
+    "bread recalled",
+    "natures own bread recall",
+    "aluminum in bread recall",
+    "dave killer bread recalled"
+   ],
+   "category": "Food and Drink",
+   "news": []
+  },
+  {
+   "query": "restaurant chain",
+   "volume": 20000,
+   "increase": 1000,
+   "related": [],
+   "category": "Food and Drink",
+   "news": []
+  },
+  {
+   "query": "chipotle",
+   "volume": 1000,
+   "increase": 100,
+   "related": [
+    "chipotle mexican grill",
+    "chipotle cooking method policy update"
+   ],
+   "category": "Food and Drink",
+   "news": []
+  },
+  {
+   "query": "walmart canned peaches recall",
+   "volume": 5000,
+   "increase": 500,
+   "related": [],
+   "category": "Food and Drink",
+   "news": []
+  },
+  {
+   "query": "drink",
+   "volume": 2000,
+   "increase": 100,
+   "related": [
+    "dunkin new donut"
+   ],
+   "category": "Food and Drink",
+   "news": []
+  },
+  {
+   "query": "fda listeria recall frozen biscuits",
+   "volume": 2000,
+   "increase": 75,
+   "related": [],
+   "category": "Food and Drink",
+   "news": []
+  },
+  {
+   "query": "blue hill at stone barns",
+   "volume": 2000,
+   "increase": 75,
+   "related": [],
+   "category": "Food and Drink",
+   "news": []
+  },
+  {
+   "query": "edible arrangements",
+   "volume": 2000,
+   "increase": 75,
+   "related": [],
+   "category": "Food and Drink",
+   "news": []
+  },
+  {
+   "query": "restaurant",
+   "volume": 1000,
+   "increase": 300,
+   "related": [],
+   "category": "Food and Drink",
+   "news": []
+  },
+  {
+   "query": "allrecipes",
+   "volume": 500,
+   "increase": 75,
+   "related": [],
+   "category": "Food and Drink",
+   "news": []
+  },
+  {
+   "query": "guy fieri",
+   "volume": 200,
+   "increase": 75,
+   "related": [],
+   "category": "Food and Drink",
+   "news": []
+  },
+  {
+   "query": "bobby flay",
+   "volume": 1000,
+   "increase": 200,
+   "related": [],
+   "category": "Food and Drink",
+   "news": []
+  },
+  {
+   "query": "trader joe's new branches 2027",
+   "volume": 1000,
+   "increase": 300,
+   "related": [],
+   "category": "Food and Drink",
+   "news": []
+  },
+  {
+   "query": "in and out burger expansion",
+   "volume": 500,
+   "increase": 200,
+   "related": [],
+   "category": "Food and Drink",
+   "news": []
+  },
+  {
+   "query": "sandusky register",
+   "volume": 200,
+   "increase": 50,
+   "related": [],
+   "category": "Food and Drink",
+   "news": []
+  },
+  {
+   "query": "anthrax",
+   "volume": 20000,
+   "increase": 500,
+   "related": [
+    "hippo meat"
+   ],
+   "category": "Health",
+   "news": []
+  },
+  {
+   "query": "christina applegate",
+   "volume": 20000,
+   "increase": 200,
+   "related": [],
+   "category": "Health",
+   "news": []
+  },
+  {
+   "query": "galleri cancer test",
+   "volume": 20000,
+   "increase": 200,
+   "related": [
+    "galleri",
+    "cancer",
+    "grail stock",
+    "galleri test",
+    "galleri blood test"
+   ],
+   "category": "Health",
+   "news": []
+  },
+  {
+   "query": "erin andrews",
+   "volume": 2000,
+   "increase": 100,
+   "related": [],
+   "category": "Health",
+   "news": []
+  },
+  {
+   "query": "vaccine monitoring",
+   "volume": 5000,
+   "increase": 400,
+   "related": [
+    "robert f. kennedy jr."
+   ],
+   "category": "Health",
+   "news": []
+  },
+  {
+   "query": "top 5 news",
+   "volume": 1000,
+   "increase": 200,
+   "related": [],
+   "category": "Health",
+   "news": []
+  },
+  {
+   "query": "covid test",
+   "volume": 200,
+   "increase": 100,
+   "related": [],
+   "category": "Health",
+   "news": []
+  },
+  {
+   "query": "covid 19 variant perijove",
+   "volume": 500,
+   "increase": 75,
+   "related": [
+    "new covid variant symptoms"
+   ],
+   "category": "Health",
+   "news": []
+  },
+  {
+   "query": "travel vaccine",
+   "volume": 200,
+   "increase": 200,
+   "related": [],
+   "category": "Health",
+   "news": []
+  }
+ ]
+}
