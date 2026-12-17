@@ -39,6 +39,7 @@ export function serializeFrontmatter(data, body) {
 function inline(s, base = '') {
   return esc(s)
     .replace(/\*\*(.+?)\*\*/g, '<strong>$1</strong>')
+    .replace(/(^|[^*\w])\*(?!\s)([^*]+?)\*(?!\w)/g, '$1<em>$2</em>')
     .replace(/\[([^\]]+)\]\((https?:\/\/[^\s)]+|\/[^\s)]*)\)/g, (_, t, u) =>
       u.startsWith('/') ? `<a href="${base}${u}">${t}</a>` : `<a href="${u}" target="_blank" rel="nofollow noopener">${t}</a>`);
 }

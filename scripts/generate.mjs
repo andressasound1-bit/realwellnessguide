@@ -321,7 +321,7 @@ ${relatedBlock(p.category)}`, { temperature: 0.6 });
     trend: { query: p.trend.query, volume: p.trend.volume, source: p.trend.category === 'Daily trends' ? 'Google Trends daily RSS' : `Google Trends — ${p.trend.category}`, ...(p.trend.rise ? { rise: p.trend.rise } : {}), date: today() },
   };
   fs.mkdirSync(POSTS_DIR, { recursive: true });
-  fs.writeFileSync(path.join(POSTS_DIR, `${data.date.slice(0, 10)}-${slug}.md`), serializeFrontmatter(data, body));
+  fs.writeFileSync(path.join(POSTS_DIR, `${data.date.slice(0, 10)}-${slug.slice(0, 40).replace(/-+$/, '')}.md`), serializeFrontmatter(data, body));
   state.trends = [...(state.trends || []), { q: p.trend.query, d: today() }].slice(-300);
   state.topics.push(a.title);
   state.topics = state.topics.slice(-1000); state.photos = state.photos.slice(-2000);
