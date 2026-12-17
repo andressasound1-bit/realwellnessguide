@@ -93,6 +93,7 @@ You write one complete, SEO-optimized article using ONLY the evidence provided. 
  "faq": [{"q": "real question people search", "a": "2-4 sentence answer"}],
  "sources": [indexes of the evidence items you actually used, e.g. 0, 2],
  "photoQuery": "2-4 word stock photo search for a realistic, editorial, non-cliché photo of people or scenes (no text, no pills, no doctors)",
+ "imageAlt": "descriptive alt text for the photo (max 120 chars), naturally including the main keyword",
  "tags": ["3-5 product/topic tags for affiliate matching, e.g. walking shoes, journal, water bottle"]
 }
 Body rules:
@@ -259,6 +260,46 @@ JSON: {"index": n, "why": "one sentence", "category": "slug", "format": "guide" 
   return { trend: c, category: r.category, format: r.format === 'guide' ? 'guide' : 'explainer', topic: c.query, keyword: r.keyword, angle: r.angle, pubmedQuery: r.pubmedQuery, medlineTerm: r.medlineTerm };
 }
 
+// ---------------- SEO check ----------------
+const hasKw = (text, kw) => { const t = norm(text); return [...words(kw)].every(w => t.includes(w)); };
+const firstPara = body => (body.split(/\n\s*\n/).find(x => x.trim() && !/^#/.test(x.trim())) || '');
+function seoProblems(a) {
+  const pr = [];
+  if (!hasKw(a.title, a.keyword)) pr.push(`the H1 title must contain the main keyword "${a.keyword}"`);
+  if (a.title.length > 70) pr.push(`the H1 title has ${a.title.length} characters (max 70)`);
+  if (!a.seoTitle || a.seoTitle.length > 60 || !hasKw(a.seoTitle, a.keyword)) pr.push(`seoTitle must contain the main keyword and have at most 60 characters (now ${(a.seoTitle || '').length})`);
+  if (!a.description || a.description.length < 120 || a.description.length > 160 || !hasKw(a.description, a.keyword)) pr.push(`description must contain the main keyword and have 120-160 characters (now ${(a.description || '').length})`);
+  if (!hasKw(firstPara(a.body), a.keyword)) pr.push('the first paragraph must contain the main keyword naturally');
+  if (!a.body.split('\n').some(l => /^##\s/.test(l) && [...words(a.keyword)].some(w => norm(l).includes(w)))) pr.push('at least one H2 should mention the main topic/keyword');
+  return pr;
+}
+async function seoCheck(a) {
+  for (let t = 1; t <= 2; t++) {
+    const pr = seoProblems(a);
+    if (!pr.length) { console.log('SEO check: OK'); return; }
+    console.log(`SEO check (${t}): fixing — ${pr.join('; ')}`);
+    try {
+      const f = parseJson(await ai(SYSTEM_PLAN, `Fix the SEO of this article without changing its meaning or voice. Problems: ${pr.join('; ')}.
+Main keyword: "${a.keyword}"
+Current title: ${a.title}
+Current seoTitle: ${a.seoTitle}
+Current description: ${a.description}
+Current first paragraph: ${firstPara(a.body)}
+Current H2 headings: ${a.body.split('\n').filter(l => /^##\s/.test(l)).join(' | ')}
+JSON: {"title": "...", "seoTitle": "...", "description": "...", "firstParagraph": "...", "h2Rename": {"old H2 text": "new H2 text"}}`, { temperature: 0.3 }));
+      if (f.title) a.title = f.title;
+      if (f.seoTitle) a.seoTitle = f.seoTitle;
+      if (f.description) a.description = f.description;
+      if (f.firstParagraph) a.body = a.body.replace(firstPara(a.body), f.firstParagraph);
+      for (const [o, n] of Object.entries(f.h2Rename || {})) a.body = a.body.replace(o.replace(/^#+\s*/, ''), n.replace(/^#+\s*/, ''));
+    } catch (e) { console.warn(`SEO fix failed: ${e.message}`); break; }
+  }
+  // Last resort, never publish an over-long title tag.
+  if (a.seoTitle && a.seoTitle.length > 60) a.seoTitle = a.seoTitle.slice(0, 60).replace(/\s+\S*$/, '');
+  const left = seoProblems(a);
+  if (left.length) console.warn(`SEO check: still ${left.length} minor issue(s): ${left.join('; ')}`);
+}
+
 async function main() {
   let p, ev = [];
   for (let tent = 1; tent <= 3; tent++) {
@@ -305,15 +346,19 @@ RELATED ARTICLES on our site (for internal links):
 ${relatedBlock(p.category)}`, { temperature: 0.6 });
   const a = parseJson(raw);
   if (!a.title || !a.body || a.body.split(/\s+/).length < 600) throw new Error('The AI returned an incomplete article.');
+  a.keyword = (a.keyword || p.keyword || p.trend.query).trim();
+  await seoCheck(a);
 
   const okUrls = new Set(ev.map(e => e.url)), okSlugs = new Set(posts.map(x => `/${x.slug}/`));
   const body = a.body.replace(/^#\s+.*\n+/, '').replace(/\[([^\]]+)\]\(([^)\s]+)\)/g, (m, t, u) => (okUrls.has(u) || okSlugs.has(u) ? m : t));
   const idx = [...new Set((a.sources || []).map(Number).filter(i => ev[i]))];
   const sources = (idx.length ? idx : ev.map((_, i) => i)).map(i => ({ title: ev[i].title, url: ev[i].url, publisher: ev[i].publisher }));
 
-  let slug = slugify(a.title);
+  // Short URL focused on the keyword (the trending search).
+  let slug = slugify(a.keyword).slice(0, 60).replace(/-+$/, '') || slugify(a.title);
   if (posts.some(x => x.slug === slug)) slug = `${slug}-${Date.now().toString(36).slice(-4)}`;
   const ph = await photo(a.photoQuery || p.keyword, slug);
+  if (ph && a.imageAlt) ph.alt = String(a.imageAlt).slice(0, 140);
   const data = {
     title: a.title, seoTitle: a.seoTitle || '', slug, date: nowIso(), category: p.category, type: p.format,
     description: a.description, keyword: a.keyword || p.keyword, keywords: a.keywords || [], takeaways: a.takeaways || [],
