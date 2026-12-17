@@ -159,23 +159,43 @@ const TRENDS_FILE = path.join(ROOT, 'data', 'trends.json');
 const TREND_CATS = { 7: 'Health', 5: 'Food and Drink' };
 const today = () => new Date().toISOString().slice(0, 10);
 
+// Wellness themes: each day, Google Trends "rising" searches related to 2 of them (US, last 7 days).
+const THEMES = ['protein', 'walking', 'sleep', 'magnesium', 'creatine', 'fiber', 'stress', 'habits', 'meditation', 'workout',
+  'pilates', 'yoga', 'gut health', 'intermittent fasting', 'coffee', 'tea', 'vitamin d', 'morning routine', 'burnout', 'strength training',
+  'stretching', 'cortisol', 'dopamine', 'mindfulness', 'healthy snacks', 'journaling', 'hydration', 'anxiety', 'breakfast', 'motivation'];
+const serp = async params => {
+  const txt = await get(`https://serpapi.com/search.json?${params}&api_key=${encodeURIComponent(process.env.SERPAPI_KEY)}`, 60000);
+  let j = {};
+  try { j = JSON.parse(txt || '{}'); } catch {}
+  if (j.error) console.warn(`SerpApi: ${j.error}`);
+  return j;
+};
+
 async function serpTrends() {
   const cache = fs.existsSync(TRENDS_FILE) ? JSON.parse(fs.readFileSync(TRENDS_FILE, 'utf8')) : {};
-  if (cache.date === today() && Array.isArray(cache.items)) return cache.items;
-  if (!process.env.SERPAPI_KEY) { console.log('No SERPAPI_KEY: using only the public Google Trends RSS.'); return cache.items || []; }
-  const items = [];
-  for (const [id, name] of Object.entries(TREND_CATS)) {
-    const txt = await get(`https://serpapi.com/search.json?engine=google_trends_trending_now&geo=US&hl=en&hours=48&category_id=${id}&api_key=${encodeURIComponent(process.env.SERPAPI_KEY)}`, 60000);
-    let j = {};
-    try { j = JSON.parse(txt || '{}'); } catch {}
-    if (j.error) console.warn(`SerpApi: ${j.error}`);
-    for (const t of j.trending_searches || []) {
-      items.push({ query: t.query, volume: t.search_volume || 0, increase: t.increase_percentage || 0, related: (t.trend_breakdown || []).slice(0, 6), category: name, news: [] });
+  const fresh = cache.date === today();
+  if (fresh && Array.isArray(cache.items) && Array.isArray(cache.rising)) return [...cache.rising, ...cache.items];
+  if (!process.env.SERPAPI_KEY) { console.log('No SERPAPI_KEY: using only the public Google Trends RSS.'); return [...(cache.rising || []), ...(cache.items || [])]; }
+  let items = fresh ? cache.items || [] : [];
+  if (!fresh) {
+    for (const [id, name] of Object.entries(TREND_CATS)) {
+      const j = await serp(`engine=google_trends_trending_now&geo=US&hl=en&hours=48&category_id=${id}`);
+      for (const t of j.trending_searches || []) items.push({ query: t.query, volume: t.search_volume || 0, increase: t.increase_percentage || 0, related: (t.trend_breakdown || []).slice(0, 6), category: name, news: [] });
     }
   }
-  console.log(`Google Trends (SerpApi): ${items.length} trending health/food searches.`);
-  if (items.length) { fs.mkdirSync(path.dirname(TRENDS_FILE), { recursive: true }); fs.writeFileSync(TRENDS_FILE, JSON.stringify({ date: today(), items }, null, 1)); }
-  return items.length ? items : (cache.items || []);
+  const day = Math.floor(Date.now() / 864e5);
+  const themes = [THEMES[(day * 2) % THEMES.length], THEMES[(day * 2 + 1) % THEMES.length]];
+  const rising = [];
+  for (const th of themes) {
+    const j = await serp(`engine=google_trends&geo=US&hl=en&date=${encodeURIComponent('now 7-d')}&data_type=RELATED_QUERIES&q=${encodeURIComponent(th)}`);
+    for (const t of j.related_queries?.rising || []) {
+      rising.push({ query: t.query, volume: 0, increase: t.extracted_value || 0, rise: t.value, related: [th], category: `Rising searches for "${th}"`, news: [] });
+    }
+  }
+  console.log(`Google Trends (SerpApi): ${items.length} trending health/food searches, ${rising.length} rising searches for ${themes.join(' + ')}.`);
+  fs.mkdirSync(path.dirname(TRENDS_FILE), { recursive: true });
+  fs.writeFileSync(TRENDS_FILE, JSON.stringify({ date: today(), themes, rising, items }, null, 1));
+  return [...rising, ...items];
 }
 
 async function rssTrends() {
@@ -199,7 +219,7 @@ async function trendCandidates() {
     const k = norm(t.query).trim();
     if (!k || seen.has(k) || recent.has(k) || already(t.query)) return false;
     seen.add(k); return true;
-  }).sort((a, b) => b.volume - a.volume).slice(0, 40);
+  }).slice(0, 70);
 }
 
 // Recent research/news that mentions the trend (context + citable source).
@@ -225,10 +245,11 @@ async function plan() {
   if (!cands.length) return null;
   if (NOKEY) { cands.slice(0, 15).forEach(c => console.log(`  · ${c.query} (${c.category}, ~${c.volume} searches)`)); const c = cands[0]; return { trend: c, category: 'nourish', format: 'explainer', topic: c.query, keyword: c.query, angle: '(dry run)', pubmedQuery: [...words(c.query)].join(' AND '), medlineTerm: c.query }; }
   const r = parseJson(await ai(SYSTEM_PLAN, `These searches are trending on Google in the US right now:
-${cands.map((c, i) => `[${i}] "${c.query}" — ${c.category}${c.volume ? `, ~${c.volume}+ searches` : ''}${c.increase ? `, +${c.increase}%` : ''}${c.related.length ? `; related: ${c.related.join(', ')}` : ''}${c.news.length ? `; news: ${c.news.map(n => n.title).join(' | ')}` : ''}`).join('\n')}
+${cands.map((c, i) => `[${i}] "${c.query}" — ${c.category}${c.volume ? `, ~${c.volume}+ searches` : ''}${c.rise ? `, rising ${c.rise}` : c.increase ? `, +${c.increase}%` : ''}${c.related.length ? `; related: ${c.related.join(', ')}` : ''}${c.news.length ? `; news: ${c.news.map(n => n.title).join(' | ')}` : ''}`).join('\n')}
 
 Pick the ONE trending search that best fits our wellness publication and lets us write something genuinely useful and responsible in one of our categories:
 ${CAT_LIST}
+Searches marked "rising" are growing fast on Google Trends around wellness themes and usually fit best; product or brand searches are fine if the article explains the science behind the trend (no sales pitch).
 Good fits: food and nutrition questions, drinks, exercise and fitness trends, sleep, stress, mental wellbeing, habits, viral wellness trends, a celebrity's routine or diet as a hook to explain the science.
 Do NOT pick: specific diseases or outbreaks, drugs or medications, surgery, deaths, crime, politics, product recalls, sports results, anything where the honest article would be medical advice. If none fits, use -1.
 JSON: {"index": n, "why": "one sentence", "category": "slug", "format": "guide" if people want a how-to/answer, else "explainer", "keyword": "the main search keyword, based on the trending query", "angle": "what the article must answer: why it is trending, what the science says, practical takeaways", "pubmedQuery": "PubMed search for reviews (plain terms joined with AND)", "medlineTerm": "1-3 word MedlinePlus health topic"}`, { temperature: 0.3 }));
@@ -297,7 +318,7 @@ ${relatedBlock(p.category)}`, { temperature: 0.6 });
     title: a.title, seoTitle: a.seoTitle || '', slug, date: nowIso(), category: p.category, type: p.format,
     description: a.description, keyword: a.keyword || p.keyword, keywords: a.keywords || [], takeaways: a.takeaways || [],
     faq: (a.faq || []).filter(f => f.q && f.a), sources, tags: a.tags || [], ...(ph ? { photo: ph } : {}),
-    trend: { query: p.trend.query, volume: p.trend.volume, source: p.trend.category === 'Daily trends' ? 'Google Trends daily RSS' : `Google Trends — ${p.trend.category}`, date: today() },
+    trend: { query: p.trend.query, volume: p.trend.volume, source: p.trend.category === 'Daily trends' ? 'Google Trends daily RSS' : `Google Trends — ${p.trend.category}`, ...(p.trend.rise ? { rise: p.trend.rise } : {}), date: today() },
   };
   fs.mkdirSync(POSTS_DIR, { recursive: true });
   fs.writeFileSync(path.join(POSTS_DIR, `${data.date.slice(0, 10)}-${slug}.md`), serializeFrontmatter(data, body));
