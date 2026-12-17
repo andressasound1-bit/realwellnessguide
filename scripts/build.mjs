@@ -196,7 +196,7 @@ function postPage(p) {
 <p class="dek">${esc(p.description)}</p>
 <p class="byline"><span>By the <a href="${url('/about/')}">${esc(config.siteName)} editorial team</a></span><span>${p.updated ? `Updated <time datetime="${p.updated}">${fmtDate(p.updated)}</time>` : `<time datetime="${p.date}">${fmtDate(p.date)}</time>`}</span><span>${readingTime(p.body)} min read</span>${fontes.length ? `<span class="evidence">${icon('check', 14)} ${fontes.length} sources cited</span>` : ''}</p>
 </header>
-${im ? `<figure class="hero-photo"><img src="${url(im)}" width="1200" height="627" alt="${esc(p.photo?.alt || p.title)}" fetchpriority="high"><figcaption>Photo: <a href="${esc(p.photo?.pageUrl || 'https://www.pexels.com')}" target="_blank" rel="noopener nofollow">${esc(p.photo?.by || 'Pexels')}</a> on Pexels</figcaption></figure>` : cp ? `<figure class="hero-photo"><img src="${url(cp)}" width="1200" height="675" alt="" fetchpriority="high"></figure>` : ''}
+${im ? `<figure class="hero-photo"><img src="${url(im)}" width="1200" height="627" alt="${esc(p.photo?.alt || p.title)}" fetchpriority="high"><figcaption>Photo: <a href="${esc(p.photo?.pageUrl || 'https://pixabay.com')}" target="_blank" rel="noopener nofollow">${esc(p.photo?.by || p.photo?.source || 'Pixabay')}</a> on ${esc(p.photo?.source || 'Pexels')}</figcaption></figure>` : cp ? `<figure class="hero-photo"><img src="${url(cp)}" width="1200" height="675" alt="" fetchpriority="high"></figure>` : ''}
 <div class="post-grid"><div class="post-main">
 ${(p.takeaways || []).length ? `<aside class="takeaways"><strong>Key takeaways</strong><ul>${p.takeaways.map(t => `<li>${esc(t)}</li>`).join('')}</ul></aside>` : ''}
 ${tocHtml}

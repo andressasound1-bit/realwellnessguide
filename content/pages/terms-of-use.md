@@ -21,7 +21,7 @@ You may read and share our content for personal, non-commercial purposes. You ma
 
 ## Intellectual property
 
-The text, design, logo and other original materials on this website belong to {{siteName}}, unless otherwise noted. Photographs are used under the license of their respective providers (such as Pexels) and are credited on each page.
+The text, design, logo and other original materials on this website belong to {{siteName}}, unless otherwise noted. Photographs are used under the license of their respective providers (such as Pixabay and Pexels) and are credited on each page.
 
 ## Third-party links, ads and affiliate links
 

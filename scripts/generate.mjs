@@ -114,21 +114,38 @@ function relatedBlock(category) {
 }
 
 // ---------------- photo ----------------
+// Free photos: Pixabay (PIXABAY_API_KEY) first, Pexels (PEXELS_API_KEY) as an alternative.
+// Without a key, a designed cover is drawn instead.
+async function savePhoto(url, slug) {
+  const img = await fetch(url, { signal: AbortSignal.timeout(60000) });
+  if (!img.ok) return false;
+  fs.mkdirSync(FOTOS_DIR, { recursive: true });
+  fs.writeFileSync(path.join(FOTOS_DIR, `${slug}.jpg`), Buffer.from(await img.arrayBuffer()));
+  return true;
+}
+async function pixabay(q, slug) {
+  const r = await fetch(`https://pixabay.com/api/?key=${encodeURIComponent(process.env.PIXABAY_API_KEY)}&q=${encodeURIComponent(q)}&image_type=photo&orientation=horizontal&safesearch=true&min_width=1200&per_page=30&order=popular`, { signal: AbortSignal.timeout(30000) });
+  if (!r.ok) { console.warn(`Pixabay HTTP ${r.status}`); return null; }
+  const ph = ((await r.json()).hits || []).find(p => !state.photos.includes(`pb${p.id}`) && p.imageWidth > p.imageHeight * 1.2);
+  if (!ph || !(await savePhoto(ph.largeImageURL, slug))) return null;
+  state.photos.push(`pb${ph.id}`);
+  return { by: ph.user, pageUrl: ph.pageURL, alt: (ph.tags || '').split(',').slice(0, 3).join(',').trim(), source: 'Pixabay' };
+}
+async function pexels(q, slug) {
+  const r = await fetch(`https://api.pexels.com/v1/search?orientation=landscape&size=large&per_page=20&query=${encodeURIComponent(q)}`, { headers: { Authorization: process.env.PEXELS_API_KEY }, signal: AbortSignal.timeout(30000) });
+  if (!r.ok) { console.warn(`Pexels HTTP ${r.status}`); return null; }
+  const ph = ((await r.json()).photos || []).find(p => !state.photos.includes(p.id));
+  if (!ph || !(await savePhoto(ph.src.landscape, slug))) return null;
+  state.photos.push(ph.id);
+  return { by: ph.photographer, pageUrl: ph.url, alt: ph.alt || '', source: 'Pexels' };
+}
 async function photo(query, slug) {
-  if (!process.env.PEXELS_API_KEY) { console.log('No PEXELS_API_KEY: a designed cover will be used.'); return null; }
-  for (const q of [query, query.split(' ').slice(0, 2).join(' '), 'healthy lifestyle']) {
-    try {
-      const r = await fetch(`https://api.pexels.com/v1/search?orientation=landscape&size=large&per_page=20&query=${encodeURIComponent(q)}`, { headers: { Authorization: process.env.PEXELS_API_KEY }, signal: AbortSignal.timeout(30000) });
-      if (!r.ok) { console.warn(`Pexels HTTP ${r.status}`); continue; }
-      const ph = ((await r.json()).photos || []).find(p => !state.photos.includes(p.id));
-      if (!ph) continue;
-      const img = await fetch(ph.src.landscape, { signal: AbortSignal.timeout(60000) });
-      if (!img.ok) continue;
-      fs.mkdirSync(FOTOS_DIR, { recursive: true });
-      fs.writeFileSync(path.join(FOTOS_DIR, `${slug}.jpg`), Buffer.from(await img.arrayBuffer()));
-      state.photos.push(ph.id);
-      return { by: ph.photographer, pageUrl: ph.url, alt: ph.alt || '' };
-    } catch (e) { console.warn(`Pexels: ${e.message}`); }
+  const fontes = [process.env.PIXABAY_API_KEY && pixabay, process.env.PEXELS_API_KEY && pexels].filter(Boolean);
+  if (!fontes.length) { console.log('No photo key (PIXABAY_API_KEY or PEXELS_API_KEY): a designed cover will be used.'); return null; }
+  for (const f of fontes) {
+    for (const q of [query, query.split(' ').slice(0, 2).join(' '), 'healthy lifestyle']) {
+      try { const r = await f(q, slug); if (r) return r; } catch (e) { console.warn(`Photo: ${e.message}`); }
+    }
   }
   return null;
 }
