@@ -23,8 +23,14 @@ const posts = readPosts();
 const norm = s => String(s).toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g, '').replace(/[^a-z0-9 ]/g, ' ');
 const STOP = new Set('the a an of to and in on for is are do does what how why your you it with can that this vs really'.split(' '));
 const words = s => new Set(norm(s).split(/\s+/).filter(w => w.length > 2 && !STOP.has(w)));
-function similar(a, b) { const A = words(a), B = words(b); if (!A.size || !B.size) return 0; let n = 0; for (const w of A) if (B.has(w)) n++; return n / Math.min(A.size, B.size); }
-const already = t => posts.some(p => similar(p.title, t) >= 0.6 || similar(p.trend?.query || "", t) >= 0.8);
+// Topic words for repeat detection: singular form, generic filler removed ("casseroles" = "casserole").
+const FILLER = new Set('best easy ideas idea recipe recipes healthy tips guide simple quick good benefits benefit near 2025 2026 2027 art made way ways'.split(' '));
+const stem = w => w.length > 4 && w.endsWith('ies') ? w.slice(0, -3) + 'y' : w.length > 4 && /(ches|shes|sses|xes)$/.test(w) ? w.slice(0, -2) : w.length > 3 && w.endsWith('s') && !w.endsWith('ss') ? w.slice(0, -1) : w;
+const tWords = s => new Set([...words(s)].map(stem).filter(w => !FILLER.has(w)));
+function similar(a, b) { const A = tWords(a), B = tWords(b); if (!A.size || !B.size) return 0; let n = 0; for (const w of A) if (B.has(w)) n++; return n / Math.max(2, Math.min(A.size, B.size)); }
+// A trend is a repeat if it is about the same subject as any published post (title, keyword or the trend it came from).
+const sameAs = t => posts.find(p => similar(p.title, t) >= 0.6 || similar(p.keyword || '', t) >= 0.67 || similar(p.trend?.query || '', t) >= 0.67);
+const already = t => !!sameAs(t);
 const strip = s => String(s || '').replace(/<!\[CDATA\[|\]\]>/g, '').replace(/&lt;/g, '<').replace(/&gt;/g, '>').replace(/<[^>]+>/g, ' ').replace(/&quot;/g, '"').replace(/&#39;|&#039;|&apos;/g, "'").replace(/&amp;/g, '&').replace(/\s+/g, ' ').trim();
 async function get(url, ms = 25000) {
   try { const r = await fetch(url, { headers: UA, signal: AbortSignal.timeout(ms), redirect: 'follow' }); return r.ok ? await r.text() : ''; } catch { return ''; }
@@ -240,13 +246,16 @@ async function trendNews(trend) {
 }
 
 // ---------------- main ----------------
-async function plan() {
+async function plan(tries = 0) {
   const cands = await trendCandidates();
   console.log(`${cands.length} trending search(es) to evaluate.`);
   if (!cands.length) return null;
   if (NOKEY) { cands.slice(0, 15).forEach(c => console.log(`  · ${c.query} (${c.category}, ~${c.volume} searches)`)); const c = cands[0]; return { trend: c, category: 'nourish', format: 'explainer', topic: c.query, keyword: c.query, angle: '(dry run)', pubmedQuery: [...words(c.query)].join(' AND '), medlineTerm: c.query }; }
   const r = parseJson(await ai(SYSTEM_PLAN, `These searches are trending on Google in the US right now:
 ${cands.map((c, i) => `[${i}] "${c.query}" — ${c.category}${c.volume ? `, ~${c.volume}+ searches` : ''}${c.rise ? `, rising ${c.rise}` : c.increase ? `, +${c.increase}%` : ''}${c.related.length ? `; related: ${c.related.join(', ')}` : ''}${c.news.length ? `; news: ${c.news.map(n => n.title).join(' | ')}` : ''}`).join('\n')}
+
+Already published on the site (do NOT pick a search about the same subject as any of these, even if worded differently, plural/singular, or a variation of the same dish, exercise or habit):
+${posts.slice(-60).map(p => `- ${p.title} (keyword: ${p.keyword || p.trend?.query || ''})`).join('\n') || '- (nothing yet)'}
 
 Pick the ONE trending search that best fits our wellness publication and lets us write something genuinely useful and responsible in one of our categories:
 ${CAT_LIST}
@@ -256,6 +265,12 @@ Do NOT pick: specific diseases or outbreaks, drugs or medications, surgery, deat
 JSON: {"index": n, "why": "one sentence", "category": "slug", "format": "guide" if people want a how-to/answer, else "explainer", "keyword": "the main search keyword, based on the trending query", "angle": "what the article must answer: why it is trending, what the science says, practical takeaways", "pubmedQuery": "PubMed search for reviews (plain terms joined with AND)", "medlineTerm": "1-3 word MedlinePlus health topic"}`, { temperature: 0.3 }));
   const c = cands[r.index];
   if (!c || !CATS.includes(r.category)) { console.log(`No trending search fits the site right now${r.why ? `: ${r.why}` : ''}.`); return null; }
+  const dup = sameAs(c.query) || sameAs(r.keyword || '');
+  if (dup) {
+    console.log(`"${c.query}" repeats the subject of "${dup.title}"; skipping it.`);
+    state.trends = [...(state.trends || []), { q: c.query, d: today() }].slice(-300);
+    return tries < 3 ? plan(tries + 1) : null;
+  }
   console.log(`Chosen trend: "${c.query}" — ${r.why}`);
   return { trend: c, category: r.category, format: r.format === 'guide' ? 'guide' : 'explainer', topic: c.query, keyword: r.keyword, angle: r.angle, pubmedQuery: r.pubmedQuery, medlineTerm: r.medlineTerm };
 }
