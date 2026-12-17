@@ -83,8 +83,10 @@ ${config.googleVerification ? `<meta name="google-site-verification" content="${
 <meta property="og:image:width" content="${img.w}">
 <meta property="og:image:height" content="${img.h}">
 <meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="${url('/favicon.ico')}" sizes="48x48">
 <link rel="icon" href="${url('/favicon.svg')}" type="image/svg+xml">
-<link rel="apple-touch-icon" href="${url('/logo.png')}">
+<link rel="icon" href="${url('/icon-192.png')}" type="image/png" sizes="192x192">
+<link rel="apple-touch-icon" href="${url('/apple-touch-icon.png')}">
 <link rel="alternate" type="application/rss+xml" title="${esc(config.siteName)}" href="${url('/rss.xml')}">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600&family=Inter:wght@400;500;600&display=swap">
