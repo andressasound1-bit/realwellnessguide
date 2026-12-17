@@ -1,5 +1,374 @@
 {
  "date": "2026-12-17",
+ "themes": [
+  "breakfast",
+  "motivation"
+ ],
+ "rising": [
+  {
+   "query": "christmas morning breakfast casserole",
+   "volume": 0,
+   "increase": 190,
+   "rise": "+190%",
+   "related": [
+    "breakfast"
+   ],
+   "category": "Rising searches for \"breakfast\"",
+   "news": []
+  },
+  {
+   "query": "christmas morning breakfast ideas",
+   "volume": 0,
+   "increase": 170,
+   "rise": "+170%",
+   "related": [
+    "breakfast"
+   ],
+   "category": "Rising searches for \"breakfast\"",
+   "news": []
+  },
+  {
+   "query": "christmas breakfast casserole",
+   "volume": 0,
+   "increase": 130,
+   "rise": "+130%",
+   "related": [
+    "breakfast"
+   ],
+   "category": "Rising searches for \"breakfast\"",
+   "news": []
+  },
+  {
+   "query": "christmas morning breakfast",
+   "volume": 0,
+   "increase": 120,
+   "rise": "+120%",
+   "related": [
+    "breakfast"
+   ],
+   "category": "Rising searches for \"breakfast\"",
+   "news": []
+  },
+  {
+   "query": "wendys breakfast ending",
+   "volume": 0,
+   "increase": 110,
+   "rise": "+110%",
+   "related": [
+    "breakfast"
+   ],
+   "category": "Rising searches for \"breakfast\"",
+   "news": []
+  },
+  {
+   "query": "make ahead breakfast casserole",
+   "volume": 0,
+   "increase": 100,
+   "rise": "+100%",
+   "related": [
+    "breakfast"
+   ],
+   "category": "Rising searches for \"breakfast\"",
+   "news": []
+  },
+  {
+   "query": "christmas breakfast ideas",
+   "volume": 0,
+   "increase": 90,
+   "rise": "+90%",
+   "related": [
+    "breakfast"
+   ],
+   "category": "Rising searches for \"breakfast\"",
+   "news": []
+  },
+  {
+   "query": "french toast casserole",
+   "volume": 0,
+   "increase": 90,
+   "rise": "+90%",
+   "related": [
+    "breakfast"
+   ],
+   "category": "Rising searches for \"breakfast\"",
+   "news": []
+  },
+  {
+   "query": "breakfast casseroles",
+   "volume": 0,
+   "increase": 80,
+   "rise": "+80%",
+   "related": [
+    "breakfast"
+   ],
+   "category": "Rising searches for \"breakfast\"",
+   "news": []
+  },
+  {
+   "query": "croissant breakfast casserole",
+   "volume": 0,
+   "increase": 70,
+   "rise": "+70%",
+   "related": [
+    "breakfast"
+   ],
+   "category": "Rising searches for \"breakfast\"",
+   "news": []
+  },
+  {
+   "query": "best breakfast casserole recipe",
+   "volume": 0,
+   "increase": 70,
+   "rise": "+70%",
+   "related": [
+    "breakfast"
+   ],
+   "category": "Rising searches for \"breakfast\"",
+   "news": []
+  },
+  {
+   "query": "best breakfast casserole",
+   "volume": 0,
+   "increase": 70,
+   "rise": "+70%",
+   "related": [
+    "breakfast"
+   ],
+   "category": "Rising searches for \"breakfast\"",
+   "news": []
+  },
+  {
+   "query": "hashbrown casserole",
+   "volume": 0,
+   "increase": 70,
+   "rise": "+70%",
+   "related": [
+    "breakfast"
+   ],
+   "category": "Rising searches for \"breakfast\"",
+   "news": []
+  },
+  {
+   "query": "hashbrown breakfast casserole",
+   "volume": 0,
+   "increase": 70,
+   "rise": "+70%",
+   "related": [
+    "breakfast"
+   ],
+   "category": "Rising searches for \"breakfast\"",
+   "news": []
+  },
+  {
+   "query": "breakfast casserole",
+   "volume": 0,
+   "increase": 60,
+   "rise": "+60%",
+   "related": [
+    "breakfast"
+   ],
+   "category": "Rising searches for \"breakfast\"",
+   "news": []
+  },
+  {
+   "query": "crockpot breakfast casserole",
+   "volume": 0,
+   "increase": 60,
+   "rise": "+60%",
+   "related": [
+    "breakfast"
+   ],
+   "category": "Rising searches for \"breakfast\"",
+   "news": []
+  },
+  {
+   "query": "breakfast casserole recipes",
+   "volume": 0,
+   "increase": 60,
+   "rise": "+60%",
+   "related": [
+    "breakfast"
+   ],
+   "category": "Rising searches for \"breakfast\"",
+   "news": []
+  },
+  {
+   "query": "breakfast casserole recipe",
+   "volume": 0,
+   "increase": 60,
+   "rise": "+60%",
+   "related": [
+    "breakfast"
+   ],
+   "category": "Rising searches for \"breakfast\"",
+   "news": []
+  },
+  {
+   "query": "cheap breakfast near me",
+   "volume": 0,
+   "increase": 50,
+   "rise": "+50%",
+   "related": [
+    "breakfast"
+   ],
+   "category": "Rising searches for \"breakfast\"",
+   "news": []
+  },
+  {
+   "query": "sausage breakfast casserole",
+   "volume": 0,
+   "increase": 50,
+   "rise": "+50%",
+   "related": [
+    "breakfast"
+   ],
+   "category": "Rising searches for \"breakfast\"",
+   "news": []
+  },
+  {
+   "query": "breakfast casserole with hash browns",
+   "volume": 0,
+   "increase": 50,
+   "rise": "+50%",
+   "related": [
+    "breakfast"
+   ],
+   "category": "Rising searches for \"breakfast\"",
+   "news": []
+  },
+  {
+   "query": "easy breakfast casserole",
+   "volume": 0,
+   "increase": 40,
+   "rise": "+40%",
+   "related": [
+    "breakfast"
+   ],
+   "category": "Rising searches for \"breakfast\"",
+   "news": []
+  },
+  {
+   "query": "locker room motivation snl youtube",
+   "volume": 0,
+   "increase": 600,
+   "rise": "+600%",
+   "related": [
+    "motivation"
+   ],
+   "category": "Rising searches for \"motivation\"",
+   "news": []
+  },
+  {
+   "query": "inference definition",
+   "volume": 0,
+   "increase": 250,
+   "rise": "+250%",
+   "related": [
+    "motivation"
+   ],
+   "category": "Rising searches for \"motivation\"",
+   "news": []
+  },
+  {
+   "query": "dramatic irony",
+   "volume": 0,
+   "increase": 250,
+   "rise": "+250%",
+   "related": [
+    "motivation"
+   ],
+   "category": "Rising searches for \"motivation\"",
+   "news": []
+  },
+  {
+   "query": "how do you spell motivation",
+   "volume": 0,
+   "increase": 200,
+   "rise": "+200%",
+   "related": [
+    "motivation"
+   ],
+   "category": "Rising searches for \"motivation\"",
+   "news": []
+  },
+  {
+   "query": "dramatic irony definition",
+   "volume": 0,
+   "increase": 180,
+   "rise": "+180%",
+   "related": [
+    "motivation"
+   ],
+   "category": "Rising searches for \"motivation\"",
+   "news": []
+  },
+  {
+   "query": "bodybuilding motivation videos",
+   "volume": 0,
+   "increase": 110,
+   "rise": "+110%",
+   "related": [
+    "motivation"
+   ],
+   "category": "Rising searches for \"motivation\"",
+   "news": []
+  },
+  {
+   "query": "jeezy thug motivation 101",
+   "volume": 0,
+   "increase": 110,
+   "rise": "+110%",
+   "related": [
+    "motivation"
+   ],
+   "category": "Rising searches for \"motivation\"",
+   "news": []
+  },
+  {
+   "query": "characterization",
+   "volume": 0,
+   "increase": 100,
+   "rise": "+100%",
+   "related": [
+    "motivation"
+   ],
+   "category": "Rising searches for \"motivation\"",
+   "news": []
+  },
+  {
+   "query": "character motivation definition",
+   "volume": 0,
+   "increase": 80,
+   "rise": "+80%",
+   "related": [
+    "motivation"
+   ],
+   "category": "Rising searches for \"motivation\"",
+   "news": []
+  },
+  {
+   "query": "quote of the day for work",
+   "volume": 0,
+   "increase": 60,
+   "rise": "+60%",
+   "related": [
+    "motivation"
+   ],
+   "category": "Rising searches for \"motivation\"",
+   "news": []
+  },
+  {
+   "query": "hypnosis motivation institute",
+   "volume": 0,
+   "increase": 60,
+   "rise": "+60%",
+   "related": [
+    "motivation"
+   ],
+   "category": "Rising searches for \"motivation\"",
+   "news": []
+  }
+ ],
  "items": [
   {
    "query": "bread recall aluminum contamination",
