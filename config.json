@@ -1,0 +1,29 @@
+{
+  "siteName": "Real Wellness Guide",
+  "tagline": "Small changes. Real progress.",
+  "description": "Science-based, realistic guidance on movement, mind, habits, nutrition and personal progress. Build habits that actually fit your life.",
+  "siteUrl": "https://andressasound1-bit.github.io/realwellnessguide",
+  "contactEmail": "ammantrowrite@gmail.com",
+  "googleVerification": "",
+  "adsenseClient": "",
+  "adSlots": { "top": "", "inArticle": "", "endArticle": "", "sidebar": "", "list": "" },
+  "categories": [
+    { "slug": "move", "name": "Move", "color": "#5f8a6b", "short": "Movement that fits your real life", "description": "Walking, exercise, mobility, recovery and building an active routine you can actually keep." },
+    { "slug": "mind", "name": "Mind", "color": "#6b7fa3", "short": "Understand your thoughts and emotions", "description": "Self-awareness, everyday stress, overthinking, journaling, emotions and psychological flexibility." },
+    { "slug": "habits", "name": "Habits", "color": "#b07d4f", "short": "Consistency over perfection", "description": "How habits form and break, sustainable routines, starting again and the small changes that compound." },
+    { "slug": "nourish", "name": "Nourish", "color": "#8a9a4f", "short": "Everyday nutrition, without the noise", "description": "Balanced eating, hydration, nutrients, teas and the science behind everyday food choices." },
+    { "slug": "progress", "name": "Progress", "color": "#9a6b8a", "short": "Track growth you can sustain", "description": "Goals you can maintain, tracking personal growth, small wins and why progress is not linear." }
+  ],
+  "postsPerPage": 18,
+  "ai": { "geminiModel": "gemini-flash-latest" },
+  "trendSources": [
+    { "name": "ScienceDaily", "url": "https://www.sciencedaily.com/rss/health_medicine/fitness.xml" },
+    { "name": "ScienceDaily", "url": "https://www.sciencedaily.com/rss/health_medicine/nutrition.xml" },
+    { "name": "ScienceDaily", "url": "https://www.sciencedaily.com/rss/mind_brain/psychology.xml" },
+    { "name": "ScienceDaily", "url": "https://www.sciencedaily.com/rss/mind_brain.xml" },
+    { "name": "ScienceDaily", "url": "https://www.sciencedaily.com/rss/health_medicine.xml" },
+    { "name": "The Guardian", "url": "https://www.theguardian.com/lifeandstyle/health-and-wellbeing/rss" },
+    { "name": "BBC News", "url": "https://feeds.bbci.co.uk/news/health/rss.xml" }
+  ],
+  "affiliates": []
+}

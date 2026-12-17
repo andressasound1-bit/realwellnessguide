@@ -1,0 +1,62 @@
+name: Publish
+
+on:
+  schedule:
+    # 4 articles a day, US Eastern time: ~7:30am, 11:30am, 3:30pm, 7:30pm (cron is UTC)
+    - cron: '30 12,16,20 * * *'
+    - cron: '30 0 * * *'
+  workflow_dispatch:
+  push:
+    branches: [main]
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: publish
+  cancel-in-progress: false
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-node@v5
+        with:
+          node-version: 22
+
+      - name: Write article from a Google Trends topic
+        if: github.event_name != 'push'
+        continue-on-error: true
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          PEXELS_API_KEY: ${{ secrets.PEXELS_API_KEY }}
+          SERPAPI_KEY: ${{ secrets.SERPAPI_KEY }}
+        run: node scripts/generate.mjs
+
+      - name: Designed cover (only when there is no photo)
+        if: github.event_name != 'push'
+        continue-on-error: true
+        run: node scripts/capas.mjs
+
+      - name: Save article to the repository
+        if: github.event_name != 'push'
+        run: |
+          git config user.name "wellness-bot"
+          git config user.email "wellness-bot@users.noreply.github.com"
+          git add content data
+          git diff --cached --quiet || git commit -m "New article" && git push
+
+      - name: Build site
+        run: node scripts/build.mjs
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: dist
+      - id: deploy
+        uses: actions/deploy-pages@v4

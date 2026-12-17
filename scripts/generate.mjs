@@ -1,0 +1,295 @@
+// Writes one new article per run, ALWAYS based on a search that is trending on Google Trends (US).
+// Evidence comes from real sources fetched here (MedlinePlus, PubMed, news about the trend);
+// the AI may only cite sources from that list. If no trending search fits the site, nothing is published.
+//   node scripts/generate.mjs        -> writes an article
+//   node scripts/generate.mjs --dry  -> only shows what it would pick
+import fs from 'node:fs';
+import path from 'node:path';
+import { ROOT, config, slugify, serializeFrontmatter, readPosts } from './lib.mjs';
+import { askAI, parseJson } from './ia.mjs';
+
+const DRY = process.argv.includes('--dry');
+const STATE_FILE = path.join(ROOT, 'data', 'state.json');
+const POSTS_DIR = path.join(ROOT, 'content', 'posts');
+const FOTOS_DIR = path.join(ROOT, 'content', 'fotos');
+const UA = { 'user-agent': 'Mozilla/5.0 (compatible; RealWellnessGuideBot/1.0)' };
+const CATS = config.categories.map(c => c.slug);
+
+const state = fs.existsSync(STATE_FILE) ? JSON.parse(fs.readFileSync(STATE_FILE, 'utf8')) : {};
+state.used ||= []; state.topics ||= []; state.photos ||= [];
+const posts = readPosts();
+
+// ---------------- helpers ----------------
+const norm = s => String(s).toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g, '').replace(/[^a-z0-9 ]/g, ' ');
+const STOP = new Set('the a an of to and in on for is are do does what how why your you it with can that this vs really'.split(' '));
+const words = s => new Set(norm(s).split(/\s+/).filter(w => w.length > 2 && !STOP.has(w)));
+function similar(a, b) { const A = words(a), B = words(b); if (!A.size || !B.size) return 0; let n = 0; for (const w of A) if (B.has(w)) n++; return n / Math.min(A.size, B.size); }
+const already = t => posts.some(p => similar(p.title, t) >= 0.6 || similar(p.trend?.query || "", t) >= 0.8);
+const strip = s => String(s || '').replace(/<!\[CDATA\[|\]\]>/g, '').replace(/&lt;/g, '<').replace(/&gt;/g, '>').replace(/<[^>]+>/g, ' ').replace(/&quot;/g, '"').replace(/&#39;|&#039;|&apos;/g, "'").replace(/&amp;/g, '&').replace(/\s+/g, ' ').trim();
+async function get(url, ms = 25000) {
+  try { const r = await fetch(url, { headers: UA, signal: AbortSignal.timeout(ms), redirect: 'follow' }); return r.ok ? await r.text() : ''; } catch { return ''; }
+}
+// Without a key (local --dry test), plan with simple rules instead of the AI.
+const NOKEY = !process.env.GEMINI_API_KEY;
+const ai = async (sys, user, o) => NOKEY ? '{}' : askAI(sys, user, o);
+const nowIso = () => new Date().toISOString().replace(/\.\d+Z$/, 'Z');
+
+// ---------------- evidence ----------------
+async function medline(term) {
+  const xml = await get(`https://wsearch.nlm.nih.gov/ws/query?db=healthTopics&retmax=2&term=${encodeURIComponent(term)}`);
+  return [...xml.matchAll(/<document rank="\d+" url="([^"]+)">([\s\S]*?)<\/document>/g)].slice(0, 1).map(m => ({
+    title: strip((m[2].match(/<content name="title">([\s\S]*?)<\/content>/) || [])[1]) + ' (MedlinePlus)',
+    url: m[1], publisher: 'MedlinePlus, U.S. National Library of Medicine',
+    text: strip((m[2].match(/<content name="FullSummary">([\s\S]*?)<\/content>/) || [])[1]).slice(0, 1800),
+  })).filter(s => s.text);
+}
+async function pubmed(query, n = 4) {
+  const E = 'https://eutils.ncbi.nlm.nih.gov/entrez/eutils';
+  const search = async q => JSON.parse((await get(`${E}/esearch.fcgi?db=pubmed&retmode=json&sort=relevance&retmax=${n}&term=${encodeURIComponent(q)}`)) || '{}').esearchresult?.idlist || [];
+  let ids = await search(`(${query}) AND (systematic review[pt] OR meta-analysis[pt] OR review[pt]) AND hasabstract AND 2014:2026[dp]`);
+  if (ids.length < 2) ids = [...new Set([...ids, ...(await search(`(${query}) AND hasabstract AND 2014:2026[dp]`))])].slice(0, n);
+  if (!ids.length) return [];
+  const xml = await get(`${E}/efetch.fcgi?db=pubmed&retmode=xml&id=${ids.join(',')}`);
+  return [...xml.matchAll(/<PubmedArticle>([\s\S]*?)<\/PubmedArticle>/g)].map(m => {
+    const a = m[1], pmid = (a.match(/<PMID[^>]*>(\d+)<\/PMID>/) || [])[1];
+    const journal = strip((a.match(/<ISOAbbreviation>([\s\S]*?)<\/ISOAbbreviation>/) || a.match(/<Title>([\s\S]*?)<\/Title>/) || [])[1]);
+    const year = (a.match(/<PubDate>[\s\S]*?<Year>(\d{4})/) || [])[1] || '';
+    return {
+      title: strip((a.match(/<ArticleTitle>([\s\S]*?)<\/ArticleTitle>/) || [])[1]), url: `https://pubmed.ncbi.nlm.nih.gov/${pmid}/`,
+      publisher: [journal, year].filter(Boolean).join(', '),
+      text: strip([...a.matchAll(/<AbstractText[^>]*>([\s\S]*?)<\/AbstractText>/g)].map(x => x[1]).join(' ')).slice(0, 1500),
+    };
+  }).filter(s => s.title && s.text);
+}
+async function articleText(url) {
+  const html = (await get(url)).replace(/<script[\s\S]*?<\/script>|<style[\s\S]*?<\/style>/gi, '');
+  const sd = html.match(/<div[^>]*id="text"[^>]*>([\s\S]*?)<\/div>/);
+  const ps = [...(sd ? sd[1] : html).matchAll(/<p[^>]*>([\s\S]*?)<\/p>/g)].map(m => strip(m[1])).filter(t => t.length > 60);
+  const ref = strip((html.match(/id="journal_references"[\s\S]*?<\/ol>|id="journal_references"[\s\S]*?<\/div>/) || [''])[0]).slice(0, 500);
+  return { text: ps.join('\n').slice(0, 6000), ref };
+}
+
+// ---------------- AI prompts ----------------
+const VOICE = `You write for ${config.siteName} (${config.tagline}), a US-English wellness publication for adults in the US, Canada, UK and Australia.
+Brand promise: "Real wellness isn't about becoming a perfect version of yourself. It's about building a life that feels better, one intentional choice at a time."
+Voice: intelligent but never academic; warm but not sentimental; motivating but never a coach; scientific but easy to understand. Practical, honest, no guilt.
+Philosophy (subtle, never preachy, never therapy-speak): inspired by Acceptance and Commitment Therapy — acceptance, psychological flexibility, personal values, small committed actions. Consistency over perfection.
+Never: miracle promises, "transform in X days", detox/"toxins" claims, pseudoscience, mysticism, shaming, clickbait that doesn't deliver, diagnosis or individual treatment advice, supplement dosing advice. Do not overstate single studies (say "one study found", note limits like observational data or small samples).
+Use American spelling.`;
+const CAT_LIST = config.categories.map(c => `- ${c.slug}: ${c.description}`).join('\n');
+
+const SYSTEM_PLAN = `${VOICE}
+You are the editor planning research for the next article. Reply ONLY with JSON.`;
+
+const SYSTEM_WRITE = `${VOICE}
+You write one complete, SEO-optimized article using ONLY the evidence provided. Reply ONLY with valid JSON:
+{
+ "title": "H1 headline, natural and specific, includes the main keyword, max 70 chars; honest curiosity is fine, clickbait is not",
+ "seoTitle": "title tag, max 60 chars",
+ "description": "meta description, 140-155 chars, answers the intent and invites the click",
+ "keyword": "main keyword", "keywords": ["4-6 secondary/semantic keywords"],
+ "takeaways": ["3-4 short key takeaways"],
+ "body": "the article in Markdown (no H1)",
+ "faq": [{"q": "real question people search", "a": "2-4 sentence answer"}],
+ "sources": [indexes of the evidence items you actually used, e.g. 0, 2],
+ "photoQuery": "2-4 word stock photo search for a realistic, editorial, non-cliché photo of people or scenes (no text, no pills, no doctors)",
+ "tags": ["3-5 product/topic tags for affiliate matching, e.g. walking shoes, journal, water bottle"]
+}
+Body rules:
+- First paragraph (2-3 sentences) answers the search intent directly. Then a short paragraph on why it matters.
+- Clear H2 (##) sections with H3 (###) where useful; short paragraphs; at least one bulleted list; a markdown table when it helps compare.
+- Include concrete, everyday examples and a section with small, realistic actions to try this week.
+- Every health claim must come from the evidence list; mention the source naturally in the text (e.g. "a 2023 review in JAMA found…") and you may link it inline with [text](url) using ONLY urls from the evidence list.
+- Add 2-4 internal links naturally in the text, ONLY to the related articles provided, as [anchor text](/slug/).
+- End with a short, grounded closing section (no "In conclusion"), no sales pitch.
+- Do not add a sources list, FAQ or disclaimer inside the body (the site adds them).
+- 4-5 FAQ items.`;
+
+function evidenceBlock(ev) {
+  return ev.map((e, i) => `[${i}] ${e.title} — ${e.publisher}\nURL: ${e.url}\n${e.text}`).join('\n\n');
+}
+function relatedBlock(category) {
+  const rel = [...posts.filter(p => p.category === category), ...posts.filter(p => p.category !== category)].slice(0, 12);
+  return rel.length ? rel.map(p => `- ${p.title} → /${p.slug}/`).join('\n') : '(none yet — skip internal links)';
+}
+
+// ---------------- photo ----------------
+async function photo(query, slug) {
+  if (!process.env.PEXELS_API_KEY) { console.log('No PEXELS_API_KEY: a designed cover will be used.'); return null; }
+  for (const q of [query, query.split(' ').slice(0, 2).join(' '), 'healthy lifestyle']) {
+    try {
+      const r = await fetch(`https://api.pexels.com/v1/search?orientation=landscape&size=large&per_page=20&query=${encodeURIComponent(q)}`, { headers: { Authorization: process.env.PEXELS_API_KEY }, signal: AbortSignal.timeout(30000) });
+      if (!r.ok) { console.warn(`Pexels HTTP ${r.status}`); continue; }
+      const ph = ((await r.json()).photos || []).find(p => !state.photos.includes(p.id));
+      if (!ph) continue;
+      const img = await fetch(ph.src.landscape, { signal: AbortSignal.timeout(60000) });
+      if (!img.ok) continue;
+      fs.mkdirSync(FOTOS_DIR, { recursive: true });
+      fs.writeFileSync(path.join(FOTOS_DIR, `${slug}.jpg`), Buffer.from(await img.arrayBuffer()));
+      state.photos.push(ph.id);
+      return { by: ph.photographer, pageUrl: ph.url, alt: ph.alt || '' };
+    } catch (e) { console.warn(`Pexels: ${e.message}`); }
+  }
+  return null;
+}
+
+// ---------------- Google Trends ----------------
+// Every article starts from a search that is trending on Google Trends (US).
+//  - SerpApi "Trending now" (official data, categories Health + Food & Drink), once a day, cached in data/trends.json
+//    (needs the SERPAPI_KEY secret; the free plan is enough);
+//  - Google Trends public daily RSS (US), every run.
+const TRENDS_FILE = path.join(ROOT, 'data', 'trends.json');
+const TREND_CATS = { 7: 'Health', 5: 'Food and Drink' };
+const today = () => new Date().toISOString().slice(0, 10);
+
+async function serpTrends() {
+  const cache = fs.existsSync(TRENDS_FILE) ? JSON.parse(fs.readFileSync(TRENDS_FILE, 'utf8')) : {};
+  if (cache.date === today() && Array.isArray(cache.items)) return cache.items;
+  if (!process.env.SERPAPI_KEY) { console.log('No SERPAPI_KEY: using only the public Google Trends RSS.'); return cache.items || []; }
+  const items = [];
+  for (const [id, name] of Object.entries(TREND_CATS)) {
+    const txt = await get(`https://serpapi.com/search.json?engine=google_trends_trending_now&geo=US&hl=en&hours=48&category_id=${id}&api_key=${encodeURIComponent(process.env.SERPAPI_KEY)}`, 60000);
+    let j = {};
+    try { j = JSON.parse(txt || '{}'); } catch {}
+    if (j.error) console.warn(`SerpApi: ${j.error}`);
+    for (const t of j.trending_searches || []) {
+      items.push({ query: t.query, volume: t.search_volume || 0, increase: t.increase_percentage || 0, related: (t.trend_breakdown || []).slice(0, 6), category: name, news: [] });
+    }
+  }
+  console.log(`Google Trends (SerpApi): ${items.length} trending health/food searches.`);
+  if (items.length) { fs.mkdirSync(path.dirname(TRENDS_FILE), { recursive: true }); fs.writeFileSync(TRENDS_FILE, JSON.stringify({ date: today(), items }, null, 1)); }
+  return items.length ? items : (cache.items || []);
+}
+
+async function rssTrends() {
+  const xml = await get('https://trends.google.com/trending/rss?geo=US');
+  return [...xml.matchAll(/<item>([\s\S]*?)<\/item>/g)].map(m => {
+    const it = m[1], g = t => strip((it.match(new RegExp(`<${t}>([\\s\\S]*?)</${t}>`)) || [])[1]);
+    const news = [...it.matchAll(/<ht:news_item>([\s\S]*?)<\/ht:news_item>/g)].map(n => ({
+      title: strip((n[1].match(/<ht:news_item_title>([\s\S]*?)<\/ht:news_item_title>/) || [])[1]),
+      url: strip((n[1].match(/<ht:news_item_url>([\s\S]*?)<\/ht:news_item_url>/) || [])[1]),
+      source: strip((n[1].match(/<ht:news_item_source>([\s\S]*?)<\/ht:news_item_source>/) || [])[1]),
+    })).filter(n => n.url);
+    return { query: g('title'), volume: parseInt(g('ht:approx_traffic').replace(/\D/g, '')) || 0, increase: 0, related: [], category: 'Daily trends', news };
+  }).filter(t => t.query);
+}
+
+async function trendCandidates() {
+  const recent = new Set((state.trends || []).filter(t => Date.now() - new Date(t.d) < 30 * 864e5).map(t => norm(t.q).trim()));
+  const all = [...await serpTrends(), ...await rssTrends()];
+  const seen = new Set();
+  return all.filter(t => {
+    const k = norm(t.query).trim();
+    if (!k || seen.has(k) || recent.has(k) || already(t.query)) return false;
+    seen.add(k); return true;
+  }).sort((a, b) => b.volume - a.volume).slice(0, 40);
+}
+
+// Recent research/news that mentions the trend (context + citable source).
+async function trendNews(trend) {
+  const q = words(`${trend.query} ${trend.related.join(' ')}`);
+  const out = [];
+  for (const s of config.trendSources) {
+    const xml = await get(s.url);
+    for (const m of xml.matchAll(/<item[\s>][\s\S]*?<\/item>/g)) {
+      const it = m[0], g = t => strip((it.match(new RegExp(`<${t}[^>]*>([\\s\\S]*?)</${t}>`)) || [])[1]);
+      const title = g('title'), link = g('link') || g('guid');
+      const hits = [...words(`${title} ${g('description')}`)].filter(w => q.has(w)).length;
+      if (link && hits >= Math.min(2, q.size)) out.push({ title, url: link, source: s.name, hits });
+    }
+  }
+  return out.sort((a, b) => b.hits - a.hits).slice(0, 2);
+}
+
+// ---------------- main ----------------
+async function plan() {
+  const cands = await trendCandidates();
+  console.log(`${cands.length} trending search(es) to evaluate.`);
+  if (!cands.length) return null;
+  if (NOKEY) { cands.slice(0, 15).forEach(c => console.log(`  · ${c.query} (${c.category}, ~${c.volume} searches)`)); const c = cands[0]; return { trend: c, category: 'nourish', format: 'explainer', topic: c.query, keyword: c.query, angle: '(dry run)', pubmedQuery: [...words(c.query)].join(' AND '), medlineTerm: c.query }; }
+  const r = parseJson(await ai(SYSTEM_PLAN, `These searches are trending on Google in the US right now:
+${cands.map((c, i) => `[${i}] "${c.query}" — ${c.category}${c.volume ? `, ~${c.volume}+ searches` : ''}${c.increase ? `, +${c.increase}%` : ''}${c.related.length ? `; related: ${c.related.join(', ')}` : ''}${c.news.length ? `; news: ${c.news.map(n => n.title).join(' | ')}` : ''}`).join('\n')}
+
+Pick the ONE trending search that best fits our wellness publication and lets us write something genuinely useful and responsible in one of our categories:
+${CAT_LIST}
+Good fits: food and nutrition questions, drinks, exercise and fitness trends, sleep, stress, mental wellbeing, habits, viral wellness trends, a celebrity's routine or diet as a hook to explain the science.
+Do NOT pick: specific diseases or outbreaks, drugs or medications, surgery, deaths, crime, politics, product recalls, sports results, anything where the honest article would be medical advice. If none fits, use -1.
+JSON: {"index": n, "why": "one sentence", "category": "slug", "format": "guide" if people want a how-to/answer, else "explainer", "keyword": "the main search keyword, based on the trending query", "angle": "what the article must answer: why it is trending, what the science says, practical takeaways", "pubmedQuery": "PubMed search for reviews (plain terms joined with AND)", "medlineTerm": "1-3 word MedlinePlus health topic"}`, { temperature: 0.3 }));
+  const c = cands[r.index];
+  if (!c || !CATS.includes(r.category)) { console.log(`No trending search fits the site right now${r.why ? `: ${r.why}` : ''}.`); return null; }
+  console.log(`Chosen trend: "${c.query}" — ${r.why}`);
+  return { trend: c, category: r.category, format: r.format === 'guide' ? 'guide' : 'explainer', topic: c.query, keyword: r.keyword, angle: r.angle, pubmedQuery: r.pubmedQuery, medlineTerm: r.medlineTerm };
+}
+
+async function main() {
+  let p, ev = [];
+  for (let tent = 1; tent <= 3; tent++) {
+  p = await plan();
+  if (!p) { console.log('Nothing published this time (only trending topics are allowed).'); return; }
+  console.log(`Topic [${p.category}/${p.format}]: ${p.topic}\n  angle: ${p.angle}\n  pubmed: ${p.pubmedQuery}`);
+
+  ev = [];
+  const topicWords = words(`${p.topic} ${p.keyword} ${p.medlineTerm || ''} ${p.pubmedQuery || ''}`.replace(/\b(AND|OR|NOT)\b/g, ' '));
+  const relevant = e => [...words(e.title)].some(w => topicWords.has(w));
+  const news = [...p.trend.news.slice(0, 2), ...await trendNews(p.trend)];
+  for (const n of news.slice(0, 3)) {
+    const a = await articleText(n.url);
+    if (a.text.length > 400) ev.push({ title: n.title, url: n.url, publisher: n.source, text: `${a.text.slice(0, 3500)}${a.ref ? `\nJournal reference: ${a.ref}` : ''}` });
+  }
+  ev.push(...(await medline(p.medlineTerm || p.keyword)).filter(relevant));
+  ev.push(...(await pubmed(p.pubmedQuery || p.keyword, 6)).filter(relevant).slice(0, 4));
+  console.log(`Evidence: ${ev.length} item(s).`);
+  ev.forEach(e => console.log(`  - ${e.title.slice(0, 90)} (${e.url})`));
+  if (ev.filter(e => /medlineplus|pubmed/.test(e.url)).length < 1 || ev.length < 2) {
+    state.trends = [...(state.trends || []), { q: p.trend.query, d: today() }].slice(-300);
+    if (!DRY) fs.writeFileSync(STATE_FILE, JSON.stringify(state, null, 1));
+    console.warn('Not enough reliable evidence for this trend; trying the next one.');
+    if (DRY) return;
+    continue;
+  }
+  break;
+  }
+  if (ev.length < 2) { console.log('No trending topic had enough reliable evidence; nothing published.'); return; }
+  if (DRY) return;
+
+  const raw = await ai(SYSTEM_WRITE, `This article answers a search that is TRENDING on Google in the US right now: "${p.trend.query}"${p.trend.related.length ? ` (related searches: ${p.trend.related.join(', ')})` : ''}.
+Format: ${p.format === 'guide' ? 'GUIDE — answer the question people are searching, thoroughly and practically' : 'EXPLAINER — why people are talking about it, what the science actually says (and does not say), and what readers can do'}.
+Make the article useful beyond the news cycle (evergreen value), while opening with why it is in the spotlight now.
+Main keyword: ${p.keyword}
+Angle: ${p.angle}
+Category: ${p.category}
+Length: 1100-1500 words.
+
+EVIDENCE (cite only these):
+${evidenceBlock(ev)}
+
+RELATED ARTICLES on our site (for internal links):
+${relatedBlock(p.category)}`, { temperature: 0.6 });
+  const a = parseJson(raw);
+  if (!a.title || !a.body || a.body.split(/\s+/).length < 600) throw new Error('The AI returned an incomplete article.');
+
+  const okUrls = new Set(ev.map(e => e.url)), okSlugs = new Set(posts.map(x => `/${x.slug}/`));
+  const body = a.body.replace(/^#\s+.*\n+/, '').replace(/\[([^\]]+)\]\(([^)\s]+)\)/g, (m, t, u) => (okUrls.has(u) || okSlugs.has(u) ? m : t));
+  const idx = [...new Set((a.sources || []).map(Number).filter(i => ev[i]))];
+  const sources = (idx.length ? idx : ev.map((_, i) => i)).map(i => ({ title: ev[i].title, url: ev[i].url, publisher: ev[i].publisher }));
+
+  let slug = slugify(a.title);
+  if (posts.some(x => x.slug === slug)) slug = `${slug}-${Date.now().toString(36).slice(-4)}`;
+  const ph = await photo(a.photoQuery || p.keyword, slug);
+  const data = {
+    title: a.title, seoTitle: a.seoTitle || '', slug, date: nowIso(), category: p.category, type: p.format,
+    description: a.description, keyword: a.keyword || p.keyword, keywords: a.keywords || [], takeaways: a.takeaways || [],
+    faq: (a.faq || []).filter(f => f.q && f.a), sources, tags: a.tags || [], ...(ph ? { photo: ph } : {}),
+    trend: { query: p.trend.query, volume: p.trend.volume, source: p.trend.category === 'Daily trends' ? 'Google Trends daily RSS' : `Google Trends — ${p.trend.category}`, date: today() },
+  };
+  fs.mkdirSync(POSTS_DIR, { recursive: true });
+  fs.writeFileSync(path.join(POSTS_DIR, `${data.date.slice(0, 10)}-${slug}.md`), serializeFrontmatter(data, body));
+  state.trends = [...(state.trends || []), { q: p.trend.query, d: today() }].slice(-300);
+  state.topics.push(a.title);
+  state.topics = state.topics.slice(-1000); state.photos = state.photos.slice(-2000);
+  fs.mkdirSync(path.dirname(STATE_FILE), { recursive: true });
+  fs.writeFileSync(STATE_FILE, JSON.stringify(state, null, 1));
+  console.log(`Published: ${a.title} (${body.split(/\s+/).length} words, ${sources.length} sources${ph ? ', photo by ' + ph.by : ''})`);
+}
+
+main().catch(e => { console.error(e.message); process.exit(1); });
