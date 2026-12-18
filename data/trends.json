@@ -1,406 +1,371 @@
 {
- "date": "2026-12-17",
+ "date": "2026-12-18",
  "themes": [
-  "breakfast",
-  "motivation"
+  "protein",
+  "walking"
  ],
  "rising": [
   {
-   "query": "christmas morning breakfast casserole",
+   "query": "debunking protein myths nutrition",
    "volume": 0,
-   "increase": 190,
-   "rise": "+190%",
+   "increase": 4000,
+   "rise": "+4,000%",
    "related": [
-    "breakfast"
+    "protein"
    ],
-   "category": "Rising searches for \"breakfast\"",
+   "category": "Rising searches for \"protein\"",
    "news": []
   },
   {
-   "query": "christmas morning breakfast ideas",
+   "query": "perdis protein dessert",
    "volume": 0,
-   "increase": 170,
-   "rise": "+170%",
+   "increase": 850,
+   "rise": "+850%",
    "related": [
-    "breakfast"
+    "protein"
    ],
-   "category": "Rising searches for \"breakfast\"",
+   "category": "Rising searches for \"protein\"",
    "news": []
   },
   {
-   "query": "christmas breakfast casserole",
+   "query": "perdis protein",
    "volume": 0,
-   "increase": 130,
-   "rise": "+130%",
+   "increase": 550,
+   "rise": "+550%",
    "related": [
-    "breakfast"
+    "protein"
    ],
-   "category": "Rising searches for \"breakfast\"",
+   "category": "Rising searches for \"protein\"",
    "news": []
   },
   {
-   "query": "christmas morning breakfast",
+   "query": "price of protein powder",
    "volume": 0,
-   "increase": 120,
-   "rise": "+120%",
+   "increase": 300,
+   "rise": "+300%",
    "related": [
-    "breakfast"
+    "protein"
    ],
-   "category": "Rising searches for \"breakfast\"",
+   "category": "Rising searches for \"protein\"",
    "news": []
   },
   {
-   "query": "wendys breakfast ending",
+   "query": "cheap protein powder",
    "volume": 0,
-   "increase": 110,
-   "rise": "+110%",
+   "increase": 150,
+   "rise": "+150%",
    "related": [
-    "breakfast"
+    "protein"
    ],
-   "category": "Rising searches for \"breakfast\"",
+   "category": "Rising searches for \"protein\"",
    "news": []
   },
   {
-   "query": "make ahead breakfast casserole",
-   "volume": 0,
-   "increase": 100,
-   "rise": "+100%",
-   "related": [
-    "breakfast"
-   ],
-   "category": "Rising searches for \"breakfast\"",
-   "news": []
-  },
-  {
-   "query": "christmas breakfast ideas",
-   "volume": 0,
-   "increase": 90,
-   "rise": "+90%",
-   "related": [
-    "breakfast"
-   ],
-   "category": "Rising searches for \"breakfast\"",
-   "news": []
-  },
-  {
-   "query": "french toast casserole",
-   "volume": 0,
-   "increase": 90,
-   "rise": "+90%",
-   "related": [
-    "breakfast"
-   ],
-   "category": "Rising searches for \"breakfast\"",
-   "news": []
-  },
-  {
-   "query": "breakfast casseroles",
-   "volume": 0,
-   "increase": 80,
-   "rise": "+80%",
-   "related": [
-    "breakfast"
-   ],
-   "category": "Rising searches for \"breakfast\"",
-   "news": []
-  },
-  {
-   "query": "croissant breakfast casserole",
-   "volume": 0,
-   "increase": 70,
-   "rise": "+70%",
-   "related": [
-    "breakfast"
-   ],
-   "category": "Rising searches for \"breakfast\"",
-   "news": []
-  },
-  {
-   "query": "best breakfast casserole recipe",
-   "volume": 0,
-   "increase": 70,
-   "rise": "+70%",
-   "related": [
-    "breakfast"
-   ],
-   "category": "Rising searches for \"breakfast\"",
-   "news": []
-  },
-  {
-   "query": "best breakfast casserole",
-   "volume": 0,
-   "increase": 70,
-   "rise": "+70%",
-   "related": [
-    "breakfast"
-   ],
-   "category": "Rising searches for \"breakfast\"",
-   "news": []
-  },
-  {
-   "query": "hashbrown casserole",
-   "volume": 0,
-   "increase": 70,
-   "rise": "+70%",
-   "related": [
-    "breakfast"
-   ],
-   "category": "Rising searches for \"breakfast\"",
-   "news": []
-  },
-  {
-   "query": "hashbrown breakfast casserole",
-   "volume": 0,
-   "increase": 70,
-   "rise": "+70%",
-   "related": [
-    "breakfast"
-   ],
-   "category": "Rising searches for \"breakfast\"",
-   "news": []
-  },
-  {
-   "query": "breakfast casserole",
-   "volume": 0,
-   "increase": 60,
-   "rise": "+60%",
-   "related": [
-    "breakfast"
-   ],
-   "category": "Rising searches for \"breakfast\"",
-   "news": []
-  },
-  {
-   "query": "crockpot breakfast casserole",
-   "volume": 0,
-   "increase": 60,
-   "rise": "+60%",
-   "related": [
-    "breakfast"
-   ],
-   "category": "Rising searches for \"breakfast\"",
-   "news": []
-  },
-  {
-   "query": "breakfast casserole recipes",
-   "volume": 0,
-   "increase": 60,
-   "rise": "+60%",
-   "related": [
-    "breakfast"
-   ],
-   "category": "Rising searches for \"breakfast\"",
-   "news": []
-  },
-  {
-   "query": "breakfast casserole recipe",
-   "volume": 0,
-   "increase": 60,
-   "rise": "+60%",
-   "related": [
-    "breakfast"
-   ],
-   "category": "Rising searches for \"breakfast\"",
-   "news": []
-  },
-  {
-   "query": "cheap breakfast near me",
-   "volume": 0,
-   "increase": 50,
-   "rise": "+50%",
-   "related": [
-    "breakfast"
-   ],
-   "category": "Rising searches for \"breakfast\"",
-   "news": []
-  },
-  {
-   "query": "sausage breakfast casserole",
-   "volume": 0,
-   "increase": 50,
-   "rise": "+50%",
-   "related": [
-    "breakfast"
-   ],
-   "category": "Rising searches for \"breakfast\"",
-   "news": []
-  },
-  {
-   "query": "breakfast casserole with hash browns",
-   "volume": 0,
-   "increase": 50,
-   "rise": "+50%",
-   "related": [
-    "breakfast"
-   ],
-   "category": "Rising searches for \"breakfast\"",
-   "news": []
-  },
-  {
-   "query": "easy breakfast casserole",
+   "query": "buy protein powder",
    "volume": 0,
    "increase": 40,
    "rise": "+40%",
    "related": [
-    "breakfast"
+    "protein"
    ],
-   "category": "Rising searches for \"breakfast\"",
+   "category": "Rising searches for \"protein\"",
    "news": []
   },
   {
-   "query": "locker room motivation snl youtube",
+   "query": "stylish dog walking loungewear old navy",
+   "volume": 0,
+   "increase": 3450,
+   "rise": "+3,450%",
+   "related": [
+    "walking"
+   ],
+   "category": "Rising searches for \"walking\"",
+   "news": []
+  },
+  {
+   "query": "apple jobs walking with camera",
+   "volume": 0,
+   "increase": 2550,
+   "rise": "+2,550%",
+   "related": [
+    "walking"
+   ],
+   "category": "Rising searches for \"walking\"",
+   "news": []
+  },
+  {
+   "query": "white man walking documentary",
+   "volume": 0,
+   "increase": 1750,
+   "rise": "+1,750%",
+   "related": [
+    "walking"
+   ],
+   "category": "Rising searches for \"walking\"",
+   "news": []
+  },
+  {
+   "query": "mog walking",
+   "volume": 0,
+   "increase": 1050,
+   "rise": "+1,050%",
+   "related": [
+    "walking"
+   ],
+   "category": "Rising searches for \"walking\"",
+   "news": []
+  },
+  {
+   "query": "undead walking",
+   "volume": 0,
+   "increase": 850,
+   "rise": "+850%",
+   "related": [
+    "walking"
+   ],
+   "category": "Rising searches for \"walking\"",
+   "news": []
+  },
+  {
+   "query": "apple walking job",
+   "volume": 0,
+   "increase": 750,
+   "rise": "+750%",
+   "related": [
+    "walking"
+   ],
+   "category": "Rising searches for \"walking\"",
+   "news": []
+  },
+  {
+   "query": "apple maps jobs walking",
    "volume": 0,
    "increase": 600,
    "rise": "+600%",
    "related": [
-    "motivation"
+    "walking"
    ],
-   "category": "Rising searches for \"motivation\"",
+   "category": "Rising searches for \"walking\"",
    "news": []
   },
   {
-   "query": "inference definition",
+   "query": "apple map walking job",
+   "volume": 0,
+   "increase": 500,
+   "rise": "+500%",
+   "related": [
+    "walking"
+   ],
+   "category": "Rising searches for \"walking\"",
+   "news": []
+  },
+  {
+   "query": "the walking dead dead city",
    "volume": 0,
    "increase": 250,
    "rise": "+250%",
    "related": [
-    "motivation"
+    "walking"
    ],
-   "category": "Rising searches for \"motivation\"",
+   "category": "Rising searches for \"walking\"",
    "news": []
   },
   {
-   "query": "dramatic irony",
+   "query": "dead city",
    "volume": 0,
    "increase": 250,
    "rise": "+250%",
    "related": [
-    "motivation"
+    "walking"
    ],
-   "category": "Rising searches for \"motivation\"",
+   "category": "Rising searches for \"walking\"",
    "news": []
   },
   {
-   "query": "how do you spell motivation",
+   "query": "the walking dead city",
+   "volume": 0,
+   "increase": 250,
+   "rise": "+250%",
+   "related": [
+    "walking"
+   ],
+   "category": "Rising searches for \"walking\"",
+   "news": []
+  },
+  {
+   "query": "walking dead dead city",
    "volume": 0,
    "increase": 200,
    "rise": "+200%",
    "related": [
-    "motivation"
+    "walking"
    ],
-   "category": "Rising searches for \"motivation\"",
+   "category": "Rising searches for \"walking\"",
    "news": []
   },
   {
-   "query": "dramatic irony definition",
+   "query": "epaulette shark walking",
    "volume": 0,
-   "increase": 180,
-   "rise": "+180%",
+   "increase": 170,
+   "rise": "+170%",
    "related": [
-    "motivation"
+    "walking"
    ],
-   "category": "Rising searches for \"motivation\"",
+   "category": "Rising searches for \"walking\"",
    "news": []
   },
   {
-   "query": "bodybuilding motivation videos",
+   "query": "free walking tours barcelona",
    "volume": 0,
-   "increase": 110,
-   "rise": "+110%",
+   "increase": 160,
+   "rise": "+160%",
    "related": [
-    "motivation"
+    "walking"
    ],
-   "category": "Rising searches for \"motivation\"",
+   "category": "Rising searches for \"walking\"",
    "news": []
   },
   {
-   "query": "jeezy thug motivation 101",
+   "query": "white man walking",
    "volume": 0,
-   "increase": 110,
-   "rise": "+110%",
+   "increase": 120,
+   "rise": "+120%",
    "related": [
-    "motivation"
+    "walking"
    ],
-   "category": "Rising searches for \"motivation\"",
+   "category": "Rising searches for \"walking\"",
    "news": []
   },
   {
-   "query": "characterization",
-   "volume": 0,
-   "increase": 100,
-   "rise": "+100%",
-   "related": [
-    "motivation"
-   ],
-   "category": "Rising searches for \"motivation\"",
-   "news": []
-  },
-  {
-   "query": "character motivation definition",
+   "query": "walking benefits memory science",
    "volume": 0,
    "increase": 80,
    "rise": "+80%",
    "related": [
-    "motivation"
+    "walking"
    ],
-   "category": "Rising searches for \"motivation\"",
+   "category": "Rising searches for \"walking\"",
    "news": []
   },
   {
-   "query": "quote of the day for work",
+   "query": "the walking daryl dixon",
    "volume": 0,
    "increase": 60,
    "rise": "+60%",
    "related": [
-    "motivation"
+    "walking"
    ],
-   "category": "Rising searches for \"motivation\"",
+   "category": "Rising searches for \"walking\"",
    "news": []
   },
   {
-   "query": "hypnosis motivation institute",
+   "query": "walking on a dream lyrics",
    "volume": 0,
-   "increase": 60,
-   "rise": "+60%",
+   "increase": 50,
+   "rise": "+50%",
    "related": [
-    "motivation"
+    "walking"
    ],
-   "category": "Rising searches for \"motivation\"",
+   "category": "Rising searches for \"walking\"",
+   "news": []
+  },
+  {
+   "query": "walking in a winter wonderland lyrics",
+   "volume": 0,
+   "increase": 50,
+   "rise": "+50%",
+   "related": [
+    "walking"
+   ],
+   "category": "Rising searches for \"walking\"",
+   "news": []
+  },
+  {
+   "query": "when does lori die in the walking dead",
+   "volume": 0,
+   "increase": 50,
+   "rise": "+50%",
+   "related": [
+    "walking"
+   ],
+   "category": "Rising searches for \"walking\"",
+   "news": []
+  },
+  {
+   "query": "goata walking",
+   "volume": 0,
+   "increase": 50,
+   "rise": "+50%",
+   "related": [
+    "walking"
+   ],
+   "category": "Rising searches for \"walking\"",
+   "news": []
+  },
+  {
+   "query": "walking dead spin offs",
+   "volume": 0,
+   "increase": 50,
+   "rise": "+50%",
+   "related": [
+    "walking"
+   ],
+   "category": "Rising searches for \"walking\"",
+   "news": []
+  },
+  {
+   "query": "the walking dead spin offs",
+   "volume": 0,
+   "increase": 40,
+   "rise": "+40%",
+   "related": [
+    "walking"
+   ],
+   "category": "Rising searches for \"walking\"",
+   "news": []
+  },
+  {
+   "query": "walking in the air lyrics",
+   "volume": 0,
+   "increase": 40,
+   "rise": "+40%",
+   "related": [
+    "walking"
+   ],
+   "category": "Rising searches for \"walking\"",
    "news": []
   }
  ],
  "items": [
   {
-   "query": "bread recall aluminum contamination",
-   "volume": 200000,
-   "increase": 1000,
-   "related": [
-    "bread recall",
-    "dave's killer bread recall",
-    "bread recalled",
-    "natures own bread recall",
-    "aluminum in bread recall",
-    "dave killer bread recalled"
-   ],
+   "query": "regal cinemas",
+   "volume": 5000,
+   "increase": 50,
+   "related": [],
    "category": "Food and Drink",
    "news": []
   },
   {
    "query": "restaurant chain",
    "volume": 20000,
-   "increase": 1000,
+   "increase": 800,
    "related": [],
    "category": "Food and Drink",
    "news": []
   },
   {
-   "query": "chipotle",
+   "query": "nutty buddy chewy granola bars",
    "volume": 1000,
+   "increase": 300,
+   "related": [],
+   "category": "Food and Drink",
+   "news": []
+  },
+  {
+   "query": "industry",
+   "volume": 500,
    "increase": 100,
-   "related": [
-    "chipotle mexican grill",
-    "chipotle cooking method policy update"
-   ],
+   "related": [],
    "category": "Food and Drink",
    "news": []
   },
@@ -431,10 +396,12 @@
    "news": []
   },
   {
-   "query": "blue hill at stone barns",
+   "query": "chipotle",
    "volume": 2000,
-   "increase": 75,
-   "related": [],
+   "increase": 100,
+   "related": [
+    "chipotle mexican grill"
+   ],
    "category": "Food and Drink",
    "news": []
   },
@@ -455,16 +422,16 @@
    "news": []
   },
   {
-   "query": "allrecipes",
+   "query": "dairy queen",
    "volume": 500,
-   "increase": 75,
+   "increase": 200,
    "related": [],
    "category": "Food and Drink",
    "news": []
   },
   {
-   "query": "guy fieri",
-   "volume": 200,
+   "query": "allrecipes",
+   "volume": 500,
    "increase": 75,
    "related": [],
    "category": "Food and Drink",
@@ -479,17 +446,17 @@
    "news": []
   },
   {
-   "query": "trader joe's new branches 2027",
-   "volume": 1000,
-   "increase": 300,
+   "query": "guy fieri",
+   "volume": 200,
+   "increase": 75,
    "related": [],
    "category": "Food and Drink",
    "news": []
   },
   {
-   "query": "in and out burger expansion",
-   "volume": 500,
-   "increase": 200,
+   "query": "boston",
+   "volume": 200,
+   "increase": 50,
    "related": [],
    "category": "Food and Drink",
    "news": []
@@ -505,56 +472,47 @@
   {
    "query": "anthrax",
    "volume": 20000,
-   "increase": 500,
+   "increase": 300,
    "related": [
-    "hippo meat"
+    "hippo meat",
+    "hippo meat anthrax kenya"
    ],
    "category": "Health",
    "news": []
   },
   {
-   "query": "christina applegate",
-   "volume": 20000,
-   "increase": 200,
-   "related": [],
-   "category": "Health",
-   "news": []
-  },
-  {
-   "query": "galleri cancer test",
-   "volume": 20000,
-   "increase": 200,
-   "related": [
-    "galleri",
-    "cancer",
-    "grail stock",
-    "galleri test",
-    "galleri blood test"
-   ],
-   "category": "Health",
-   "news": []
-  },
-  {
-   "query": "erin andrews",
-   "volume": 2000,
+   "query": "moderna stock",
+   "volume": 10000,
    "increase": 100,
-   "related": [],
+   "related": [
+    "mrna stock",
+    "moderna",
+    "mrna"
+   ],
+   "category": "Health",
+   "news": []
+  },
+  {
+   "query": "glemway",
+   "volume": 1000,
+   "increase": 50,
+   "related": [
+    "fda new weight loss medication"
+   ],
    "category": "Health",
    "news": []
   },
   {
    "query": "vaccine monitoring",
-   "volume": 5000,
+   "volume": 2000,
    "increase": 400,
-   "related": [
-    "robert f. kennedy jr."
-   ],
+   "related": [],
    "category": "Health",
    "news": []
   },
   {
    "query": "top 5 news",
-   "volume": 1000,
+   "volume": 500,
    "increase": 200,
    "related": [],
    "category": "Health",
@@ -563,25 +521,23 @@
   {
    "query": "covid test",
    "volume": 200,
-   "increase": 100,
+   "increase": 50,
    "related": [],
    "category": "Health",
    "news": []
   },
   {
-   "query": "covid 19 variant perijove",
-   "volume": 500,
-   "increase": 75,
-   "related": [
-    "new covid variant symptoms"
-   ],
+   "query": "new covid variant symptoms",
+   "volume": 100,
+   "increase": 50,
+   "related": [],
    "category": "Health",
    "news": []
   },
   {
-   "query": "travel vaccine",
-   "volume": 200,
-   "increase": 200,
+   "query": "galleri blood test",
+   "volume": 100,
+   "increase": 50,
    "related": [],
    "category": "Health",
    "news": []
