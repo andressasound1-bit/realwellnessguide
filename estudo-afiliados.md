@@ -129,3 +129,31 @@ https://www.thorne.com/terms/affiliate-program · https://www.bulksupplements.co
 - Comissão recorrente de verdade, aceitando brasileiro: **Reflection.app** (app de diário, 30% para sempre).
 - Para suplementos: **AG1** (15%, Impact) e **Momentous** (15%, CJ). Ambas pagam em dólar pela rede (PayPal ou transferência, conferir no painel).
 - Sempre com os avisos do site: "siga o rótulo" e "fale com um profissional de saúde"; nada de promessas.
+
+---
+
+# Parte 4 — Redes de afiliados que pagam brasileiros (18/12/2026)
+
+| Rede | Bom para | Como paga no Brasil | Mínimo | Confiança |
+|---|---|---|---|---|
+| **Impact** | Marcas grandes dos EUA (AG1, Headway, Headspace, WHOOP, Oura) | **Reais direto na conta** (precisa CPF/CNPJ); também PayPal | US$ 10 | Oficial |
+| **Awin** (+ antiga ShareASale) | Marcas dos EUA/Europa e brasileiras | Reais na conta (pagamento local) | US$ 20 / R$ 50 | Oficial |
+| **PartnerStack** | Apps e softwares por assinatura (comissão recorrente é comum) | PayPal, Stripe ou depósito via Airwallex | — | Oficial (Brasil não citado) |
+| **CJ Affiliate** | Marcas grandes (Momentous etc.) | Payoneer (não paga em PayPal) | US$ 50–100 | Parcial |
+| **Skimlinks** | Transforma links comuns em links de afiliado automaticamente (milhares de lojas) | **PayPal** para quem é de fora de EUA/UE/Reino Unido | US$ 65 | Oficial |
+| **Rakuten Advertising** | Lojas grandes dos EUA | Depósito em 74 países (Brasil não confirmado) | — | Parcial |
+| **Digistore24** | Produtos digitais; assinatura paga todo mês por padrão | PayPal | — | Oficial |
+| **FlexOffers** | Marcas dos EUA | Transferência internacional (ACH); PayPal não confirmado | US$ 25 | Parcial |
+| **Admitad** | Lojas do mundo todo | Não confirmado | — | Baixa |
+| **Lomadee** (só para o Glam) | Lojas brasileiras | Transferência/PIX | R$ 100 (pessoa física) | Blogs; há reclamações recentes |
+
+Fontes: https://help.impact.com/en/support/solutions/articles/155000000110 · https://success.awin.com/articles/en_US/Knowledge/what-are-the-available-payment-methods ·
+https://support.partnerstack.com/hc/pt/articles/360009377934 · https://pages.payoneer.com/partner/cj-affiliate/ ·
+https://support.skimlinks.com/hc/en-us/articles/223835488-What-are-my-payment-options · https://blog.rakutenadvertising.com/news/rakuten-advertising-publisher-payment-update/
+
+## Recomendação
+
+1. **Impact** — a mais útil: paga em reais e tem as marcas que já estudamos.
+2. **Awin** — complementa, e serve para o Glam também.
+3. **PartnerStack** — para achar apps com comissão recorrente.
+4. Skimlinks é um atalho interessante (monetiza qualquer link), mas paga pouco por venda e exige aprovação.
