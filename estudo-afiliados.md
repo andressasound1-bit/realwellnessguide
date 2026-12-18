@@ -59,3 +59,47 @@ Comissões variam muito entre fontes: conferir sempre na página oficial do prog
 - https://www.divulganinja.com.br/en/blog/amazon-associates-program-whatsapp-telegram-affiliate-guide/
 - https://bloggerspassion.com/fitness-affiliate-programs/
 - https://www.nichepursuits.com/best-supplement-affiliate-program/
+
+---
+
+# Parte 2 — Comissão recorrente que aceita brasileiros (18/12/2026)
+
+Objetivo: indicar um app ou produto que pague comissão **todo mês enquanto o cliente continuar pagando**, e que pague para quem mora no Brasil.
+
+## Conferido na página oficial
+
+| Programa | O que é | Comissão | Pagamento | Aceita brasileiro? |
+|---|---|---|---|---|
+| **Reflection.app** | App de diário (journaling) com coach de IA. Nota 4,7 com 3.500+ avaliações. | **30% de tudo que o cliente pagar, inclusive as renovações**, sem teto. A indicação fica ligada a você **para sempre**. Média de US$ 20 por assinante (segundo eles). | PayPal, a cada 3 meses, mínimo US$ 50 (o que faltar acumula) | Não há restrição de país na página. Avaliam cada pedido e respondem em até 1 semana. |
+| **Digistore24** (marketplace) | Milhares de produtos digitais e apps de vários vendedores | Varia por produto. **Por padrão, toda parcela de assinatura gera comissão** (o vendedor pode desligar). | PayPal disponível em todas as empresas do grupo; também transferência internacional (Wise/Payoneer servem) | Sim (PayPal funciona no Brasil) |
+
+Fontes: https://www.reflection.app/affiliate-partner · https://help.digistore24.com/hc/en-us/articles/23549879725841 · https://help.digistore24.com/hc/en-us/articles/23670144888721
+
+## Existe, mas NÃO é recorrente (ou não deu para confirmar)
+
+| Programa | Situação |
+|---|---|
+| **Calm** | A central de ajuda oficial diz que **não tem programa de afiliados ativo** (só lista de espera). |
+| **Headway** (resumos de livros) | Via Impact. Paga por **nova assinatura**, mensalmente. Página oficial não fala em renovação. |
+| **Headspace** | Via Impact. Sites de terceiros dão números que não batem (de 8% a 40%). Só dá para saber no painel. |
+| **WHOOP** e **Oura** (anéis/pulseiras) | Página oficial convida a se inscrever. Valores só no painel (terceiros falam em US$ 10 a 100 por venda). Oura não costuma dividir a assinatura. |
+| **AG1** (pó de vitaminas por assinatura) | Via Impact. Taxa entre 15% e 30% segundo terceiros; recorrência não confirmada. |
+| **Hotmart** | Brasileira, paga em reais. Não achei regra oficial sobre comissão em renovações; o catálogo em inglês de bem-estar é pequeno. |
+| **ClickBank** | Paga no exterior por depósito (via Payoneer) ou transferência. Brasil não aparece nomeado na lista. |
+
+Fontes: https://support.calm.com/hc/en-us/articles/360000077354-Affiliate-Program · https://makeheadway.com/affiliate-program/ · https://whoop.com/gg/en/whoop-partnerships · https://organizations.ouraring.com/solutions/partners-resellers · https://support.clickbank.com/en/articles/10535384
+
+## Cuidado com marketplaces (Digistore24, ClickBank)
+
+Boa parte dos produtos de "saúde" desses sites promete cura, emagrecimento rápido ou "segredo".
+Isso fere as regras do Real Wellness Guide (sem promessas, sem emagrecedores) e pode prejudicar o site no Google.
+Se usar, escolher só produtos honestos: programas de treino, yoga, sono ou hábitos, sem promessa de resultado.
+
+## Recomendação
+
+1. **Reflection.app primeiro.** É o único com comissão recorrente para sempre confirmada na página oficial,
+   paga por PayPal e combina com as categorias **Mind** e **Habits** (diário, gratidão, ansiedade, rotina).
+   Passos: (a) publicar 1–2 artigos sobre diário/journaling; (b) pedir entrada no programa com o site já mostrando esse conteúdo.
+2. **Amazon Associates** continua para produtos físicos (comissão única).
+3. **Digistore24** como segunda opção recorrente, escolhendo produto a produto com cuidado.
+4. Headway, Headspace, WHOOP e Oura: pedir entrada via Impact depois que o site tiver tráfego (eles avaliam o site).
