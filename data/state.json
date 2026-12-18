@@ -7,7 +7,8 @@
   "Quote of the Day for Work: Why the Spark Fades and What Actually Helps",
   "Beyond the Hype: 5 Protein Myths Debunked by Science",
   "Walking Benefits for Memory: What the Science Actually Shows",
-  "Cheap Protein Powder: How to Find Safe, High-Quality Options"
+  "Cheap Protein Powder: How to Find Safe, High-Quality Options",
+  "Why Protein Desserts Are Trending: The Science of Satiety"
  ],
  "photos": [
   "pb2067686",
@@ -16,7 +17,8 @@
   "pb849825",
   "pb3217675",
   "pb4469770",
-  "pb8210152"
+  "pb8210152",
+  "pb2410713"
  ],
  "trends": [
   {
@@ -45,6 +47,10 @@
   },
   {
    "q": "cheap protein powder",
+   "d": "2026-12-18"
+  },
+  {
+   "q": "perdis protein dessert",
    "d": "2026-12-18"
   }
  ]
