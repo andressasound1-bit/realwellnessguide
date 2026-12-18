@@ -72,7 +72,7 @@ function layout({ title, description, canonical, body, jsonld = [], ogType = 'we
 <meta name="description" content="${esc(description)}">
 <meta name="robots" content="${robots}">
 <meta name="theme-color" content="#faf8f4">
-${config.googleVerification ? `<meta name="google-site-verification" content="${esc(config.googleVerification)}">\n` : ''}<link rel="canonical" href="${abs(canonical)}">
+${config.googleVerification ? `<meta name="google-site-verification" content="${esc(config.googleVerification)}">\n` : ''}${config.impactVerification ? `<meta name="impact-site-verification" value="${esc(config.impactVerification)}">\n` : ''}<link rel="canonical" href="${abs(canonical)}">
 <meta property="og:locale" content="en_US">
 <meta property="og:type" content="${ogType}">
 <meta property="og:site_name" content="${esc(config.siteName)}">
