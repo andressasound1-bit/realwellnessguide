@@ -103,3 +103,29 @@ Se usar, escolher só produtos honestos: programas de treino, yoga, sono ou háb
 2. **Amazon Associates** continua para produtos físicos (comissão única).
 3. **Digistore24** como segunda opção recorrente, escolhendo produto a produto com cuidado.
 4. Headway, Headspace, WHOOP e Oura: pedir entrada via Impact depois que o site tiver tráfego (eles avaliam o site).
+
+---
+
+# Parte 3 — Marcas de suplemento com programa próprio (18/12/2026)
+
+A usuária preferiu não usar a Amazon. Conferido nas páginas e termos oficiais:
+
+| Marca | Comissão | Renovação da assinatura paga? | Brasileiro pode? | Situação |
+|---|---|---|---|---|
+| **AG1** (pó verde de vitaminas, assinatura ~US$ 79–99/mês) | **15%** da compra, só cliente novo; janela de 30 dias | Não (cliente existente = sem comissão) | Cadastro aberto na Impact; termos não restringem país | **Melhor opção conferida** |
+| **Momentous** (creatina, proteína, magnésio, sono; marca "científica") | **até 15%**; cookie de 45 dias (blogs/sites via rede CJ) | Não ("o código não vale para renovações") | Rede CJ aceita estrangeiros; vagas limitadas, avaliam o site | Boa segunda opção |
+| Thorne | 10–20% | Sim (pedidos repetidos) | **Não: exige morar nos EUA** | Fora |
+| BulkSupplements | — | — | **Não: só criadores dos EUA, via TikTok Shop** | Fora |
+| LMNT (eletrólitos) | — | — | **Não tem programa de afiliados** | Fora |
+
+Fontes: termos da AG1 na Impact (app.impact.com/campaign-promo-signup/AG1.brand) ·
+https://help.livemomentous.com/hc/en-us/articles/44781259709075 · https://www.livemomentous.com/pages/affiliate-partnerships ·
+https://www.thorne.com/terms/affiliate-program · https://www.bulksupplements.com/pages/affiliate-program · https://drinklmnt.com/pages/wholesale
+
+## Conclusão
+
+- **Nenhuma marca séria de suplemento conferida paga comissão nas renovações para quem mora no Brasil.**
+  As que pagam renovação (Thorne) exigem morar nos EUA.
+- Comissão recorrente de verdade, aceitando brasileiro: **Reflection.app** (app de diário, 30% para sempre).
+- Para suplementos: **AG1** (15%, Impact) e **Momentous** (15%, CJ). Ambas pagam em dólar pela rede (PayPal ou transferência, conferir no painel).
+- Sempre com os avisos do site: "siga o rótulo" e "fale com um profissional de saúde"; nada de promessas.
