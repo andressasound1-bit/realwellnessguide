@@ -157,3 +157,52 @@ https://support.skimlinks.com/hc/en-us/articles/223835488-What-are-my-payment-op
 2. **Awin** — complementa, e serve para o Glam também.
 3. **PartnerStack** — para achar apps com comissão recorrente.
 4. Skimlinks é um atalho interessante (monetiza qualquer link), mas paga pouco por venda e exige aprovação.
+
+---
+
+## Parte 5 — Marcas da Impact que combinam com o Real Wellness Guide (18/12/2026)
+
+Contexto: a entrada no marketplace da Impact foi recusada (site novo). A lista de marcas ainda pode ser vista, mas o botão de pedir entrada aparece bloqueado ("Not yet approved to apply"). O caminho é o **link de cadastro direto** de cada marca, como foi feito com AG1 e Headway.
+
+Comissões abaixo = o que aparece no card da marca na Impact em 18/12/2026 (confirmar nos termos ao se inscrever).
+
+### Pedidos já feitos
+- AG1 — 15% por venda online — pedido enviado 18/12, aguardando.
+- Headway — US$ 8–42 por assinatura — link direto aberto (app.impact.com/campaign-campaign-info-v2/Headway-Fun-and-Easy-Growth.brand).
+
+### Com link de cadastro direto confirmado (no site oficial da marca)
+| Marca | O que é | Comissão na Impact | Link direto |
+|---|---|---|---|
+| BetterMe | app de treino em casa, pilates de parede, jejum | 15% por assinatura | betterme.world/affiliate → app.impact.com/campaign-campaign-info-v2/BetterMe.brand |
+| Brain.fm | música para foco e sono (assinatura) | 15% recorrente | formulário próprio: form.typeform.com/to/JtOadrT2 (resposta em 3–5 dias) |
+
+### Bons candidatos (achados na Impact; falta achar o link direto)
+**Mente / sono (categoria mind)**
+- Headspace — meditação — assinaturas recorrentes 3%–8%
+- Sleep Cycle — app de sono — 15% por compra
+- ShutEye — app de sono — 35% (compra no iOS)
+- BetterSleep — app de sono
+- Know Wellness — recorrente 10%
+
+**Movimento (move)**
+- Fitbod — app de musculação — 80% do primeiro pagamento
+- WalkFit — app de caminhada — 60% venda online / 30% iOS
+- FitnessAI — 20% assinatura Android
+- WalkingPad — esteira de caminhada — 12%
+- Hugger Mugger — tapetes e acessórios de yoga — 10%
+- Yoga Wake Up — app de yoga — US$ 7–25
+
+**Nutrição (nourish)**
+- Ancient Nutrition — suplementos e caldo de ossos — 15% (há um segundo programa com 3%–7%)
+- Moongreens — recorrente 15%
+- Balance of Nature — 15%
+- Noom — US$ 10 por teste iniciado
+
+**Hábitos (habits)**
+- Mori Journaling AI — app de diário — 10%
+- Happy Planner — agendas e planners — 4%
+
+### Cuidados (mesmas regras do RWG)
+- Suplementos: nada de promessa de efeito, dose só "siga o rótulo", sempre recomendar profissional, sem termogênicos.
+- Preferir marcas que vendem fora dos EUA (o público do RWG é internacional).
+- Não pedir entrada em dezenas de marcas de uma vez: escolher 3 a 5 e escrever artigos que combinem com elas.
