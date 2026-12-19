@@ -10,7 +10,8 @@
   "Cheap Protein Powder: How to Find Safe, High-Quality Options",
   "Why Protein Desserts Are Trending: The Science of Satiety",
   "What Happens When You Sleep Naked? What the Science Says",
-  "Magnesium Glycinate: Sleep Hype, Form Differences, and Real Facts"
+  "Magnesium Glycinate: Sleep Hype, Form Differences, and Real Facts",
+  "Do Sleep Sprays Work? What Science Says About Aromatherapy"
  ],
  "photos": [
   "pb2067686",
@@ -22,7 +23,8 @@
   "pb8210152",
   "pb2410713",
   "pb2592247",
-  "pb2032980"
+  "pb2032980",
+  "pb1151351"
  ],
  "trends": [
   {
@@ -75,6 +77,10 @@
   },
   {
    "q": "explain the health benefits, dosage, and side effects of magnesium glycinate",
+   "d": "2026-12-19"
+  },
+  {
+   "q": "dr teal's sleep spray",
    "d": "2026-12-19"
   }
  ]
