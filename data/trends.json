@@ -1,354 +1,391 @@
 {
- "date": "2026-12-18",
+ "date": "2026-12-19",
  "themes": [
-  "protein",
-  "walking"
+  "sleep",
+  "magnesium"
  ],
  "rising": [
   {
-   "query": "debunking protein myths nutrition",
+   "query": "trump g20 sleep",
    "volume": 0,
-   "increase": 4000,
-   "rise": "+4,000%",
+   "increase": 11300,
+   "rise": "Breakout",
    "related": [
-    "protein"
+    "sleep"
    ],
-   "category": "Rising searches for \"protein\"",
+   "category": "Rising searches for \"sleep\"",
    "news": []
   },
   {
-   "query": "perdis protein dessert",
+   "query": "samsung smartwatch sleep apnea study",
    "volume": 0,
-   "increase": 850,
-   "rise": "+850%",
+   "increase": 1300,
+   "rise": "+1,300%",
    "related": [
-    "protein"
+    "sleep"
    ],
-   "category": "Rising searches for \"protein\"",
+   "category": "Rising searches for \"sleep\"",
    "news": []
   },
   {
-   "query": "perdis protein",
-   "volume": 0,
-   "increase": 550,
-   "rise": "+550%",
-   "related": [
-    "protein"
-   ],
-   "category": "Rising searches for \"protein\"",
-   "news": []
-  },
-  {
-   "query": "price of protein powder",
-   "volume": 0,
-   "increase": 300,
-   "rise": "+300%",
-   "related": [
-    "protein"
-   ],
-   "category": "Rising searches for \"protein\"",
-   "news": []
-  },
-  {
-   "query": "cheap protein powder",
-   "volume": 0,
-   "increase": 150,
-   "rise": "+150%",
-   "related": [
-    "protein"
-   ],
-   "category": "Rising searches for \"protein\"",
-   "news": []
-  },
-  {
-   "query": "buy protein powder",
-   "volume": 0,
-   "increase": 40,
-   "rise": "+40%",
-   "related": [
-    "protein"
-   ],
-   "category": "Rising searches for \"protein\"",
-   "news": []
-  },
-  {
-   "query": "stylish dog walking loungewear old navy",
-   "volume": 0,
-   "increase": 3450,
-   "rise": "+3,450%",
-   "related": [
-    "walking"
-   ],
-   "category": "Rising searches for \"walking\"",
-   "news": []
-  },
-  {
-   "query": "apple jobs walking with camera",
-   "volume": 0,
-   "increase": 2550,
-   "rise": "+2,550%",
-   "related": [
-    "walking"
-   ],
-   "category": "Rising searches for \"walking\"",
-   "news": []
-  },
-  {
-   "query": "white man walking documentary",
-   "volume": 0,
-   "increase": 1750,
-   "rise": "+1,750%",
-   "related": [
-    "walking"
-   ],
-   "category": "Rising searches for \"walking\"",
-   "news": []
-  },
-  {
-   "query": "mog walking",
-   "volume": 0,
-   "increase": 1050,
-   "rise": "+1,050%",
-   "related": [
-    "walking"
-   ],
-   "category": "Rising searches for \"walking\"",
-   "news": []
-  },
-  {
-   "query": "undead walking",
-   "volume": 0,
-   "increase": 850,
-   "rise": "+850%",
-   "related": [
-    "walking"
-   ],
-   "category": "Rising searches for \"walking\"",
-   "news": []
-  },
-  {
-   "query": "apple walking job",
+   "query": "what happens when you sleep naked",
    "volume": 0,
    "increase": 750,
    "rise": "+750%",
    "related": [
-    "walking"
+    "sleep"
    ],
-   "category": "Rising searches for \"walking\"",
+   "category": "Rising searches for \"sleep\"",
    "news": []
   },
   {
-   "query": "apple maps jobs walking",
+   "query": "what happens to your body when you sleep naked",
    "volume": 0,
-   "increase": 600,
-   "rise": "+600%",
+   "increase": 700,
+   "rise": "+700%",
    "related": [
-    "walking"
+    "sleep"
    ],
-   "category": "Rising searches for \"walking\"",
+   "category": "Rising searches for \"sleep\"",
    "news": []
   },
   {
-   "query": "apple map walking job",
+   "query": "arthur sleep slippers",
    "volume": 0,
-   "increase": 500,
-   "rise": "+500%",
+   "increase": 300,
+   "rise": "+300%",
    "related": [
-    "walking"
+    "sleep"
    ],
-   "category": "Rising searches for \"walking\"",
+   "category": "Rising searches for \"sleep\"",
    "news": []
   },
   {
-   "query": "the walking dead dead city",
-   "volume": 0,
-   "increase": 250,
-   "rise": "+250%",
-   "related": [
-    "walking"
-   ],
-   "category": "Rising searches for \"walking\"",
-   "news": []
-  },
-  {
-   "query": "dead city",
+   "query": "trump sleep",
    "volume": 0,
    "increase": 250,
    "rise": "+250%",
    "related": [
-    "walking"
+    "sleep"
    ],
-   "category": "Rising searches for \"walking\"",
+   "category": "Rising searches for \"sleep\"",
    "news": []
   },
   {
-   "query": "the walking dead city",
+   "query": "dr teal's sleep spray",
    "volume": 0,
-   "increase": 250,
-   "rise": "+250%",
+   "increase": 190,
+   "rise": "+190%",
    "related": [
-    "walking"
+    "sleep"
    ],
-   "category": "Rising searches for \"walking\"",
+   "category": "Rising searches for \"sleep\"",
    "news": []
   },
   {
-   "query": "walking dead dead city",
+   "query": "anker sleep earbuds 4",
    "volume": 0,
-   "increase": 200,
-   "rise": "+200%",
+   "increase": 90,
+   "rise": "+90%",
    "related": [
-    "walking"
+    "sleep"
    ],
-   "category": "Rising searches for \"walking\"",
+   "category": "Rising searches for \"sleep\"",
    "news": []
   },
   {
-   "query": "epaulette shark walking",
-   "volume": 0,
-   "increase": 170,
-   "rise": "+170%",
-   "related": [
-    "walking"
-   ],
-   "category": "Rising searches for \"walking\"",
-   "news": []
-  },
-  {
-   "query": "free walking tours barcelona",
-   "volume": 0,
-   "increase": 160,
-   "rise": "+160%",
-   "related": [
-    "walking"
-   ],
-   "category": "Rising searches for \"walking\"",
-   "news": []
-  },
-  {
-   "query": "white man walking",
-   "volume": 0,
-   "increase": 120,
-   "rise": "+120%",
-   "related": [
-    "walking"
-   ],
-   "category": "Rising searches for \"walking\"",
-   "news": []
-  },
-  {
-   "query": "walking benefits memory science",
-   "volume": 0,
-   "increase": 80,
-   "rise": "+80%",
-   "related": [
-    "walking"
-   ],
-   "category": "Rising searches for \"walking\"",
-   "news": []
-  },
-  {
-   "query": "the walking daryl dixon",
+   "query": "interesting facts about space",
    "volume": 0,
    "increase": 60,
    "rise": "+60%",
    "related": [
-    "walking"
+    "sleep"
    ],
-   "category": "Rising searches for \"walking\"",
+   "category": "Rising searches for \"sleep\"",
    "news": []
   },
   {
-   "query": "walking on a dream lyrics",
+   "query": "no sleep til christmas",
    "volume": 0,
    "increase": 50,
    "rise": "+50%",
    "related": [
-    "walking"
+    "sleep"
    ],
-   "category": "Rising searches for \"walking\"",
+   "category": "Rising searches for \"sleep\"",
    "news": []
   },
   {
-   "query": "walking in a winter wonderland lyrics",
+   "query": "top books to read this year",
    "volume": 0,
    "increase": 50,
    "rise": "+50%",
    "related": [
-    "walking"
+    "sleep"
    ],
-   "category": "Rising searches for \"walking\"",
+   "category": "Rising searches for \"sleep\"",
    "news": []
   },
   {
-   "query": "when does lori die in the walking dead",
+   "query": "lemme sleep",
    "volume": 0,
    "increase": 50,
    "rise": "+50%",
    "related": [
-    "walking"
+    "sleep"
    ],
-   "category": "Rising searches for \"walking\"",
+   "category": "Rising searches for \"sleep\"",
    "news": []
   },
   {
-   "query": "goata walking",
+   "query": "sleep pod for adults",
    "volume": 0,
    "increase": 50,
    "rise": "+50%",
    "related": [
-    "walking"
+    "sleep"
    ],
-   "category": "Rising searches for \"walking\"",
+   "category": "Rising searches for \"sleep\"",
    "news": []
   },
   {
-   "query": "walking dead spin offs",
+   "query": "premier league scores and standings",
    "volume": 0,
    "increase": 50,
    "rise": "+50%",
    "related": [
-    "walking"
+    "sleep"
    ],
-   "category": "Rising searches for \"walking\"",
+   "category": "Rising searches for \"sleep\"",
    "news": []
   },
   {
-   "query": "the walking dead spin offs",
+   "query": "nodpod weighted sleep mask",
    "volume": 0,
    "increase": 40,
    "rise": "+40%",
    "related": [
-    "walking"
+    "sleep"
    ],
-   "category": "Rising searches for \"walking\"",
+   "category": "Rising searches for \"sleep\"",
    "news": []
   },
   {
-   "query": "walking in the air lyrics",
+   "query": "best movies to watch on weekend",
    "volume": 0,
    "increase": 40,
    "rise": "+40%",
    "related": [
-    "walking"
+    "sleep"
    ],
-   "category": "Rising searches for \"walking\"",
+   "category": "Rising searches for \"sleep\"",
+   "news": []
+  },
+  {
+   "query": "magnesium gua sha",
+   "volume": 0,
+   "increase": 1200,
+   "rise": "+1,200%",
+   "related": [
+    "magnesium"
+   ],
+   "category": "Rising searches for \"magnesium\"",
+   "news": []
+  },
+  {
+   "query": "flamingo magnesium guasha",
+   "volume": 0,
+   "increase": 1100,
+   "rise": "+1,100%",
+   "related": [
+    "magnesium"
+   ],
+   "category": "Rising searches for \"magnesium\"",
+   "news": []
+  },
+  {
+   "query": "flamingo magnesium gua sha",
+   "volume": 0,
+   "increase": 1000,
+   "rise": "+1,000%",
+   "related": [
+    "magnesium"
+   ],
+   "category": "Rising searches for \"magnesium\"",
+   "news": []
+  },
+  {
+   "query": "magnesium chloride ice melt",
+   "volume": 0,
+   "increase": 160,
+   "rise": "+160%",
+   "related": [
+    "magnesium"
+   ],
+   "category": "Rising searches for \"magnesium\"",
+   "news": []
+  },
+  {
+   "query": "what does magnesium citrate do for the body",
+   "volume": 0,
+   "increase": 90,
+   "rise": "+90%",
+   "related": [
+    "magnesium"
+   ],
+   "category": "Rising searches for \"magnesium\"",
+   "news": []
+  },
+  {
+   "query": "calcium magnesium acetate",
+   "volume": 0,
+   "increase": 90,
+   "rise": "+90%",
+   "related": [
+    "magnesium"
+   ],
+   "category": "Rising searches for \"magnesium\"",
+   "news": []
+  },
+  {
+   "query": "explain the health benefits, medical uses, and side effects of magnesium citrate",
+   "volume": 0,
+   "increase": 80,
+   "rise": "+80%",
+   "related": [
+    "magnesium"
+   ],
+   "category": "Rising searches for \"magnesium\"",
+   "news": []
+  },
+  {
+   "query": "natures truth magnesium glycinate",
+   "volume": 0,
+   "increase": 70,
+   "rise": "+70%",
+   "related": [
+    "magnesium"
+   ],
+   "category": "Rising searches for \"magnesium\"",
+   "news": []
+  },
+  {
+   "query": "too much magnesium glycinate side effects",
+   "volume": 0,
+   "increase": 60,
+   "rise": "+60%",
+   "related": [
+    "magnesium"
+   ],
+   "category": "Rising searches for \"magnesium\"",
+   "news": []
+  },
+  {
+   "query": "magnesium oxide 400mg",
+   "volume": 0,
+   "increase": 60,
+   "rise": "+60%",
+   "related": [
+    "magnesium"
+   ],
+   "category": "Rising searches for \"magnesium\"",
+   "news": []
+  },
+  {
+   "query": "explain the health benefits, dosage, and side effects of magnesium glycinate",
+   "volume": 0,
+   "increase": 50,
+   "rise": "+50%",
+   "related": [
+    "magnesium"
+   ],
+   "category": "Rising searches for \"magnesium\"",
+   "news": []
+  },
+  {
+   "query": "alo magnesium spray",
+   "volume": 0,
+   "increase": 50,
+   "rise": "+50%",
+   "related": [
+    "magnesium"
+   ],
+   "category": "Rising searches for \"magnesium\"",
+   "news": []
+  },
+  {
+   "query": "spectrum 5 magnesium complex",
+   "volume": 0,
+   "increase": 50,
+   "rise": "+50%",
+   "related": [
+    "magnesium"
+   ],
+   "category": "Rising searches for \"magnesium\"",
+   "news": []
+  },
+  {
+   "query": "gold seal magnesium complete",
+   "volume": 0,
+   "increase": 40,
+   "rise": "+40%",
+   "related": [
+    "magnesium"
+   ],
+   "category": "Rising searches for \"magnesium\"",
+   "news": []
+  },
+  {
+   "query": "nuvapure magnesium",
+   "volume": 0,
+   "increase": 40,
+   "rise": "+40%",
+   "related": [
+    "magnesium"
+   ],
+   "category": "Rising searches for \"magnesium\"",
+   "news": []
+  },
+  {
+   "query": "what does magnesium citrate do",
+   "volume": 0,
+   "increase": 40,
+   "rise": "+40%",
+   "related": [
+    "magnesium"
+   ],
+   "category": "Rising searches for \"magnesium\"",
+   "news": []
+  },
+  {
+   "query": "milk of magnesia vs magnesium citrate",
+   "volume": 0,
+   "increase": 40,
+   "rise": "+40%",
+   "related": [
+    "magnesium"
+   ],
+   "category": "Rising searches for \"magnesium\"",
    "news": []
   }
  ],
  "items": [
   {
-   "query": "regal cinemas",
-   "volume": 5000,
-   "increase": 50,
-   "related": [],
+   "query": "dunkin tote bag",
+   "volume": 2000,
+   "increase": 200,
+   "related": [
+    "dunkin tote",
+    "dunkin free tote bag",
+    "dunkin tote bag 2026"
+   ],
    "category": "Food and Drink",
    "news": []
   },
   {
-   "query": "restaurant chain",
-   "volume": 20000,
-   "increase": 800,
+   "query": "syrup breakfast restaurant",
+   "volume": 1000,
+   "increase": 200,
    "related": [],
    "category": "Food and Drink",
    "news": []
@@ -362,61 +399,9 @@
    "news": []
   },
   {
-   "query": "industry",
-   "volume": 500,
-   "increase": 100,
-   "related": [],
-   "category": "Food and Drink",
-   "news": []
-  },
-  {
-   "query": "walmart canned peaches recall",
-   "volume": 5000,
-   "increase": 500,
-   "related": [],
-   "category": "Food and Drink",
-   "news": []
-  },
-  {
-   "query": "drink",
-   "volume": 2000,
-   "increase": 100,
-   "related": [
-    "dunkin new donut"
-   ],
-   "category": "Food and Drink",
-   "news": []
-  },
-  {
-   "query": "fda listeria recall frozen biscuits",
-   "volume": 2000,
-   "increase": 75,
-   "related": [],
-   "category": "Food and Drink",
-   "news": []
-  },
-  {
    "query": "chipotle",
-   "volume": 2000,
-   "increase": 100,
-   "related": [
-    "chipotle mexican grill"
-   ],
-   "category": "Food and Drink",
-   "news": []
-  },
-  {
-   "query": "edible arrangements",
-   "volume": 2000,
-   "increase": 75,
-   "related": [],
-   "category": "Food and Drink",
-   "news": []
-  },
-  {
-   "query": "restaurant",
    "volume": 1000,
-   "increase": 300,
+   "increase": 100,
    "related": [],
    "category": "Food and Drink",
    "news": []
@@ -430,30 +415,6 @@
    "news": []
   },
   {
-   "query": "allrecipes",
-   "volume": 500,
-   "increase": 75,
-   "related": [],
-   "category": "Food and Drink",
-   "news": []
-  },
-  {
-   "query": "bobby flay",
-   "volume": 1000,
-   "increase": 200,
-   "related": [],
-   "category": "Food and Drink",
-   "news": []
-  },
-  {
-   "query": "guy fieri",
-   "volume": 200,
-   "increase": 75,
-   "related": [],
-   "category": "Food and Drink",
-   "news": []
-  },
-  {
    "query": "boston",
    "volume": 200,
    "increase": 50,
@@ -462,20 +423,20 @@
    "news": []
   },
   {
-   "query": "sandusky register",
-   "volume": 200,
+   "query": "ny times",
+   "volume": 100,
    "increase": 50,
    "related": [],
    "category": "Food and Drink",
    "news": []
   },
   {
-   "query": "anthrax",
-   "volume": 20000,
-   "increase": 300,
+   "query": "glemway",
+   "volume": 5000,
+   "increase": 75,
    "related": [
-    "hippo meat",
-    "hippo meat anthrax kenya"
+    "fda new weight loss medication",
+    "1"
    ],
    "category": "Health",
    "news": []
@@ -485,7 +446,6 @@
    "volume": 10000,
    "increase": 100,
    "related": [
-    "mrna stock",
     "moderna",
     "mrna"
    ],
@@ -493,49 +453,15 @@
    "news": []
   },
   {
-   "query": "glemway",
-   "volume": 1000,
-   "increase": 50,
-   "related": [
-    "fda new weight loss medication"
-   ],
-   "category": "Health",
-   "news": []
-  },
-  {
-   "query": "vaccine monitoring",
-   "volume": 2000,
-   "increase": 400,
-   "related": [],
-   "category": "Health",
-   "news": []
-  },
-  {
-   "query": "top 5 news",
+   "query": "wisconsin measles amish outbreak",
    "volume": 500,
-   "increase": 200,
+   "increase": 75,
    "related": [],
    "category": "Health",
    "news": []
   },
   {
    "query": "covid test",
-   "volume": 200,
-   "increase": 50,
-   "related": [],
-   "category": "Health",
-   "news": []
-  },
-  {
-   "query": "new covid variant symptoms",
-   "volume": 100,
-   "increase": 50,
-   "related": [],
-   "category": "Health",
-   "news": []
-  },
-  {
-   "query": "galleri blood test",
    "volume": 100,
    "increase": 50,
    "related": [],
