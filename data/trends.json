@@ -1,375 +1,218 @@
 {
- "date": "2026-12-19",
+ "date": "2026-12-20",
  "themes": [
-  "sleep",
-  "magnesium"
+  "creatine",
+  "fiber"
  ],
  "rising": [
   {
-   "query": "trump g20 sleep",
-   "volume": 0,
-   "increase": 11300,
-   "rise": "Breakout",
-   "related": [
-    "sleep"
-   ],
-   "category": "Rising searches for \"sleep\"",
-   "news": []
-  },
-  {
-   "query": "samsung smartwatch sleep apnea study",
-   "volume": 0,
-   "increase": 1300,
-   "rise": "+1,300%",
-   "related": [
-    "sleep"
-   ],
-   "category": "Rising searches for \"sleep\"",
-   "news": []
-  },
-  {
-   "query": "what happens when you sleep naked",
-   "volume": 0,
-   "increase": 750,
-   "rise": "+750%",
-   "related": [
-    "sleep"
-   ],
-   "category": "Rising searches for \"sleep\"",
-   "news": []
-  },
-  {
-   "query": "what happens to your body when you sleep naked",
-   "volume": 0,
-   "increase": 700,
-   "rise": "+700%",
-   "related": [
-    "sleep"
-   ],
-   "category": "Rising searches for \"sleep\"",
-   "news": []
-  },
-  {
-   "query": "arthur sleep slippers",
-   "volume": 0,
-   "increase": 300,
-   "rise": "+300%",
-   "related": [
-    "sleep"
-   ],
-   "category": "Rising searches for \"sleep\"",
-   "news": []
-  },
-  {
-   "query": "trump sleep",
-   "volume": 0,
-   "increase": 250,
-   "rise": "+250%",
-   "related": [
-    "sleep"
-   ],
-   "category": "Rising searches for \"sleep\"",
-   "news": []
-  },
-  {
-   "query": "dr teal's sleep spray",
-   "volume": 0,
-   "increase": 190,
-   "rise": "+190%",
-   "related": [
-    "sleep"
-   ],
-   "category": "Rising searches for \"sleep\"",
-   "news": []
-  },
-  {
-   "query": "anker sleep earbuds 4",
-   "volume": 0,
-   "increase": 90,
-   "rise": "+90%",
-   "related": [
-    "sleep"
-   ],
-   "category": "Rising searches for \"sleep\"",
-   "news": []
-  },
-  {
-   "query": "interesting facts about space",
+   "query": "lemme creatine",
    "volume": 0,
    "increase": 60,
    "rise": "+60%",
    "related": [
-    "sleep"
+    "creatine"
    ],
-   "category": "Rising searches for \"sleep\"",
+   "category": "Rising searches for \"creatine\"",
    "news": []
   },
   {
-   "query": "no sleep til christmas",
+   "query": "can i bring creatine on a plane",
+   "volume": 0,
+   "increase": 60,
+   "rise": "+60%",
+   "related": [
+    "creatine"
+   ],
+   "category": "Rising searches for \"creatine\"",
+   "news": []
+  },
+  {
+   "query": "momentus creatine",
+   "volume": 0,
+   "increase": 60,
+   "rise": "+60%",
+   "related": [
+    "creatine"
+   ],
+   "category": "Rising searches for \"creatine\"",
+   "news": []
+  },
+  {
+   "query": "lemme creatine gummies",
    "volume": 0,
    "increase": 50,
    "rise": "+50%",
    "related": [
-    "sleep"
+    "creatine"
    ],
-   "category": "Rising searches for \"sleep\"",
+   "category": "Rising searches for \"creatine\"",
    "news": []
   },
   {
-   "query": "top books to read this year",
-   "volume": 0,
-   "increase": 50,
-   "rise": "+50%",
-   "related": [
-    "sleep"
-   ],
-   "category": "Rising searches for \"sleep\"",
-   "news": []
-  },
-  {
-   "query": "lemme sleep",
-   "volume": 0,
-   "increase": 50,
-   "rise": "+50%",
-   "related": [
-    "sleep"
-   ],
-   "category": "Rising searches for \"sleep\"",
-   "news": []
-  },
-  {
-   "query": "sleep pod for adults",
-   "volume": 0,
-   "increase": 50,
-   "rise": "+50%",
-   "related": [
-    "sleep"
-   ],
-   "category": "Rising searches for \"sleep\"",
-   "news": []
-  },
-  {
-   "query": "premier league scores and standings",
-   "volume": 0,
-   "increase": 50,
-   "rise": "+50%",
-   "related": [
-    "sleep"
-   ],
-   "category": "Rising searches for \"sleep\"",
-   "news": []
-  },
-  {
-   "query": "nodpod weighted sleep mask",
+   "query": "orgain creatine reviews",
    "volume": 0,
    "increase": 40,
    "rise": "+40%",
    "related": [
-    "sleep"
+    "creatine"
    ],
-   "category": "Rising searches for \"sleep\"",
+   "category": "Rising searches for \"creatine\"",
    "news": []
   },
   {
-   "query": "best movies to watch on weekend",
+   "query": "tropical tree fiber used to stuff mattresses",
    "volume": 0,
-   "increase": 40,
-   "rise": "+40%",
+   "increase": 14050,
+   "rise": "Breakout",
    "related": [
-    "sleep"
+    "fiber"
    ],
-   "category": "Rising searches for \"sleep\"",
+   "category": "Rising searches for \"fiber\"",
    "news": []
   },
   {
-   "query": "magnesium gua sha",
+   "query": "tough fiber crossword clue",
    "volume": 0,
-   "increase": 1200,
-   "rise": "+1,200%",
+   "increase": 4250,
+   "rise": "+4,250%",
    "related": [
-    "magnesium"
+    "fiber"
    ],
-   "category": "Rising searches for \"magnesium\"",
+   "category": "Rising searches for \"fiber\"",
    "news": []
   },
   {
-   "query": "flamingo magnesium guasha",
+   "query": "midling meathead boxer",
    "volume": 0,
-   "increase": 1100,
-   "rise": "+1,100%",
+   "increase": 3650,
+   "rise": "+3,650%",
    "related": [
-    "magnesium"
+    "fiber"
    ],
-   "category": "Rising searches for \"magnesium\"",
+   "category": "Rising searches for \"fiber\"",
    "news": []
   },
   {
-   "query": "flamingo magnesium gua sha",
+   "query": "natural red food coloring",
    "volume": 0,
-   "increase": 1000,
-   "rise": "+1,000%",
+   "increase": 2550,
+   "rise": "+2,550%",
    "related": [
-    "magnesium"
+    "fiber"
    ],
-   "category": "Rising searches for \"magnesium\"",
+   "category": "Rising searches for \"fiber\"",
    "news": []
   },
   {
-   "query": "magnesium chloride ice melt",
+   "query": "peppery orange-red dye",
    "volume": 0,
-   "increase": 160,
-   "rise": "+160%",
+   "increase": 2500,
+   "rise": "+2,500%",
    "related": [
-    "magnesium"
+    "fiber"
    ],
-   "category": "Rising searches for \"magnesium\"",
+   "category": "Rising searches for \"fiber\"",
    "news": []
   },
   {
-   "query": "what does magnesium citrate do for the body",
+   "query": "glo fiber outage",
+   "volume": 0,
+   "increase": 1150,
+   "rise": "+1,150%",
+   "related": [
+    "fiber"
+   ],
+   "category": "Rising searches for \"fiber\"",
+   "news": []
+  },
+  {
+   "query": "fiber optic internet near me",
+   "volume": 0,
+   "increase": 100,
+   "rise": "+100%",
+   "related": [
+    "fiber"
+   ],
+   "category": "Rising searches for \"fiber\"",
+   "news": []
+  },
+  {
+   "query": "glo fiber",
    "volume": 0,
    "increase": 90,
    "rise": "+90%",
    "related": [
-    "magnesium"
+    "fiber"
    ],
-   "category": "Rising searches for \"magnesium\"",
+   "category": "Rising searches for \"fiber\"",
    "news": []
   },
   {
-   "query": "calcium magnesium acetate",
-   "volume": 0,
-   "increase": 90,
-   "rise": "+90%",
-   "related": [
-    "magnesium"
-   ],
-   "category": "Rising searches for \"magnesium\"",
-   "news": []
-  },
-  {
-   "query": "explain the health benefits, medical uses, and side effects of magnesium citrate",
-   "volume": 0,
-   "increase": 80,
-   "rise": "+80%",
-   "related": [
-    "magnesium"
-   ],
-   "category": "Rising searches for \"magnesium\"",
-   "news": []
-  },
-  {
-   "query": "natures truth magnesium glycinate",
+   "query": "fiber jelly stick",
    "volume": 0,
    "increase": 70,
    "rise": "+70%",
    "related": [
-    "magnesium"
+    "fiber"
    ],
-   "category": "Rising searches for \"magnesium\"",
+   "category": "Rising searches for \"fiber\"",
    "news": []
   },
   {
-   "query": "too much magnesium glycinate side effects",
+   "query": "oec fiber",
    "volume": 0,
    "increase": 60,
    "rise": "+60%",
    "related": [
-    "magnesium"
+    "fiber"
    ],
-   "category": "Rising searches for \"magnesium\"",
+   "category": "Rising searches for \"fiber\"",
    "news": []
   },
   {
-   "query": "magnesium oxide 400mg",
+   "query": "lemme fiber",
    "volume": 0,
    "increase": 60,
    "rise": "+60%",
    "related": [
-    "magnesium"
+    "fiber"
    ],
-   "category": "Rising searches for \"magnesium\"",
+   "category": "Rising searches for \"fiber\"",
    "news": []
   },
   {
-   "query": "explain the health benefits, dosage, and side effects of magnesium glycinate",
-   "volume": 0,
-   "increase": 50,
-   "rise": "+50%",
-   "related": [
-    "magnesium"
-   ],
-   "category": "Rising searches for \"magnesium\"",
-   "news": []
-  },
-  {
-   "query": "alo magnesium spray",
-   "volume": 0,
-   "increase": 50,
-   "rise": "+50%",
-   "related": [
-    "magnesium"
-   ],
-   "category": "Rising searches for \"magnesium\"",
-   "news": []
-  },
-  {
-   "query": "spectrum 5 magnesium complex",
-   "volume": 0,
-   "increase": 50,
-   "rise": "+50%",
-   "related": [
-    "magnesium"
-   ],
-   "category": "Rising searches for \"magnesium\"",
-   "news": []
-  },
-  {
-   "query": "gold seal magnesium complete",
+   "query": "upcountry fiber",
    "volume": 0,
    "increase": 40,
    "rise": "+40%",
    "related": [
-    "magnesium"
+    "fiber"
    ],
-   "category": "Rising searches for \"magnesium\"",
+   "category": "Rising searches for \"fiber\"",
    "news": []
   },
   {
-   "query": "nuvapure magnesium",
+   "query": "fiber jelly",
    "volume": 0,
    "increase": 40,
    "rise": "+40%",
    "related": [
-    "magnesium"
+    "fiber"
    ],
-   "category": "Rising searches for \"magnesium\"",
-   "news": []
-  },
-  {
-   "query": "what does magnesium citrate do",
-   "volume": 0,
-   "increase": 40,
-   "rise": "+40%",
-   "related": [
-    "magnesium"
-   ],
-   "category": "Rising searches for \"magnesium\"",
-   "news": []
-  },
-  {
-   "query": "milk of magnesia vs magnesium citrate",
-   "volume": 0,
-   "increase": 40,
-   "rise": "+40%",
-   "related": [
-    "magnesium"
-   ],
-   "category": "Rising searches for \"magnesium\"",
+   "category": "Rising searches for \"fiber\"",
    "news": []
   }
  ],
  "items": [
+  {
+   "query": "royal caribbean dining no-show fee",
+   "volume": 20000,
+   "increase": 500,
+   "related": [],
+   "category": "Food and Drink",
+   "news": []
+  },
   {
    "query": "dunkin tote bag",
    "volume": 2000,
@@ -391,31 +234,7 @@
    "news": []
   },
   {
-   "query": "nutty buddy chewy granola bars",
-   "volume": 1000,
-   "increase": 300,
-   "related": [],
-   "category": "Food and Drink",
-   "news": []
-  },
-  {
-   "query": "chipotle",
-   "volume": 1000,
-   "increase": 100,
-   "related": [],
-   "category": "Food and Drink",
-   "news": []
-  },
-  {
-   "query": "dairy queen",
-   "volume": 500,
-   "increase": 200,
-   "related": [],
-   "category": "Food and Drink",
-   "news": []
-  },
-  {
-   "query": "boston",
+   "query": "lidl",
    "volume": 200,
    "increase": 50,
    "related": [],
@@ -423,37 +242,47 @@
    "news": []
   },
   {
-   "query": "ny times",
-   "volume": 100,
-   "increase": 50,
-   "related": [],
-   "category": "Food and Drink",
-   "news": []
-  },
-  {
-   "query": "glemway",
-   "volume": 5000,
-   "increase": 75,
-   "related": [
-    "fda new weight loss medication",
-    "1"
-   ],
-   "category": "Health",
-   "news": []
-  },
-  {
-   "query": "moderna stock",
+   "query": "rand paul blocks bipartisan bill",
    "volume": 10000,
-   "increase": 100,
-   "related": [
-    "moderna",
-    "mrna"
-   ],
+   "increase": 400,
+   "related": [],
    "category": "Health",
    "news": []
   },
   {
-   "query": "wisconsin measles amish outbreak",
+   "query": "very high covid wastewater states",
+   "volume": 5000,
+   "increase": 300,
+   "related": [],
+   "category": "Health",
+   "news": []
+  },
+  {
+   "query": "coronavirus",
+   "volume": 1000,
+   "increase": 100,
+   "related": [],
+   "category": "Health",
+   "news": []
+  },
+  {
+   "query": "erin andrews",
+   "volume": 1000,
+   "increase": 200,
+   "related": [],
+   "category": "Health",
+   "news": []
+  },
+  {
+   "query": "jennifer garner",
+   "volume": 1000,
+   "increase": 400,
+   "related": [],
+   "category": "Health",
+   "news": []
+  },
+  {
+   "query": "ladera ranch cancer cluster",
    "volume": 500,
    "increase": 75,
    "related": [],
@@ -461,9 +290,9 @@
    "news": []
   },
   {
-   "query": "covid test",
-   "volume": 100,
-   "increase": 50,
+   "query": "wisconsin measles amish outbreak",
+   "volume": 500,
+   "increase": 75,
    "related": [],
    "category": "Health",
    "news": []
