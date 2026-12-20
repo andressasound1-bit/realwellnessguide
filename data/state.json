@@ -12,7 +12,8 @@
   "What Happens When You Sleep Naked? What the Science Says",
   "Magnesium Glycinate: Sleep Hype, Form Differences, and Real Facts",
   "Do Sleep Sprays Work? What Science Says About Aromatherapy",
-  "Creatine Gummies: What Science Says About the Trending Supplement"
+  "Creatine Gummies: What Science Says About the Trending Supplement",
+  "What Is a Fiber Jelly Stick? The Science Behind the Trend"
  ],
  "photos": [
   "pb2067686",
@@ -26,7 +27,8 @@
   "pb2592247",
   "pb2032980",
   "pb1151351",
-  "pb1006694"
+  "pb1006694",
+  "pb1461615"
  ],
  "trends": [
   {
@@ -87,6 +89,10 @@
   },
   {
    "q": "lemme creatine gummies",
+   "d": "2026-12-20"
+  },
+  {
+   "q": "fiber jelly stick",
    "d": "2026-12-20"
   }
  ]
