@@ -15,7 +15,8 @@
   "Creatine Gummies: What Science Says About the Trending Supplement",
   "What Is a Fiber Jelly Stick? The Science Behind the Trend",
   "Can I Bring Creatine on a Plane? TSA Rules and Travel Tips",
-  "Lemme Fiber: Why It Is Trending and What the Science Says"
+  "Lemme Fiber: Why It Is Trending and What the Science Says",
+  "Calming Presence Habits: How to Build Everyday Groundedness"
  ],
  "photos": [
   "pb2067686",
@@ -32,7 +33,8 @@
   "pb1006694",
   "pb1461615",
   "pb5211227",
-  "pb639393"
+  "pb639393",
+  "pb5988427"
  ],
  "trends": [
   {
@@ -106,6 +108,10 @@
   {
    "q": "lemme fiber",
    "d": "2026-12-20"
+  },
+  {
+   "q": "calming presence habits",
+   "d": "2026-12-21"
   }
  ]
 }

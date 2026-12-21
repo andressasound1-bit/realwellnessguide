@@ -1,234 +1,270 @@
 {
- "date": "2026-12-20",
+ "date": "2026-12-21",
  "themes": [
-  "creatine",
-  "fiber"
+  "stress",
+  "habits"
  ],
  "rising": [
   {
-   "query": "lemme creatine",
+   "query": "mitochondrial ribosome stalling stress response",
    "volume": 0,
-   "increase": 60,
-   "rise": "+60%",
+   "increase": 2300,
+   "rise": "+2,300%",
    "related": [
-    "creatine"
+    "stress"
    ],
-   "category": "Rising searches for \"creatine\"",
+   "category": "Rising searches for \"stress\"",
    "news": []
   },
   {
-   "query": "can i bring creatine on a plane",
+   "query": "mr squeals stress pig",
    "volume": 0,
-   "increase": 60,
-   "rise": "+60%",
+   "increase": 400,
+   "rise": "+400%",
    "related": [
-    "creatine"
+    "stress"
    ],
-   "category": "Rising searches for \"creatine\"",
+   "category": "Rising searches for \"stress\"",
    "news": []
   },
   {
-   "query": "momentus creatine",
+   "query": "stress pig",
    "volume": 0,
-   "increase": 60,
-   "rise": "+60%",
+   "increase": 170,
+   "rise": "+170%",
    "related": [
-    "creatine"
+    "stress"
    ],
-   "category": "Rising searches for \"creatine\"",
+   "category": "Rising searches for \"stress\"",
    "news": []
   },
   {
-   "query": "lemme creatine gummies",
+   "query": "post traumatic stress disorder",
    "volume": 0,
-   "increase": 50,
-   "rise": "+50%",
+   "increase": 130,
+   "rise": "+130%",
    "related": [
-    "creatine"
+    "stress"
    ],
-   "category": "Rising searches for \"creatine\"",
+   "category": "Rising searches for \"stress\"",
    "news": []
   },
   {
-   "query": "orgain creatine reviews",
+   "query": "stress relief gifts",
    "volume": 0,
    "increase": 40,
    "rise": "+40%",
    "related": [
-    "creatine"
+    "stress"
    ],
-   "category": "Rising searches for \"creatine\"",
+   "category": "Rising searches for \"stress\"",
    "news": []
   },
   {
-   "query": "tropical tree fiber used to stuff mattresses",
+   "query": "can stress make your period late",
    "volume": 0,
-   "increase": 14050,
+   "increase": 40,
+   "rise": "+40%",
+   "related": [
+    "stress"
+   ],
+   "category": "Rising searches for \"stress\"",
+   "news": []
+  },
+  {
+   "query": "less stress instructional services",
+   "volume": 0,
+   "increase": 40,
+   "rise": "+40%",
+   "related": [
+    "stress"
+   ],
+   "category": "Rising searches for \"stress\"",
+   "news": []
+  },
+  {
+   "query": "mark hyman longevity habits",
+   "volume": 0,
+   "increase": 401200,
    "rise": "Breakout",
    "related": [
-    "fiber"
+    "habits"
    ],
-   "category": "Rising searches for \"fiber\"",
+   "category": "Rising searches for \"habits\"",
    "news": []
   },
   {
-   "query": "tough fiber crossword clue",
+   "query": "calming presence habits",
    "volume": 0,
-   "increase": 4250,
-   "rise": "+4,250%",
+   "increase": 190800,
+   "rise": "Breakout",
    "related": [
-    "fiber"
+    "habits"
    ],
-   "category": "Rising searches for \"fiber\"",
+   "category": "Rising searches for \"habits\"",
    "news": []
   },
   {
-   "query": "midling meathead boxer",
+   "query": "holiday habits happy couples",
    "volume": 0,
-   "increase": 3650,
-   "rise": "+3,650%",
+   "increase": 120450,
+   "rise": "Breakout",
    "related": [
-    "fiber"
+    "habits"
    ],
-   "category": "Rising searches for \"fiber\"",
+   "category": "Rising searches for \"habits\"",
    "news": []
   },
   {
-   "query": "natural red food coloring",
+   "query": "habits for tidy closets",
    "volume": 0,
-   "increase": 2550,
-   "rise": "+2,550%",
+   "increase": 20250,
+   "rise": "Breakout",
    "related": [
-    "fiber"
+    "habits"
    ],
-   "category": "Rising searches for \"fiber\"",
+   "category": "Rising searches for \"habits\"",
    "news": []
   },
   {
-   "query": "peppery orange-red dye",
+   "query": "wild crow eating habits",
    "volume": 0,
-   "increase": 2500,
-   "rise": "+2,500%",
+   "increase": 17100,
+   "rise": "Breakout",
    "related": [
-    "fiber"
+    "habits"
    ],
-   "category": "Rising searches for \"fiber\"",
+   "category": "Rising searches for \"habits\"",
    "news": []
   },
   {
-   "query": "glo fiber outage",
+   "query": "compare youtube shorts and long-form videos for mobile viewing habits",
    "volume": 0,
-   "increase": 1150,
-   "rise": "+1,150%",
+   "increase": 6750,
+   "rise": "Breakout",
    "related": [
-    "fiber"
+    "habits"
    ],
-   "category": "Rising searches for \"fiber\"",
+   "category": "Rising searches for \"habits\"",
    "news": []
   },
   {
-   "query": "fiber optic internet near me",
+   "query": "grandparent habits for school holidays",
    "volume": 0,
-   "increase": 100,
-   "rise": "+100%",
+   "increase": 3350,
+   "rise": "+3,350%",
    "related": [
-    "fiber"
+    "habits"
    ],
-   "category": "Rising searches for \"fiber\"",
+   "category": "Rising searches for \"habits\"",
    "news": []
   },
   {
-   "query": "glo fiber",
+   "query": "trump sleeping habits",
    "volume": 0,
-   "increase": 90,
-   "rise": "+90%",
+   "increase": 950,
+   "rise": "+950%",
    "related": [
-    "fiber"
+    "habits"
    ],
-   "category": "Rising searches for \"fiber\"",
+   "category": "Rising searches for \"habits\"",
    "news": []
   },
   {
-   "query": "fiber jelly stick",
+   "query": "books similar to atomic habits",
    "volume": 0,
-   "increase": 70,
-   "rise": "+70%",
+   "increase": 120,
+   "rise": "+120%",
    "related": [
-    "fiber"
+    "habits"
    ],
-   "category": "Rising searches for \"fiber\"",
+   "category": "Rising searches for \"habits\"",
    "news": []
   },
   {
-   "query": "oec fiber",
+   "query": "keystone habits",
+   "volume": 0,
+   "increase": 110,
+   "rise": "+110%",
+   "related": [
+    "habits"
+   ],
+   "category": "Rising searches for \"habits\"",
+   "news": []
+  },
+  {
+   "query": "atomic habits calendar",
+   "volume": 0,
+   "increase": 80,
+   "rise": "+80%",
+   "related": [
+    "habits"
+   ],
+   "category": "Rising searches for \"habits\"",
+   "news": []
+  },
+  {
+   "query": "atomic habits daily calendar",
    "volume": 0,
    "increase": 60,
    "rise": "+60%",
    "related": [
-    "fiber"
+    "habits"
    ],
-   "category": "Rising searches for \"fiber\"",
+   "category": "Rising searches for \"habits\"",
    "news": []
   },
   {
-   "query": "lemme fiber",
+   "query": "books like atomic habits",
    "volume": 0,
    "increase": 60,
    "rise": "+60%",
    "related": [
-    "fiber"
+    "habits"
    ],
-   "category": "Rising searches for \"fiber\"",
-   "news": []
-  },
-  {
-   "query": "upcountry fiber",
-   "volume": 0,
-   "increase": 40,
-   "rise": "+40%",
-   "related": [
-    "fiber"
-   ],
-   "category": "Rising searches for \"fiber\"",
-   "news": []
-  },
-  {
-   "query": "fiber jelly",
-   "volume": 0,
-   "increase": 40,
-   "rise": "+40%",
-   "related": [
-    "fiber"
-   ],
-   "category": "Rising searches for \"fiber\"",
+   "category": "Rising searches for \"habits\"",
    "news": []
   }
  ],
  "items": [
   {
-   "query": "royal caribbean dining no-show fee",
-   "volume": 20000,
-   "increase": 500,
+   "query": "costco prepared foods taste test",
+   "volume": 10000,
+   "increase": 400,
    "related": [],
    "category": "Food and Drink",
    "news": []
   },
   {
-   "query": "dunkin tote bag",
-   "volume": 2000,
-   "increase": 200,
+   "query": "buffalo weather",
+   "volume": 20000,
+   "increase": 300,
    "related": [
-    "dunkin tote",
-    "dunkin free tote bag",
-    "dunkin tote bag 2026"
+    "jj watt"
    ],
    "category": "Food and Drink",
    "news": []
   },
   {
-   "query": "syrup breakfast restaurant",
+   "query": "benihana",
+   "volume": 2000,
+   "increase": 50,
+   "related": [],
+   "category": "Food and Drink",
+   "news": []
+  },
+  {
+   "query": "wegmans",
+   "volume": 2000,
+   "increase": 50,
+   "related": [],
+   "category": "Food and Drink",
+   "news": []
+  },
+  {
+   "query": "christkindlmarket",
    "volume": 1000,
-   "increase": 200,
+   "increase": 75,
    "related": [],
    "category": "Food and Drink",
    "news": []
@@ -242,17 +278,88 @@
    "news": []
   },
   {
-   "query": "rand paul blocks bipartisan bill",
-   "volume": 10000,
-   "increase": 400,
+   "query": "mers",
+   "volume": 2000,
+   "increase": 100,
+   "related": [
+    "mers virus cases china"
+   ],
+   "category": "Health",
+   "news": []
+  },
+  {
+   "query": "nicole saphier",
+   "volume": 2000,
+   "increase": 100,
    "related": [],
    "category": "Health",
    "news": []
   },
   {
-   "query": "very high covid wastewater states",
+   "query": "michael bolton",
+   "volume": 1000,
+   "increase": 100,
+   "related": [],
+   "category": "Health",
+   "news": []
+  },
+  {
+   "query": "mystery virus 2026",
+   "volume": 500,
+   "increase": 100,
+   "related": [],
+   "category": "Health",
+   "news": []
+  },
+  {
+   "query": "divorce drug vyvanse",
+   "volume": 2000,
+   "increase": 600,
+   "related": [],
+   "category": "Health",
+   "news": []
+  },
+  {
+   "query": "santa barbara half marathon",
    "volume": 5000,
+   "increase": 100,
+   "related": [],
+   "category": "Health",
+   "news": []
+  },
+  {
+   "query": "perijove covid",
+   "volume": 10000,
+   "increase": 400,
+   "related": [
+    "perijove covid map",
+    "very high covid wastewater states"
+   ],
+   "category": "Health",
+   "news": []
+  },
+  {
+   "query": "rand paul blocks bipartisan bill",
+   "volume": 10000,
    "increase": 300,
+   "related": [],
+   "category": "Health",
+   "news": []
+  },
+  {
+   "query": "erin andrews",
+   "volume": 2000,
+   "increase": 200,
+   "related": [
+    "erin andrews cancer"
+   ],
+   "category": "Health",
+   "news": []
+  },
+  {
+   "query": "ohio house bill 68",
+   "volume": 200,
+   "increase": 75,
    "related": [],
    "category": "Health",
    "news": []
@@ -266,9 +373,9 @@
    "news": []
   },
   {
-   "query": "erin andrews",
-   "volume": 1000,
-   "increase": 200,
+   "query": "enterovirus d68",
+   "volume": 500,
+   "increase": 50,
    "related": [],
    "category": "Health",
    "news": []
@@ -276,21 +383,21 @@
   {
    "query": "jennifer garner",
    "volume": 1000,
-   "increase": 400,
+   "increase": 300,
+   "related": [],
+   "category": "Health",
+   "news": []
+  },
+  {
+   "query": "jim kelly bills",
+   "volume": 500,
+   "increase": 100,
    "related": [],
    "category": "Health",
    "news": []
   },
   {
    "query": "ladera ranch cancer cluster",
-   "volume": 500,
-   "increase": 75,
-   "related": [],
-   "category": "Health",
-   "news": []
-  },
-  {
-   "query": "wisconsin measles amish outbreak",
    "volume": 500,
    "increase": 75,
    "related": [],
