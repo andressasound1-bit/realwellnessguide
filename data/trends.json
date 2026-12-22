@@ -1,228 +1,316 @@
 {
- "date": "2026-12-21",
+ "date": "2026-12-22",
  "themes": [
-  "stress",
-  "habits"
+  "meditation",
+  "workout"
  ],
  "rising": [
   {
-   "query": "mitochondrial ribosome stalling stress response",
+   "query": "winter solstice meditation",
    "volume": 0,
-   "increase": 2300,
-   "rise": "+2,300%",
+   "increase": 650,
+   "rise": "+650%",
    "related": [
-    "stress"
+    "meditation"
    ],
-   "category": "Rising searches for \"stress\"",
+   "category": "Rising searches for \"meditation\"",
    "news": []
   },
   {
-   "query": "mr squeals stress pig",
+   "query": "world meditation day 2026",
    "volume": 0,
-   "increase": 400,
-   "rise": "+400%",
+   "increase": 600,
+   "rise": "+600%",
    "related": [
-    "stress"
+    "meditation"
    ],
-   "category": "Rising searches for \"stress\"",
+   "category": "Rising searches for \"meditation\"",
    "news": []
   },
   {
-   "query": "stress pig",
+   "query": "winter solstice meditation script",
    "volume": 0,
-   "increase": 170,
-   "rise": "+170%",
+   "increase": 500,
+   "rise": "+500%",
    "related": [
-    "stress"
+    "meditation"
    ],
-   "category": "Rising searches for \"stress\"",
+   "category": "Rising searches for \"meditation\"",
    "news": []
   },
   {
-   "query": "post traumatic stress disorder",
+   "query": "world meditation day",
    "volume": 0,
-   "increase": 130,
-   "rise": "+130%",
+   "increase": 500,
+   "rise": "+500%",
    "related": [
-    "stress"
+    "meditation"
    ],
-   "category": "Rising searches for \"stress\"",
+   "category": "Rising searches for \"meditation\"",
    "news": []
   },
   {
-   "query": "stress relief gifts",
+   "query": "solstice meditation",
+   "volume": 0,
+   "increase": 450,
+   "rise": "+450%",
+   "related": [
+    "meditation"
+   ],
+   "category": "Rising searches for \"meditation\"",
+   "news": []
+  },
+  {
+   "query": "meditation for winter solstice",
+   "volume": 0,
+   "increase": 450,
+   "rise": "+450%",
+   "related": [
+    "meditation"
+   ],
+   "category": "Rising searches for \"meditation\"",
+   "news": []
+  },
+  {
+   "query": "meditation day",
+   "volume": 0,
+   "increase": 70,
+   "rise": "+70%",
+   "related": [
+    "meditation"
+   ],
+   "category": "Rising searches for \"meditation\"",
+   "news": []
+  },
+  {
+   "query": "transcendental meditation mantras",
+   "volume": 0,
+   "increase": 60,
+   "rise": "+60%",
+   "related": [
+    "meditation"
+   ],
+   "category": "Rising searches for \"meditation\"",
+   "news": []
+  },
+  {
+   "query": "sky breath meditation",
+   "volume": 0,
+   "increase": 60,
+   "rise": "+60%",
+   "related": [
+    "meditation"
+   ],
+   "category": "Rising searches for \"meditation\"",
+   "news": []
+  },
+  {
+   "query": "meditation music for healing",
+   "volume": 0,
+   "increase": 50,
+   "rise": "+50%",
+   "related": [
+    "meditation"
+   ],
+   "category": "Rising searches for \"meditation\"",
+   "news": []
+  },
+  {
+   "query": "manifest canyon meditation spot",
+   "volume": 0,
+   "increase": 50,
+   "rise": "+50%",
+   "related": [
+    "meditation"
+   ],
+   "category": "Rising searches for \"meditation\"",
+   "news": []
+  },
+  {
+   "query": "loving kindness meditation",
+   "volume": 0,
+   "increase": 50,
+   "rise": "+50%",
+   "related": [
+    "meditation"
+   ],
+   "category": "Rising searches for \"meditation\"",
+   "news": []
+  },
+  {
+   "query": "srf online meditation",
+   "volume": 0,
+   "increase": 50,
+   "rise": "+50%",
+   "related": [
+    "meditation"
+   ],
+   "category": "Rising searches for \"meditation\"",
+   "news": []
+  },
+  {
+   "query": "jutting cliff meditation location",
+   "volume": 0,
+   "increase": 50,
+   "rise": "+50%",
+   "related": [
+    "meditation"
+   ],
+   "category": "Rising searches for \"meditation\"",
+   "news": []
+  },
+  {
+   "query": "jutting cliff meditation gta 6 location",
    "volume": 0,
    "increase": 40,
    "rise": "+40%",
    "related": [
-    "stress"
+    "meditation"
    ],
-   "category": "Rising searches for \"stress\"",
+   "category": "Rising searches for \"meditation\"",
    "news": []
   },
   {
-   "query": "can stress make your period late",
+   "query": "srf online meditation calendar",
    "volume": 0,
    "increase": 40,
    "rise": "+40%",
    "related": [
-    "stress"
+    "meditation"
    ],
-   "category": "Rising searches for \"stress\"",
+   "category": "Rising searches for \"meditation\"",
    "news": []
   },
   {
-   "query": "less stress instructional services",
+   "query": "aa meditation for the day",
    "volume": 0,
    "increase": 40,
    "rise": "+40%",
    "related": [
-    "stress"
+    "meditation"
    ],
-   "category": "Rising searches for \"stress\"",
+   "category": "Rising searches for \"meditation\"",
    "news": []
   },
   {
-   "query": "mark hyman longevity habits",
+   "query": "pre workout breakfast nutrition science",
    "volume": 0,
-   "increase": 401200,
+   "increase": 24750,
    "rise": "Breakout",
    "related": [
-    "habits"
+    "workout"
    ],
-   "category": "Rising searches for \"habits\"",
+   "category": "Rising searches for \"workout\"",
    "news": []
   },
   {
-   "query": "calming presence habits",
+   "query": "matthew wright steelers workout",
    "volume": 0,
-   "increase": 190800,
-   "rise": "Breakout",
+   "increase": 2600,
+   "rise": "+2,600%",
    "related": [
-    "habits"
+    "workout"
    ],
-   "category": "Rising searches for \"habits\"",
+   "category": "Rising searches for \"workout\"",
    "news": []
   },
   {
-   "query": "holiday habits happy couples",
+   "query": "catch me if you can orange theory workout",
    "volume": 0,
-   "increase": 120450,
-   "rise": "Breakout",
+   "increase": 700,
+   "rise": "+700%",
    "related": [
-    "habits"
+    "workout"
    ],
-   "category": "Rising searches for \"habits\"",
+   "category": "Rising searches for \"workout\"",
    "news": []
   },
   {
-   "query": "habits for tidy closets",
+   "query": "workout programs for women",
    "volume": 0,
-   "increase": 20250,
-   "rise": "Breakout",
+   "increase": 600,
+   "rise": "+600%",
    "related": [
-    "habits"
+    "workout"
    ],
-   "category": "Rising searches for \"habits\"",
+   "category": "Rising searches for \"workout\"",
    "news": []
   },
   {
-   "query": "wild crow eating habits",
+   "query": "chris hemsworth workout routine",
    "volume": 0,
-   "increase": 17100,
-   "rise": "Breakout",
+   "increase": 550,
+   "rise": "+550%",
    "related": [
-    "habits"
+    "workout"
    ],
-   "category": "Rising searches for \"habits\"",
+   "category": "Rising searches for \"workout\"",
    "news": []
   },
   {
-   "query": "compare youtube shorts and long-form videos for mobile viewing habits",
+   "query": "chris hemsworth workout",
    "volume": 0,
-   "increase": 6750,
-   "rise": "Breakout",
+   "increase": 500,
+   "rise": "+500%",
    "related": [
-    "habits"
+    "workout"
    ],
-   "category": "Rising searches for \"habits\"",
+   "category": "Rising searches for \"workout\"",
    "news": []
   },
   {
-   "query": "grandparent habits for school holidays",
+   "query": "12 days of christmas crossfit workout",
    "volume": 0,
-   "increase": 3350,
-   "rise": "+3,350%",
+   "increase": 200,
+   "rise": "+200%",
    "related": [
-    "habits"
+    "workout"
    ],
-   "category": "Rising searches for \"habits\"",
+   "category": "Rising searches for \"workout\"",
    "news": []
   },
   {
-   "query": "trump sleeping habits",
+   "query": "12 days of christmas workout",
    "volume": 0,
-   "increase": 950,
-   "rise": "+950%",
+   "increase": 180,
+   "rise": "+180%",
    "related": [
-    "habits"
+    "workout"
    ],
-   "category": "Rising searches for \"habits\"",
+   "category": "Rising searches for \"workout\"",
    "news": []
   },
   {
-   "query": "books similar to atomic habits",
-   "volume": 0,
-   "increase": 120,
-   "rise": "+120%",
-   "related": [
-    "habits"
-   ],
-   "category": "Rising searches for \"habits\"",
-   "news": []
-  },
-  {
-   "query": "keystone habits",
+   "query": "hyperion pre workout",
    "volume": 0,
    "increase": 110,
    "rise": "+110%",
    "related": [
-    "habits"
+    "workout"
    ],
-   "category": "Rising searches for \"habits\"",
+   "category": "Rising searches for \"workout\"",
    "news": []
   },
   {
-   "query": "atomic habits calendar",
+   "query": "farmers walk workout",
    "volume": 0,
-   "increase": 80,
-   "rise": "+80%",
+   "increase": 70,
+   "rise": "+70%",
    "related": [
-    "habits"
+    "workout"
    ],
-   "category": "Rising searches for \"habits\"",
+   "category": "Rising searches for \"workout\"",
    "news": []
   },
   {
-   "query": "atomic habits daily calendar",
-   "volume": 0,
-   "increase": 60,
-   "rise": "+60%",
-   "related": [
-    "habits"
-   ],
-   "category": "Rising searches for \"habits\"",
-   "news": []
-  },
-  {
-   "query": "books like atomic habits",
+   "query": "rebounder workout",
    "volume": 0,
    "increase": 60,
    "rise": "+60%",
    "related": [
-    "habits"
+    "workout"
    ],
-   "category": "Rising searches for \"habits\"",
+   "category": "Rising searches for \"workout\"",
    "news": []
   }
  ],
@@ -230,23 +318,13 @@
   {
    "query": "costco prepared foods taste test",
    "volume": 10000,
-   "increase": 400,
+   "increase": 300,
    "related": [],
    "category": "Food and Drink",
    "news": []
   },
   {
-   "query": "buffalo weather",
-   "volume": 20000,
-   "increase": 300,
-   "related": [
-    "jj watt"
-   ],
-   "category": "Food and Drink",
-   "news": []
-  },
-  {
-   "query": "benihana",
+   "query": "wegmans",
    "volume": 2000,
    "increase": 50,
    "related": [],
@@ -254,7 +332,7 @@
    "news": []
   },
   {
-   "query": "wegmans",
+   "query": "benihana",
    "volume": 2000,
    "increase": 50,
    "related": [],
@@ -270,51 +348,83 @@
    "news": []
   },
   {
-   "query": "lidl",
-   "volume": 200,
-   "increase": 50,
-   "related": [],
-   "category": "Food and Drink",
-   "news": []
-  },
-  {
    "query": "mers",
-   "volume": 2000,
-   "increase": 100,
+   "volume": 20000,
+   "increase": 200,
    "related": [
+    "mers virus",
+    "what is mers",
+    "mers china",
+    "mers virus china",
+    "mystery virus 2026",
     "mers virus cases china"
    ],
    "category": "Health",
    "news": []
   },
   {
-   "query": "nicole saphier",
-   "volume": 2000,
-   "increase": 100,
-   "related": [],
-   "category": "Health",
-   "news": []
-  },
-  {
    "query": "michael bolton",
-   "volume": 1000,
-   "increase": 100,
+   "volume": 10000,
+   "increase": 200,
    "related": [],
    "category": "Health",
    "news": []
   },
   {
-   "query": "mystery virus 2026",
-   "volume": 500,
-   "increase": 100,
+   "query": "norovirus",
+   "volume": 10000,
+   "increase": 200,
    "related": [],
    "category": "Health",
    "news": []
   },
   {
-   "query": "divorce drug vyvanse",
+   "query": "flu a",
    "volume": 2000,
-   "increase": 600,
+   "increase": 50,
+   "related": [],
+   "category": "Health",
+   "news": []
+  },
+  {
+   "query": "influenza a",
+   "volume": 2000,
+   "increase": 50,
+   "related": [],
+   "category": "Health",
+   "news": []
+  },
+  {
+   "query": "hospital",
+   "volume": 10000,
+   "increase": 400,
+   "related": [
+    "daniel martingano",
+    "ap"
+   ],
+   "category": "Health",
+   "news": []
+  },
+  {
+   "query": "dementia",
+   "volume": 10000,
+   "increase": 400,
+   "related": [],
+   "category": "Health",
+   "news": []
+  },
+  {
+   "query": "nicole saphier",
+   "volume": 5000,
+   "increase": 100,
+   "related": [],
+   "category": "Health",
+   "news": []
+  },
+  {
+   "query": "mystery virus",
+   "volume": 2000,
+   "increase": 75,
    "related": [],
    "category": "Health",
    "news": []
@@ -328,20 +438,17 @@
    "news": []
   },
   {
-   "query": "perijove covid",
-   "volume": 10000,
-   "increase": 400,
-   "related": [
-    "perijove covid map",
-    "very high covid wastewater states"
-   ],
+   "query": "cholesterol",
+   "volume": 1000,
+   "increase": 75,
+   "related": [],
    "category": "Health",
    "news": []
   },
   {
-   "query": "rand paul blocks bipartisan bill",
-   "volume": 10000,
-   "increase": 300,
+   "query": "divorce drug vyvanse",
+   "volume": 2000,
+   "increase": 600,
    "related": [],
    "category": "Health",
    "news": []
@@ -357,24 +464,16 @@
    "news": []
   },
   {
-   "query": "ohio house bill 68",
+   "query": "perijove covid map",
+   "volume": 2000,
+   "increase": 400,
+   "related": [],
+   "category": "Health",
+   "news": []
+  },
+  {
+   "query": "síndrome respiratorio de oriente medio",
    "volume": 200,
-   "increase": 75,
-   "related": [],
-   "category": "Health",
-   "news": []
-  },
-  {
-   "query": "coronavirus",
-   "volume": 1000,
-   "increase": 100,
-   "related": [],
-   "category": "Health",
-   "news": []
-  },
-  {
-   "query": "enterovirus d68",
-   "volume": 500,
    "increase": 50,
    "related": [],
    "category": "Health",
@@ -389,17 +488,33 @@
    "news": []
   },
   {
-   "query": "jim kelly bills",
+   "query": "enterovirus d68",
    "volume": 500,
-   "increase": 100,
+   "increase": 50,
    "related": [],
    "category": "Health",
    "news": []
   },
   {
-   "query": "ladera ranch cancer cluster",
-   "volume": 500,
+   "query": "ohio house bill 68",
+   "volume": 200,
    "increase": 75,
+   "related": [],
+   "category": "Health",
+   "news": []
+  },
+  {
+   "query": "adhd",
+   "volume": 100,
+   "increase": 75,
+   "related": [],
+   "category": "Health",
+   "news": []
+  },
+  {
+   "query": "jim kelly bills",
+   "volume": 500,
+   "increase": 100,
    "related": [],
    "category": "Health",
    "news": []
