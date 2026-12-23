@@ -7,6 +7,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 import { ROOT, config, slugify, serializeFrontmatter, readPosts } from './lib.mjs';
 import { askAI, parseJson } from './ia.mjs';
+import { personalQuery, personalText } from './bloqueio.mjs';
 
 const DRY = process.argv.includes('--dry');
 const STATE_FILE = path.join(ROOT, 'data', 'state.json');
@@ -224,7 +225,7 @@ async function trendCandidates() {
   const seen = new Set();
   return all.filter(t => {
     const k = norm(t.query).trim();
-    if (!k || seen.has(k) || recent.has(k) || already(t.query)) return false;
+    if (!k || seen.has(k) || recent.has(k) || already(t.query) || personalQuery(t.query)) return false;
     seen.add(k); return true;
   }).slice(0, 70);
 }
@@ -260,11 +261,17 @@ ${posts.slice(-60).map(p => `- ${p.title} (keyword: ${p.keyword || p.trend?.quer
 Pick the ONE trending search that best fits our wellness publication and lets us write something genuinely useful and responsible in one of our categories:
 ${CAT_LIST}
 Searches marked "rising" are growing fast on Google Trends around wellness themes and usually fit best; product or brand searches are fine if the article explains the science behind the trend (no sales pitch).
-Good fits: food and nutrition questions, drinks, exercise and fitness trends, sleep, stress, mental wellbeing, habits, viral wellness trends, a celebrity's routine or diet as a hook to explain the science.
-Do NOT pick: specific diseases or outbreaks, drugs or medications, surgery, deaths, crime, politics, product recalls, sports results, anything where the honest article would be medical advice. If none fits, use -1.
-JSON: {"index": n, "why": "one sentence", "category": "slug", "format": "guide" if people want a how-to/answer, else "explainer", "keyword": "the main search keyword, based on the trending query", "angle": "what the article must answer: why it is trending, what the science says, practical takeaways", "pubmedQuery": "PubMed search for reviews (plain terms joined with AND)", "medlineTerm": "1-3 word MedlinePlus health topic"}`, { temperature: 0.3 }));
+Good fits: food and nutrition questions, drinks, exercise and fitness trends, sleep, stress, mental wellbeing, habits, viral wellness trends.
+Do NOT pick: anything about a real person (a celebrity, influencer, creator or coach: their age, body, health, relationships, money, routine or diet), specific diseases or outbreaks, drugs or medications, surgery, deaths, crime, politics, product recalls, sports results, anything where the honest article would be medical advice. If none fits, use -1.
+First work out what people typing this search really want. If the query is the name of a specific product, book, app, brand or program, the article must be about that exact thing, not a generic version of it.
+JSON: {"index": n, "why": "one sentence", "subject": "person" if the search is about a real person, "product" if it names a specific product/book/app/brand/program, else "topic", "searchIntent": "one sentence: what the searcher wants to find out", "category": "slug", "format": "guide" if people want a how-to/answer, else "explainer", "keyword": "the main search keyword, based on the trending query", "angle": "what the article must answer: why it is trending, what the science says, practical takeaways", "pubmedQuery": "PubMed search for reviews (plain terms joined with AND)", "medlineTerm": "1-3 word MedlinePlus health topic"}`, { temperature: 0.3 }));
   const c = cands[r.index];
   if (!c || !CATS.includes(r.category)) { console.log(`No trending search fits the site right now${r.why ? `: ${r.why}` : ''}.`); return null; }
+  if (r.subject === 'person' || personalQuery(r.keyword)) {
+    console.log(`Editorial lock: "${c.query}" is about a real person; skipping it.`);
+    state.trends = [...(state.trends || []), { q: c.query, d: today() }].slice(-300);
+    return tries < 3 ? plan(tries + 1) : null;
+  }
   const dup = sameAs(c.query) || sameAs(r.keyword || '');
   if (dup) {
     console.log(`"${c.query}" repeats the subject of "${dup.title}"; skipping it.`);
@@ -272,7 +279,7 @@ JSON: {"index": n, "why": "one sentence", "category": "slug", "format": "guide" 
     return tries < 3 ? plan(tries + 1) : null;
   }
   console.log(`Chosen trend: "${c.query}" — ${r.why}`);
-  return { trend: c, category: r.category, format: r.format === 'guide' ? 'guide' : 'explainer', topic: c.query, keyword: r.keyword, angle: r.angle, pubmedQuery: r.pubmedQuery, medlineTerm: r.medlineTerm };
+  return { trend: c, category: r.category, format: r.format === 'guide' ? 'guide' : 'explainer', topic: c.query, keyword: r.keyword, angle: r.angle, subject: r.subject || 'topic', searchIntent: r.searchIntent || '', pubmedQuery: r.pubmedQuery, medlineTerm: r.medlineTerm };
 }
 
 // ---------------- SEO check ----------------
@@ -350,7 +357,8 @@ async function main() {
 Format: ${p.format === 'guide' ? 'GUIDE — answer the question people are searching, thoroughly and practically' : 'EXPLAINER — why people are talking about it, what the science actually says (and does not say), and what readers can do'}.
 Make the article useful beyond the news cycle (evergreen value), while opening with why it is in the spotlight now.
 Main keyword: ${p.keyword}
-Angle: ${p.angle}
+Angle: ${p.angle}${p.searchIntent ? `\nWhat the searcher wants: ${p.searchIntent}` : ''}${p.subject === 'product' ? '\nThis search names a specific product. Say in the first paragraph what it is, do not treat it as a generic term, and do not guess its ingredients, price or features: if the evidence does not cover them, tell readers to check the label or the official site. Do not imply that studies tested this product unless they did.' : ''}
+Do not write about the age, body, relationships, money or private life of any real person.
 Category: ${p.category}
 Length: 1100-1500 words.
 
@@ -363,6 +371,13 @@ ${relatedBlock(p.category)}`, { temperature: 0.6 });
   if (!a.title || !a.body || a.body.split(/\s+/).length < 600) throw new Error('The AI returned an incomplete article.');
   a.keyword = (a.keyword || p.keyword || p.trend.query).trim();
   await seoCheck(a);
+  const personal = personalText(a);
+  if (personal) {
+    console.warn(`Editorial lock: the article mentions someone's private life ("${personal}"); nothing published.`);
+    state.trends = [...(state.trends || []), { q: p.trend.query, d: today() }].slice(-300);
+    fs.writeFileSync(STATE_FILE, JSON.stringify(state, null, 1));
+    return;
+  }
 
   const okUrls = new Set(ev.map(e => e.url)), okSlugs = new Set(posts.map(x => `/${x.slug}/`));
   const body = a.body.replace(/^#\s+.*\n+/, '').replace(/\[([^\]]+)\]\(([^)\s]+)\)/g, (m, t, u) => (okUrls.has(u) || okSlugs.has(u) ? m : t));
