@@ -23,7 +23,8 @@
   "Pre Workout Breakfast: The Science of Fueling Morning Workouts",
   "Farmers Walk Workout: Build Core Stability & Grip Strength",
   "Yoga Poses Names: A Practical Guide to Sanskrit, English, and Science",
-  "How Old Is Yoga with Adriene? The Science of Aging and Consistency"
+  "How Old Is Yoga with Adriene? The Science of Aging and Consistency",
+  "Understanding Cholesterol: What Science Says About Heart Health"
  ],
  "photos": [
   "pb2067686",
@@ -48,7 +49,8 @@
   "pb1839515",
   "pb592905",
   "pb1146281",
-  "pb2176668"
+  "pb2176668",
+  "pb2569257"
  ],
  "trends": [
   {
@@ -181,6 +183,10 @@
   },
   {
    "q": "how old is yoga with adriene",
+   "d": "2026-12-23"
+  },
+  {
+   "q": "cholesterol",
    "d": "2026-12-23"
   }
  ]
