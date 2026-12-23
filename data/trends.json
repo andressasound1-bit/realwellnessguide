@@ -1,377 +1,230 @@
 {
- "date": "2026-12-22",
+ "date": "2026-12-23",
  "themes": [
-  "meditation",
-  "workout"
+  "pilates",
+  "yoga"
  ],
  "rising": [
   {
-   "query": "winter solstice meditation",
+   "query": "how old is yoga with adriene",
    "volume": 0,
-   "increase": 650,
-   "rise": "+650%",
+   "increase": 1100,
+   "rise": "+1,100%",
    "related": [
-    "meditation"
+    "yoga"
    ],
-   "category": "Rising searches for \"meditation\"",
+   "category": "Rising searches for \"yoga\"",
    "news": []
   },
   {
-   "query": "world meditation day 2026",
+   "query": "alo yoga pro program",
    "volume": 0,
-   "increase": 600,
-   "rise": "+600%",
+   "increase": 400,
+   "rise": "+400%",
    "related": [
-    "meditation"
+    "yoga"
    ],
-   "category": "Rising searches for \"meditation\"",
+   "category": "Rising searches for \"yoga\"",
    "news": []
   },
   {
-   "query": "winter solstice meditation script",
+   "query": "lenovo yoga slim 7i ultra aura edition 388h x9",
    "volume": 0,
-   "increase": 500,
-   "rise": "+500%",
+   "increase": 400,
+   "rise": "+400%",
    "related": [
-    "meditation"
+    "yoga"
    ],
-   "category": "Rising searches for \"meditation\"",
+   "category": "Rising searches for \"yoga\"",
    "news": []
   },
   {
-   "query": "world meditation day",
+   "query": "winter solstice yoga",
    "volume": 0,
-   "increase": 500,
-   "rise": "+500%",
+   "increase": 350,
+   "rise": "+350%",
    "related": [
-    "meditation"
+    "yoga"
    ],
-   "category": "Rising searches for \"meditation\"",
+   "category": "Rising searches for \"yoga\"",
    "news": []
   },
   {
-   "query": "solstice meditation",
+   "query": "yoga pose crossword clue",
    "volume": 0,
-   "increase": 450,
-   "rise": "+450%",
+   "increase": 250,
+   "rise": "+250%",
    "related": [
-    "meditation"
+    "yoga"
    ],
-   "category": "Rising searches for \"meditation\"",
+   "category": "Rising searches for \"yoga\"",
    "news": []
   },
   {
-   "query": "meditation for winter solstice",
-   "volume": 0,
-   "increase": 450,
-   "rise": "+450%",
-   "related": [
-    "meditation"
-   ],
-   "category": "Rising searches for \"meditation\"",
-   "news": []
-  },
-  {
-   "query": "meditation day",
-   "volume": 0,
-   "increase": 70,
-   "rise": "+70%",
-   "related": [
-    "meditation"
-   ],
-   "category": "Rising searches for \"meditation\"",
-   "news": []
-  },
-  {
-   "query": "transcendental meditation mantras",
-   "volume": 0,
-   "increase": 60,
-   "rise": "+60%",
-   "related": [
-    "meditation"
-   ],
-   "category": "Rising searches for \"meditation\"",
-   "news": []
-  },
-  {
-   "query": "sky breath meditation",
-   "volume": 0,
-   "increase": 60,
-   "rise": "+60%",
-   "related": [
-    "meditation"
-   ],
-   "category": "Rising searches for \"meditation\"",
-   "news": []
-  },
-  {
-   "query": "meditation music for healing",
-   "volume": 0,
-   "increase": 50,
-   "rise": "+50%",
-   "related": [
-    "meditation"
-   ],
-   "category": "Rising searches for \"meditation\"",
-   "news": []
-  },
-  {
-   "query": "manifest canyon meditation spot",
-   "volume": 0,
-   "increase": 50,
-   "rise": "+50%",
-   "related": [
-    "meditation"
-   ],
-   "category": "Rising searches for \"meditation\"",
-   "news": []
-  },
-  {
-   "query": "loving kindness meditation",
-   "volume": 0,
-   "increase": 50,
-   "rise": "+50%",
-   "related": [
-    "meditation"
-   ],
-   "category": "Rising searches for \"meditation\"",
-   "news": []
-  },
-  {
-   "query": "srf online meditation",
-   "volume": 0,
-   "increase": 50,
-   "rise": "+50%",
-   "related": [
-    "meditation"
-   ],
-   "category": "Rising searches for \"meditation\"",
-   "news": []
-  },
-  {
-   "query": "jutting cliff meditation location",
-   "volume": 0,
-   "increase": 50,
-   "rise": "+50%",
-   "related": [
-    "meditation"
-   ],
-   "category": "Rising searches for \"meditation\"",
-   "news": []
-  },
-  {
-   "query": "jutting cliff meditation gta 6 location",
-   "volume": 0,
-   "increase": 40,
-   "rise": "+40%",
-   "related": [
-    "meditation"
-   ],
-   "category": "Rising searches for \"meditation\"",
-   "news": []
-  },
-  {
-   "query": "srf online meditation calendar",
-   "volume": 0,
-   "increase": 40,
-   "rise": "+40%",
-   "related": [
-    "meditation"
-   ],
-   "category": "Rising searches for \"meditation\"",
-   "news": []
-  },
-  {
-   "query": "aa meditation for the day",
-   "volume": 0,
-   "increase": 40,
-   "rise": "+40%",
-   "related": [
-    "meditation"
-   ],
-   "category": "Rising searches for \"meditation\"",
-   "news": []
-  },
-  {
-   "query": "pre workout breakfast nutrition science",
-   "volume": 0,
-   "increase": 24750,
-   "rise": "Breakout",
-   "related": [
-    "workout"
-   ],
-   "category": "Rising searches for \"workout\"",
-   "news": []
-  },
-  {
-   "query": "matthew wright steelers workout",
-   "volume": 0,
-   "increase": 2600,
-   "rise": "+2,600%",
-   "related": [
-    "workout"
-   ],
-   "category": "Rising searches for \"workout\"",
-   "news": []
-  },
-  {
-   "query": "catch me if you can orange theory workout",
-   "volume": 0,
-   "increase": 700,
-   "rise": "+700%",
-   "related": [
-    "workout"
-   ],
-   "category": "Rising searches for \"workout\"",
-   "news": []
-  },
-  {
-   "query": "workout programs for women",
-   "volume": 0,
-   "increase": 600,
-   "rise": "+600%",
-   "related": [
-    "workout"
-   ],
-   "category": "Rising searches for \"workout\"",
-   "news": []
-  },
-  {
-   "query": "chris hemsworth workout routine",
-   "volume": 0,
-   "increase": 550,
-   "rise": "+550%",
-   "related": [
-    "workout"
-   ],
-   "category": "Rising searches for \"workout\"",
-   "news": []
-  },
-  {
-   "query": "chris hemsworth workout",
-   "volume": 0,
-   "increase": 500,
-   "rise": "+500%",
-   "related": [
-    "workout"
-   ],
-   "category": "Rising searches for \"workout\"",
-   "news": []
-  },
-  {
-   "query": "12 days of christmas crossfit workout",
-   "volume": 0,
-   "increase": 200,
-   "rise": "+200%",
-   "related": [
-    "workout"
-   ],
-   "category": "Rising searches for \"workout\"",
-   "news": []
-  },
-  {
-   "query": "12 days of christmas workout",
-   "volume": 0,
-   "increase": 180,
-   "rise": "+180%",
-   "related": [
-    "workout"
-   ],
-   "category": "Rising searches for \"workout\"",
-   "news": []
-  },
-  {
-   "query": "hyperion pre workout",
+   "query": "daisy the yoga goat",
    "volume": 0,
    "increase": 110,
    "rise": "+110%",
    "related": [
-    "workout"
+    "yoga"
    ],
-   "category": "Rising searches for \"workout\"",
+   "category": "Rising searches for \"yoga\"",
    "news": []
   },
   {
-   "query": "farmers walk workout",
+   "query": "alo yoga near me",
+   "volume": 0,
+   "increase": 80,
+   "rise": "+80%",
+   "related": [
+    "yoga"
+   ],
+   "category": "Rising searches for \"yoga\"",
+   "news": []
+  },
+  {
+   "query": "puppy yoga philadelphia",
+   "volume": 0,
+   "increase": 80,
+   "rise": "+80%",
+   "related": [
+    "yoga"
+   ],
+   "category": "Rising searches for \"yoga\"",
+   "news": []
+  },
+  {
+   "query": "alo yoga store locations",
    "volume": 0,
    "increase": 70,
    "rise": "+70%",
    "related": [
-    "workout"
+    "yoga"
    ],
-   "category": "Rising searches for \"workout\"",
+   "category": "Rising searches for \"yoga\"",
    "news": []
   },
   {
-   "query": "rebounder workout",
+   "query": "yoga poses names",
    "volume": 0,
    "increase": 60,
    "rise": "+60%",
    "related": [
-    "workout"
+    "yoga"
    ],
-   "category": "Rising searches for \"workout\"",
+   "category": "Rising searches for \"yoga\"",
+   "news": []
+  },
+  {
+   "query": "two person yoga poses",
+   "volume": 0,
+   "increase": 60,
+   "rise": "+60%",
+   "related": [
+    "yoga"
+   ],
+   "category": "Rising searches for \"yoga\"",
+   "news": []
+  },
+  {
+   "query": "hot yoga republic",
+   "volume": 0,
+   "increase": 60,
+   "rise": "+60%",
+   "related": [
+    "yoga"
+   ],
+   "category": "Rising searches for \"yoga\"",
+   "news": []
+  },
+  {
+   "query": "yoga hosers",
+   "volume": 0,
+   "increase": 60,
+   "rise": "+60%",
+   "related": [
+    "yoga"
+   ],
+   "category": "Rising searches for \"yoga\"",
+   "news": []
+  },
+  {
+   "query": "asheville community yoga",
+   "volume": 0,
+   "increase": 50,
+   "rise": "+50%",
+   "related": [
+    "yoga"
+   ],
+   "category": "Rising searches for \"yoga\"",
+   "news": []
+  },
+  {
+   "query": "lotus position not yoga",
+   "volume": 0,
+   "increase": 40,
+   "rise": "+40%",
+   "related": [
+    "yoga"
+   ],
+   "category": "Rising searches for \"yoga\"",
+   "news": []
+  },
+  {
+   "query": "yoga six",
+   "volume": 0,
+   "increase": 40,
+   "rise": "+40%",
+   "related": [
+    "yoga"
+   ],
+   "category": "Rising searches for \"yoga\"",
    "news": []
   }
  ],
  "items": [
   {
-   "query": "costco prepared foods taste test",
-   "volume": 10000,
-   "increase": 300,
-   "related": [],
-   "category": "Food and Drink",
-   "news": []
-  },
-  {
-   "query": "wegmans",
-   "volume": 2000,
-   "increase": 50,
-   "related": [],
-   "category": "Food and Drink",
-   "news": []
-  },
-  {
-   "query": "benihana",
-   "volume": 2000,
-   "increase": 50,
-   "related": [],
-   "category": "Food and Drink",
-   "news": []
-  },
-  {
-   "query": "christkindlmarket",
-   "volume": 1000,
+   "query": "oreo",
+   "volume": 500,
    "increase": 75,
    "related": [],
    "category": "Food and Drink",
    "news": []
   },
   {
-   "query": "mers",
-   "volume": 20000,
-   "increase": 200,
-   "related": [
-    "mers virus",
-    "what is mers",
-    "mers china",
-    "mers virus china",
-    "mystery virus 2026",
-    "mers virus cases china"
-   ],
-   "category": "Health",
+   "query": "made in america david muir tonight",
+   "volume": 200,
+   "increase": 50,
+   "related": [],
+   "category": "Food and Drink",
    "news": []
   },
   {
-   "query": "michael bolton",
+   "query": "product recall",
+   "volume": 200,
+   "increase": 300,
+   "related": [],
+   "category": "Food and Drink",
+   "news": []
+  },
+  {
+   "query": "dementia jab",
    "volume": 10000,
-   "increase": 200,
+   "increase": 500,
    "related": [],
    "category": "Health",
    "news": []
   },
   {
    "query": "norovirus",
+   "volume": 20000,
+   "increase": 200,
+   "related": [],
+   "category": "Health",
+   "news": []
+  },
+  {
+   "query": "emma stone",
    "volume": 10000,
    "increase": 200,
    "related": [],
@@ -379,44 +232,93 @@
    "news": []
   },
   {
-   "query": "flu a",
+   "query": "sciencedaily",
    "volume": 2000,
-   "increase": 50,
+   "increase": 200,
    "related": [],
    "category": "Health",
    "news": []
   },
   {
    "query": "influenza a",
-   "volume": 2000,
+   "volume": 5000,
+   "increase": 75,
+   "related": [],
+   "category": "Health",
+   "news": []
+  },
+  {
+   "query": "flu a",
+   "volume": 5000,
    "increase": 50,
    "related": [],
    "category": "Health",
    "news": []
   },
   {
-   "query": "hospital",
-   "volume": 10000,
-   "increase": 400,
+   "query": "top 5 news",
+   "volume": 500,
+   "increase": 200,
+   "related": [],
+   "category": "Health",
+   "news": []
+  },
+  {
+   "query": "salmonella",
+   "volume": 500,
+   "increase": 100,
+   "related": [],
+   "category": "Health",
+   "news": []
+  },
+  {
+   "query": "mers virus china",
+   "volume": 20000,
+   "increase": 300,
    "related": [
-    "daniel martingano",
-    "ap"
+    "mers virus",
+    "mers china",
+    "what is mers"
    ],
    "category": "Health",
    "news": []
   },
   {
-   "query": "dementia",
-   "volume": 10000,
+   "query": "news 9 okc",
+   "volume": 200,
+   "increase": 75,
+   "related": [],
+   "category": "Health",
+   "news": []
+  },
+  {
+   "query": "adamari lópez",
+   "volume": 2000,
+   "increase": 100,
+   "related": [],
+   "category": "Health",
+   "news": []
+  },
+  {
+   "query": "hospital",
+   "volume": 5000,
    "increase": 400,
    "related": [],
    "category": "Health",
    "news": []
   },
   {
-   "query": "nicole saphier",
-   "volume": 5000,
-   "increase": 100,
+   "query": "seven year tennis doping ban",
+   "volume": 1000,
+   "increase": 75,
+   "related": [],
+   "category": "Health",
+   "news": []
+  },
+  {
+   "query": "toddler",
+   "volume": 2000,
+   "increase": 200,
    "related": [],
    "category": "Health",
    "news": []
@@ -430,8 +332,16 @@
    "news": []
   },
   {
-   "query": "santa barbara half marathon",
-   "volume": 5000,
+   "query": "daniel martingano",
+   "volume": 1000,
+   "increase": 50,
+   "related": [],
+   "category": "Health",
+   "news": []
+  },
+  {
+   "query": "mpox",
+   "volume": 200,
    "increase": 100,
    "related": [],
    "category": "Health",
@@ -446,27 +356,17 @@
    "news": []
   },
   {
-   "query": "divorce drug vyvanse",
-   "volume": 2000,
-   "increase": 600,
+   "query": "ibuprofen",
+   "volume": 200,
+   "increase": 100,
    "related": [],
    "category": "Health",
    "news": []
   },
   {
-   "query": "erin andrews",
-   "volume": 2000,
-   "increase": 200,
-   "related": [
-    "erin andrews cancer"
-   ],
-   "category": "Health",
-   "news": []
-  },
-  {
-   "query": "perijove covid map",
-   "volume": 2000,
-   "increase": 400,
+   "query": "ebola",
+   "volume": 200,
+   "increase": 50,
    "related": [],
    "category": "Health",
    "news": []
@@ -480,41 +380,9 @@
    "news": []
   },
   {
-   "query": "jennifer garner",
-   "volume": 1000,
-   "increase": 300,
-   "related": [],
-   "category": "Health",
-   "news": []
-  },
-  {
-   "query": "enterovirus d68",
-   "volume": 500,
-   "increase": 50,
-   "related": [],
-   "category": "Health",
-   "news": []
-  },
-  {
-   "query": "ohio house bill 68",
-   "volume": 200,
-   "increase": 75,
-   "related": [],
-   "category": "Health",
-   "news": []
-  },
-  {
    "query": "adhd",
    "volume": 100,
    "increase": 75,
-   "related": [],
-   "category": "Health",
-   "news": []
-  },
-  {
-   "query": "jim kelly bills",
-   "volume": 500,
-   "increase": 100,
    "related": [],
    "category": "Health",
    "news": []
