@@ -1,200 +1,211 @@
 {
- "date": "2026-12-23",
+ "date": "2026-12-24",
  "themes": [
-  "pilates",
-  "yoga"
+  "gut health",
+  "intermittent fasting"
  ],
  "rising": [
   {
-   "query": "how old is yoga with adriene",
+   "query": "weather chicago",
    "volume": 0,
-   "increase": 1100,
-   "rise": "+1,100%",
+   "increase": 2150,
+   "rise": "+2,150%",
    "related": [
-    "yoga"
+    "gut health"
    ],
-   "category": "Rising searches for \"yoga\"",
+   "category": "Rising searches for \"gut health\"",
    "news": []
   },
   {
-   "query": "alo yoga pro program",
+   "query": "best supplements for gut health",
    "volume": 0,
-   "increase": 400,
-   "rise": "+400%",
+   "increase": 130,
+   "rise": "+130%",
    "related": [
-    "yoga"
+    "gut health"
    ],
-   "category": "Rising searches for \"yoga\"",
+   "category": "Rising searches for \"gut health\"",
    "news": []
   },
   {
-   "query": "lenovo yoga slim 7i ultra aura edition 388h x9",
+   "query": "gut health test kit",
    "volume": 0,
-   "increase": 400,
-   "rise": "+400%",
+   "increase": 120,
+   "rise": "+120%",
    "related": [
-    "yoga"
+    "gut health"
    ],
-   "category": "Rising searches for \"yoga\"",
+   "category": "Rising searches for \"gut health\"",
    "news": []
   },
   {
-   "query": "winter solstice yoga",
+   "query": "list of fermented foods for gut health",
    "volume": 0,
-   "increase": 350,
-   "rise": "+350%",
+   "increase": 120,
+   "rise": "+120%",
    "related": [
-    "yoga"
+    "gut health"
    ],
-   "category": "Rising searches for \"yoga\"",
+   "category": "Rising searches for \"gut health\"",
    "news": []
   },
   {
-   "query": "yoga pose crossword clue",
-   "volume": 0,
-   "increase": 250,
-   "rise": "+250%",
-   "related": [
-    "yoga"
-   ],
-   "category": "Rising searches for \"yoga\"",
-   "news": []
-  },
-  {
-   "query": "daisy the yoga goat",
+   "query": "seed probiotics",
    "volume": 0,
    "increase": 110,
    "rise": "+110%",
    "related": [
-    "yoga"
+    "gut health"
    ],
-   "category": "Rising searches for \"yoga\"",
+   "category": "Rising searches for \"gut health\"",
    "news": []
   },
   {
-   "query": "alo yoga near me",
+   "query": "aloe vera juice for gut health",
+   "volume": 0,
+   "increase": 100,
+   "rise": "+100%",
+   "related": [
+    "gut health"
+   ],
+   "category": "Rising searches for \"gut health\"",
+   "news": []
+  },
+  {
+   "query": "supplements for gut health",
+   "volume": 0,
+   "increase": 90,
+   "rise": "+90%",
+   "related": [
+    "gut health"
+   ],
+   "category": "Rising searches for \"gut health\"",
+   "news": []
+  },
+  {
+   "query": "is kimchi good for you",
+   "volume": 0,
+   "increase": 90,
+   "rise": "+90%",
+   "related": [
+    "gut health"
+   ],
+   "category": "Rising searches for \"gut health\"",
+   "news": []
+  },
+  {
+   "query": "collagen for gut health",
    "volume": 0,
    "increase": 80,
    "rise": "+80%",
    "related": [
-    "yoga"
+    "gut health"
    ],
-   "category": "Rising searches for \"yoga\"",
+   "category": "Rising searches for \"gut health\"",
    "news": []
   },
   {
-   "query": "puppy yoga philadelphia",
+   "query": "is farting a sign of good gut health",
    "volume": 0,
    "increase": 80,
    "rise": "+80%",
    "related": [
-    "yoga"
+    "gut health"
    ],
-   "category": "Rising searches for \"yoga\"",
+   "category": "Rising searches for \"gut health\"",
    "news": []
   },
   {
-   "query": "alo yoga store locations",
-   "volume": 0,
-   "increase": 70,
-   "rise": "+70%",
-   "related": [
-    "yoga"
-   ],
-   "category": "Rising searches for \"yoga\"",
-   "news": []
-  },
-  {
-   "query": "yoga poses names",
+   "query": "gut health supplements",
    "volume": 0,
    "increase": 60,
    "rise": "+60%",
    "related": [
-    "yoga"
+    "gut health"
    ],
-   "category": "Rising searches for \"yoga\"",
+   "category": "Rising searches for \"gut health\"",
    "news": []
   },
   {
-   "query": "two person yoga poses",
+   "query": "best intermittent fasting app",
+   "volume": 0,
+   "increase": 400,
+   "rise": "+400%",
+   "related": [
+    "intermittent fasting"
+   ],
+   "category": "Rising searches for \"intermittent fasting\"",
+   "news": []
+  },
+  {
+   "query": "can intermittent fasting help you lose weight",
+   "volume": 0,
+   "increase": 90,
+   "rise": "+90%",
+   "related": [
+    "intermittent fasting"
+   ],
+   "category": "Rising searches for \"intermittent fasting\"",
+   "news": []
+  },
+  {
+   "query": "does intermittent fasting help you lose weight",
    "volume": 0,
    "increase": 60,
    "rise": "+60%",
    "related": [
-    "yoga"
+    "intermittent fasting"
    ],
-   "category": "Rising searches for \"yoga\"",
+   "category": "Rising searches for \"intermittent fasting\"",
    "news": []
   },
   {
-   "query": "hot yoga republic",
-   "volume": 0,
-   "increase": 60,
-   "rise": "+60%",
-   "related": [
-    "yoga"
-   ],
-   "category": "Rising searches for \"yoga\"",
-   "news": []
-  },
-  {
-   "query": "yoga hosers",
-   "volume": 0,
-   "increase": 60,
-   "rise": "+60%",
-   "related": [
-    "yoga"
-   ],
-   "category": "Rising searches for \"yoga\"",
-   "news": []
-  },
-  {
-   "query": "asheville community yoga",
+   "query": "intermediate",
    "volume": 0,
    "increase": 50,
    "rise": "+50%",
    "related": [
-    "yoga"
+    "intermittent fasting"
    ],
-   "category": "Rising searches for \"yoga\"",
+   "category": "Rising searches for \"intermittent fasting\"",
    "news": []
   },
   {
-   "query": "lotus position not yoga",
+   "query": "best way to do intermittent fasting",
+   "volume": 0,
+   "increase": 50,
+   "rise": "+50%",
+   "related": [
+    "intermittent fasting"
+   ],
+   "category": "Rising searches for \"intermittent fasting\"",
+   "news": []
+  },
+  {
+   "query": "what does intermittent fasting do to your body",
    "volume": 0,
    "increase": 40,
    "rise": "+40%",
    "related": [
-    "yoga"
+    "intermittent fasting"
    ],
-   "category": "Rising searches for \"yoga\"",
-   "news": []
-  },
-  {
-   "query": "yoga six",
-   "volume": 0,
-   "increase": 40,
-   "rise": "+40%",
-   "related": [
-    "yoga"
-   ],
-   "category": "Rising searches for \"yoga\"",
+   "category": "Rising searches for \"intermittent fasting\"",
    "news": []
   }
  ],
  "items": [
   {
-   "query": "oreo",
-   "volume": 500,
-   "increase": 75,
+   "query": "are liquor stores open on christmas eve",
+   "volume": 2000,
+   "increase": 100,
    "related": [],
    "category": "Food and Drink",
    "news": []
   },
   {
-   "query": "made in america david muir tonight",
-   "volume": 200,
-   "increase": 50,
+   "query": "harry potter coffee creamer",
+   "volume": 500,
+   "increase": 100,
    "related": [],
    "category": "Food and Drink",
    "news": []
@@ -208,19 +219,11 @@
    "news": []
   },
   {
-   "query": "dementia jab",
-   "volume": 10000,
-   "increase": 500,
+   "query": "made in america david muir tonight",
+   "volume": 200,
+   "increase": 50,
    "related": [],
-   "category": "Health",
-   "news": []
-  },
-  {
-   "query": "norovirus",
-   "volume": 20000,
-   "increase": 200,
-   "related": [],
-   "category": "Health",
+   "category": "Food and Drink",
    "news": []
   },
   {
@@ -232,61 +235,60 @@
    "news": []
   },
   {
-   "query": "sciencedaily",
-   "volume": 2000,
+   "query": "bruce willis",
+   "volume": 10000,
    "increase": 200,
    "related": [],
    "category": "Health",
    "news": []
   },
   {
-   "query": "influenza a",
-   "volume": 5000,
-   "increase": 75,
-   "related": [],
-   "category": "Health",
-   "news": []
-  },
-  {
-   "query": "flu a",
-   "volume": 5000,
+   "query": "mers virus",
+   "volume": 10000,
    "increase": 50,
+   "related": [
+    "china mers coronavirus",
+    "mers coronavirus china"
+   ],
+   "category": "Health",
+   "news": []
+  },
+  {
+   "query": "dementia jab",
+   "volume": 10000,
+   "increase": 500,
    "related": [],
    "category": "Health",
    "news": []
   },
   {
-   "query": "top 5 news",
-   "volume": 500,
-   "increase": 200,
-   "related": [],
-   "category": "Health",
-   "news": []
-  },
-  {
-   "query": "salmonella",
-   "volume": 500,
+   "query": "covid flu rsv",
+   "volume": 2000,
    "increase": 100,
    "related": [],
    "category": "Health",
    "news": []
   },
   {
-   "query": "mers virus china",
-   "volume": 20000,
-   "increase": 300,
-   "related": [
-    "mers virus",
-    "mers china",
-    "what is mers"
-   ],
+   "query": "salmonella",
+   "volume": 2000,
+   "increase": 75,
+   "related": [],
    "category": "Health",
    "news": []
   },
   {
-   "query": "news 9 okc",
-   "volume": 200,
-   "increase": 75,
+   "query": "zazie beetz",
+   "volume": 1000,
+   "increase": 400,
+   "related": [],
+   "category": "Health",
+   "news": []
+  },
+  {
+   "query": "california ewing sarcoma cases",
+   "volume": 2000,
+   "increase": 100,
    "related": [],
    "category": "Health",
    "news": []
@@ -300,10 +302,12 @@
    "news": []
   },
   {
-   "query": "hospital",
-   "volume": 5000,
-   "increase": 400,
-   "related": [],
+   "query": "silas demary jr",
+   "volume": 500,
+   "increase": 100,
+   "related": [
+    "silas demary"
+   ],
    "category": "Health",
    "news": []
   },
@@ -316,8 +320,16 @@
    "news": []
   },
   {
-   "query": "toddler",
-   "volume": 2000,
+   "query": "top 5 news",
+   "volume": 1000,
+   "increase": 200,
+   "related": [],
+   "category": "Health",
+   "news": []
+  },
+  {
+   "query": "covid test",
+   "volume": 200,
    "increase": 200,
    "related": [],
    "category": "Health",
@@ -325,16 +337,16 @@
   },
   {
    "query": "mystery virus",
-   "volume": 2000,
-   "increase": 75,
+   "volume": 200,
+   "increase": 100,
    "related": [],
    "category": "Health",
    "news": []
   },
   {
-   "query": "daniel martingano",
-   "volume": 1000,
-   "increase": 50,
+   "query": "ibuprofen",
+   "volume": 200,
+   "increase": 75,
    "related": [],
    "category": "Health",
    "news": []
@@ -348,41 +360,9 @@
    "news": []
   },
   {
-   "query": "cholesterol",
-   "volume": 1000,
-   "increase": 75,
-   "related": [],
-   "category": "Health",
-   "news": []
-  },
-  {
-   "query": "ibuprofen",
-   "volume": 200,
-   "increase": 100,
-   "related": [],
-   "category": "Health",
-   "news": []
-  },
-  {
    "query": "ebola",
    "volume": 200,
    "increase": 50,
-   "related": [],
-   "category": "Health",
-   "news": []
-  },
-  {
-   "query": "síndrome respiratorio de oriente medio",
-   "volume": 200,
-   "increase": 50,
-   "related": [],
-   "category": "Health",
-   "news": []
-  },
-  {
-   "query": "adhd",
-   "volume": 100,
-   "increase": 75,
    "related": [],
    "category": "Health",
    "news": []
