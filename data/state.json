@@ -26,7 +26,8 @@
   "How Old Is Yoga with Adriene? The Science of Aging and Consistency",
   "Understanding Cholesterol: What Science Says About Heart Health",
   "Fermented Foods for Gut Health: The Science-Backed List",
-  "Gut Health Test Kit: What the Science Actually Says"
+  "Gut Health Test Kit: What the Science Actually Says",
+  "Aloe Vera Juice for Gut Health: What Science Says About the Trend"
  ],
  "photos": [
   "pb2067686",
@@ -54,7 +55,8 @@
   "pb2176668",
   "pb2569257",
   "pb1630906",
-  "pb556777"
+  "pb556777",
+  "pb4230596"
  ],
  "trends": [
   {
@@ -199,6 +201,10 @@
   },
   {
    "q": "gut health test kit",
+   "d": "2026-12-24"
+  },
+  {
+   "q": "aloe vera juice for gut health",
    "d": "2026-12-24"
   }
  ]
