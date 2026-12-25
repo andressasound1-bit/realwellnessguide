@@ -27,7 +27,8 @@
   "Understanding Cholesterol: What Science Says About Heart Health",
   "Fermented Foods for Gut Health: The Science-Backed List",
   "Gut Health Test Kit: What the Science Actually Says",
-  "Aloe Vera Juice for Gut Health: What Science Says About the Trend"
+  "Aloe Vera Juice for Gut Health: What Science Says About the Trend",
+  "Loaded Tea Reviews: What Science Says About Ingredients and Safety"
  ],
  "photos": [
   "pb2067686",
@@ -56,7 +57,8 @@
   "pb2569257",
   "pb1630906",
   "pb556777",
-  "pb4230596"
+  "pb4230596",
+  "pb2325722"
  ],
  "trends": [
   {
@@ -206,6 +208,10 @@
   {
    "q": "aloe vera juice for gut health",
    "d": "2026-12-24"
+  },
+  {
+   "q": "loaded tea reviews",
+   "d": "2026-12-25"
   }
  ]
 }
