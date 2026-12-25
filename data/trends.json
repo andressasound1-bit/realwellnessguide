@@ -1,203 +1,467 @@
 {
- "date": "2026-12-24",
+ "date": "2026-12-25",
  "themes": [
-  "gut health",
-  "intermittent fasting"
+  "coffee",
+  "tea"
  ],
  "rising": [
   {
-   "query": "weather chicago",
+   "query": "limited edition coffee mate flavors",
    "volume": 0,
-   "increase": 2150,
-   "rise": "+2,150%",
+   "increase": 8000,
+   "rise": "Breakout",
    "related": [
-    "gut health"
+    "coffee"
    ],
-   "category": "Rising searches for \"gut health\"",
+   "category": "Rising searches for \"coffee\"",
    "news": []
   },
   {
-   "query": "best supplements for gut health",
+   "query": "little debbie new coffee creamer",
    "volume": 0,
-   "increase": 130,
-   "rise": "+130%",
+   "increase": 3400,
+   "rise": "+3,400%",
    "related": [
-    "gut health"
+    "coffee"
    ],
-   "category": "Rising searches for \"gut health\"",
+   "category": "Rising searches for \"coffee\"",
    "news": []
   },
   {
-   "query": "gut health test kit",
+   "query": "coffee shops open on christmas day",
+   "volume": 0,
+   "increase": 950,
+   "rise": "+950%",
+   "related": [
+    "coffee"
+   ],
+   "category": "Rising searches for \"coffee\"",
+   "news": []
+  },
+  {
+   "query": "scooter's coffee",
    "volume": 0,
    "increase": 120,
    "rise": "+120%",
    "related": [
-    "gut health"
+    "coffee"
    ],
-   "category": "Rising searches for \"gut health\"",
+   "category": "Rising searches for \"coffee\"",
    "news": []
   },
   {
-   "query": "list of fermented foods for gut health",
-   "volume": 0,
-   "increase": 120,
-   "rise": "+120%",
-   "related": [
-    "gut health"
-   ],
-   "category": "Rising searches for \"gut health\"",
-   "news": []
-  },
-  {
-   "query": "seed probiotics",
-   "volume": 0,
-   "increase": 110,
-   "rise": "+110%",
-   "related": [
-    "gut health"
-   ],
-   "category": "Rising searches for \"gut health\"",
-   "news": []
-  },
-  {
-   "query": "aloe vera juice for gut health",
-   "volume": 0,
-   "increase": 100,
-   "rise": "+100%",
-   "related": [
-    "gut health"
-   ],
-   "category": "Rising searches for \"gut health\"",
-   "news": []
-  },
-  {
-   "query": "supplements for gut health",
+   "query": "coffee cake recipe",
    "volume": 0,
    "increase": 90,
    "rise": "+90%",
    "related": [
-    "gut health"
+    "coffee"
    ],
-   "category": "Rising searches for \"gut health\"",
+   "category": "Rising searches for \"coffee\"",
    "news": []
   },
   {
-   "query": "is kimchi good for you",
-   "volume": 0,
-   "increase": 90,
-   "rise": "+90%",
-   "related": [
-    "gut health"
-   ],
-   "category": "Rising searches for \"gut health\"",
-   "news": []
-  },
-  {
-   "query": "collagen for gut health",
+   "query": "coffee county ga",
    "volume": 0,
    "increase": 80,
    "rise": "+80%",
    "related": [
-    "gut health"
+    "coffee"
    ],
-   "category": "Rising searches for \"gut health\"",
+   "category": "Rising searches for \"coffee\"",
    "news": []
   },
   {
-   "query": "is farting a sign of good gut health",
+   "query": "coffee liqueur",
    "volume": 0,
    "increase": 80,
    "rise": "+80%",
    "related": [
-    "gut health"
+    "coffee"
    ],
-   "category": "Rising searches for \"gut health\"",
+   "category": "Rising searches for \"coffee\"",
    "news": []
   },
   {
-   "query": "gut health supplements",
+   "query": "irish coffee recipe",
    "volume": 0,
-   "increase": 60,
-   "rise": "+60%",
+   "increase": 80,
+   "rise": "+80%",
    "related": [
-    "gut health"
+    "coffee"
    ],
-   "category": "Rising searches for \"gut health\"",
+   "category": "Rising searches for \"coffee\"",
    "news": []
   },
   {
-   "query": "best intermittent fasting app",
-   "volume": 0,
-   "increase": 400,
-   "rise": "+400%",
-   "related": [
-    "intermittent fasting"
-   ],
-   "category": "Rising searches for \"intermittent fasting\"",
-   "news": []
-  },
-  {
-   "query": "can intermittent fasting help you lose weight",
-   "volume": 0,
-   "increase": 90,
-   "rise": "+90%",
-   "related": [
-    "intermittent fasting"
-   ],
-   "category": "Rising searches for \"intermittent fasting\"",
-   "news": []
-  },
-  {
-   "query": "does intermittent fasting help you lose weight",
-   "volume": 0,
-   "increase": 60,
-   "rise": "+60%",
-   "related": [
-    "intermittent fasting"
-   ],
-   "category": "Rising searches for \"intermittent fasting\"",
-   "news": []
-  },
-  {
-   "query": "intermediate",
+   "query": "coffee cake",
    "volume": 0,
    "increase": 50,
    "rise": "+50%",
    "related": [
-    "intermittent fasting"
+    "coffee"
    ],
-   "category": "Rising searches for \"intermittent fasting\"",
+   "category": "Rising searches for \"coffee\"",
    "news": []
   },
   {
-   "query": "best way to do intermittent fasting",
+   "query": "rook coffee",
    "volume": 0,
    "increase": 50,
    "rise": "+50%",
    "related": [
-    "intermittent fasting"
+    "coffee"
    ],
-   "category": "Rising searches for \"intermittent fasting\"",
+   "category": "Rising searches for \"coffee\"",
    "news": []
   },
   {
-   "query": "what does intermittent fasting do to your body",
+   "query": "irish coffee",
    "volume": 0,
    "increase": 40,
    "rise": "+40%",
    "related": [
-    "intermittent fasting"
+    "coffee"
    ],
-   "category": "Rising searches for \"intermittent fasting\"",
+   "category": "Rising searches for \"coffee\"",
+   "news": []
+  },
+  {
+   "query": "contaminated herbal tea california",
+   "volume": 0,
+   "increase": 3650,
+   "rise": "+3,650%",
+   "related": [
+    "tea"
+   ],
+   "category": "Rising searches for \"tea\"",
+   "news": []
+  },
+  {
+   "query": "prince tea house pensacola",
+   "volume": 0,
+   "increase": 200,
+   "rise": "+200%",
+   "related": [
+    "tea"
+   ],
+   "category": "Rising searches for \"tea\"",
+   "news": []
+  },
+  {
+   "query": "russian tea cake cookies",
+   "volume": 0,
+   "increase": 170,
+   "rise": "+170%",
+   "related": [
+    "tea"
+   ],
+   "category": "Rising searches for \"tea\"",
+   "news": []
+  },
+  {
+   "query": "russian tea cake",
+   "volume": 0,
+   "increase": 110,
+   "rise": "+110%",
+   "related": [
+    "tea"
+   ],
+   "category": "Rising searches for \"tea\"",
+   "news": []
+  },
+  {
+   "query": "russian tea cake recipe",
+   "volume": 0,
+   "increase": 100,
+   "rise": "+100%",
+   "related": [
+    "tea"
+   ],
+   "category": "Rising searches for \"tea\"",
+   "news": []
+  },
+  {
+   "query": "the loaded tea shop reviews",
+   "volume": 0,
+   "increase": 100,
+   "rise": "+100%",
+   "related": [
+    "tea"
+   ],
+   "category": "Rising searches for \"tea\"",
+   "news": []
+  },
+  {
+   "query": "russian tea cookies",
+   "volume": 0,
+   "increase": 80,
+   "rise": "+80%",
+   "related": [
+    "tea"
+   ],
+   "category": "Rising searches for \"tea\"",
+   "news": []
+  },
+  {
+   "query": "loaded tea shop reviews",
+   "volume": 0,
+   "increase": 80,
+   "rise": "+80%",
+   "related": [
+    "tea"
+   ],
+   "category": "Rising searches for \"tea\"",
+   "news": []
+  },
+  {
+   "query": "loaded tea reviews",
+   "volume": 0,
+   "increase": 70,
+   "rise": "+70%",
+   "related": [
+    "tea"
+   ],
+   "category": "Rising searches for \"tea\"",
+   "news": []
+  },
+  {
+   "query": "russian tea cookies recipe",
+   "volume": 0,
+   "increase": 70,
+   "rise": "+70%",
+   "related": [
+    "tea"
+   ],
+   "category": "Rising searches for \"tea\"",
+   "news": []
+  },
+  {
+   "query": "prince tea house",
+   "volume": 0,
+   "increase": 60,
+   "rise": "+60%",
+   "related": [
+    "tea"
+   ],
+   "category": "Rising searches for \"tea\"",
+   "news": []
+  },
+  {
+   "query": "russian tea cakes",
+   "volume": 0,
+   "increase": 60,
+   "rise": "+60%",
+   "related": [
+    "tea"
+   ],
+   "category": "Rising searches for \"tea\"",
+   "news": []
+  },
+  {
+   "query": "russian tea recipe",
+   "volume": 0,
+   "increase": 50,
+   "rise": "+50%",
+   "related": [
+    "tea"
+   ],
+   "category": "Rising searches for \"tea\"",
+   "news": []
+  },
+  {
+   "query": "tea cakes",
+   "volume": 0,
+   "increase": 50,
+   "rise": "+50%",
+   "related": [
+    "tea"
+   ],
+   "category": "Rising searches for \"tea\"",
+   "news": []
+  },
+  {
+   "query": "russian tea",
+   "volume": 0,
+   "increase": 50,
+   "rise": "+50%",
+   "related": [
+    "tea"
+   ],
+   "category": "Rising searches for \"tea\"",
+   "news": []
+  },
+  {
+   "query": "tea leoni",
+   "volume": 0,
+   "increase": 50,
+   "rise": "+50%",
+   "related": [
+    "tea"
+   ],
+   "category": "Rising searches for \"tea\"",
+   "news": []
+  },
+  {
+   "query": "loose leaf tea near me",
+   "volume": 0,
+   "increase": 50,
+   "rise": "+50%",
+   "related": [
+    "tea"
+   ],
+   "category": "Rising searches for \"tea\"",
+   "news": []
+  },
+  {
+   "query": "russian tea cakes recipe",
+   "volume": 0,
+   "increase": 40,
+   "rise": "+40%",
+   "related": [
+    "tea"
+   ],
+   "category": "Rising searches for \"tea\"",
+   "news": []
+  },
+  {
+   "query": "long island iced tea ingredients",
+   "volume": 0,
+   "increase": 40,
+   "rise": "+40%",
+   "related": [
+    "tea"
+   ],
+   "category": "Rising searches for \"tea\"",
+   "news": []
+  },
+  {
+   "query": "loaded tea shop discount code",
+   "volume": 0,
+   "increase": 40,
+   "rise": "+40%",
+   "related": [
+    "tea"
+   ],
+   "category": "Rising searches for \"tea\"",
    "news": []
   }
  ],
  "items": [
   {
-   "query": "are liquor stores open on christmas eve",
+   "query": "fast food open on christmas eve",
+   "volume": 50000,
+   "increase": 500,
+   "related": [
+    "food open on christmas eve",
+    "mcdonalds christmas eve hours",
+    "places open on christmas eve",
+    "harris teeter christmas eve hours",
+    "food open christmas eve",
+    "what restaurants are open on christmas eve near me"
+   ],
+   "category": "Food and Drink",
+   "news": []
+  },
+  {
+   "query": "is chick fil a open on christmas eve",
+   "volume": 20000,
+   "increase": 500,
+   "related": [
+    "chick fil a hours christmas eve",
+    "is chick fil a open christmas eve"
+   ],
+   "category": "Food and Drink",
+   "news": []
+  },
+  {
+   "query": "safeway",
+   "volume": 20000,
+   "increase": 100,
+   "related": [
+    "safeway christmas eve hours",
+    "safeway hours christmas eve"
+   ],
+   "category": "Food and Drink",
+   "news": []
+  },
+  {
+   "query": "wendys",
+   "volume": 20000,
+   "increase": 100,
+   "related": [
+    "wendy's",
+    "meritage hospitality wendy's sale"
+   ],
+   "category": "Food and Drink",
+   "news": []
+  },
+  {
+   "query": "is starbucks open on christmas",
    "volume": 2000,
    "increase": 100,
+   "related": [
+    "is starbucks open"
+   ],
+   "category": "Food and Drink",
+   "news": []
+  },
+  {
+   "query": "arbys",
+   "volume": 2000,
+   "increase": 50,
+   "related": [],
+   "category": "Food and Drink",
+   "news": []
+  },
+  {
+   "query": "bars open christmas eve near me",
+   "volume": 1000,
+   "increase": 75,
+   "related": [],
+   "category": "Food and Drink",
+   "news": []
+  },
+  {
+   "query": "stop and shop hours christmas eve",
+   "volume": 2000,
+   "increase": 50,
+   "related": [
+    "stop and shop christmas eve hours"
+   ],
+   "category": "Food and Drink",
+   "news": []
+  },
+  {
+   "query": "benihana",
+   "volume": 1000,
+   "increase": 50,
+   "related": [],
+   "category": "Food and Drink",
+   "news": []
+  },
+  {
+   "query": "aldis",
+   "volume": 10000,
+   "increase": 100,
+   "related": [
+    "giant eagle christmas eve hours"
+   ],
+   "category": "Food and Drink",
+   "news": []
+  },
+  {
+   "query": "trader joe's frozen food alert",
+   "volume": 10000,
+   "increase": 200,
+   "related": [],
+   "category": "Food and Drink",
+   "news": []
+  },
+  {
+   "query": "martin short",
+   "volume": 500,
+   "increase": 75,
    "related": [],
    "category": "Food and Drink",
    "news": []
@@ -211,53 +475,34 @@
    "news": []
   },
   {
-   "query": "product recall",
-   "volume": 200,
+   "query": "bruce willis",
+   "volume": 50000,
    "increase": 300,
-   "related": [],
-   "category": "Food and Drink",
-   "news": []
-  },
-  {
-   "query": "made in america david muir tonight",
-   "volume": 200,
-   "increase": 50,
-   "related": [],
-   "category": "Food and Drink",
-   "news": []
-  },
-  {
-   "query": "emma stone",
-   "volume": 10000,
-   "increase": 200,
-   "related": [],
+   "related": [
+    "bruce w i l l i s",
+    "emma heming willis",
+    "diehard"
+   ],
    "category": "Health",
    "news": []
   },
   {
-   "query": "bruce willis",
-   "volume": 10000,
-   "increase": 200,
+   "query": "ageing",
+   "volume": 2000,
+   "increase": 100,
    "related": [],
    "category": "Health",
    "news": []
   },
   {
    "query": "mers virus",
-   "volume": 10000,
-   "increase": 50,
+   "volume": 5000,
+   "increase": 75,
    "related": [
-    "china mers coronavirus",
-    "mers coronavirus china"
+    "mers coronavirus china",
+    "what is mers",
+    "mystery virus"
    ],
-   "category": "Health",
-   "news": []
-  },
-  {
-   "query": "dementia jab",
-   "volume": 10000,
-   "increase": 500,
-   "related": [],
    "category": "Health",
    "news": []
   },
@@ -270,59 +515,9 @@
    "news": []
   },
   {
-   "query": "salmonella",
-   "volume": 2000,
-   "increase": 75,
-   "related": [],
-   "category": "Health",
-   "news": []
-  },
-  {
-   "query": "zazie beetz",
-   "volume": 1000,
-   "increase": 400,
-   "related": [],
-   "category": "Health",
-   "news": []
-  },
-  {
-   "query": "california ewing sarcoma cases",
-   "volume": 2000,
-   "increase": 100,
-   "related": [],
-   "category": "Health",
-   "news": []
-  },
-  {
-   "query": "adamari lópez",
-   "volume": 2000,
-   "increase": 100,
-   "related": [],
-   "category": "Health",
-   "news": []
-  },
-  {
-   "query": "silas demary jr",
-   "volume": 500,
-   "increase": 100,
-   "related": [
-    "silas demary"
-   ],
-   "category": "Health",
-   "news": []
-  },
-  {
-   "query": "seven year tennis doping ban",
-   "volume": 1000,
-   "increase": 75,
-   "related": [],
-   "category": "Health",
-   "news": []
-  },
-  {
-   "query": "top 5 news",
-   "volume": 1000,
-   "increase": 200,
+   "query": "rodney perry",
+   "volume": 200,
+   "increase": 50,
    "related": [],
    "category": "Health",
    "news": []
@@ -336,33 +531,9 @@
    "news": []
   },
   {
-   "query": "mystery virus",
-   "volume": 200,
-   "increase": 100,
-   "related": [],
-   "category": "Health",
-   "news": []
-  },
-  {
    "query": "ibuprofen",
-   "volume": 200,
+   "volume": 100,
    "increase": 75,
-   "related": [],
-   "category": "Health",
-   "news": []
-  },
-  {
-   "query": "mpox",
-   "volume": 200,
-   "increase": 100,
-   "related": [],
-   "category": "Health",
-   "news": []
-  },
-  {
-   "query": "ebola",
-   "volume": 200,
-   "increase": 50,
    "related": [],
    "category": "Health",
    "news": []
