@@ -29,7 +29,8 @@
   "Gut Health Test Kit: What the Science Actually Says",
   "Aloe Vera Juice for Gut Health: What Science Says About the Trend",
   "Loaded Tea Reviews: What Science Says About Ingredients and Safety",
-  "Healthy Aging: What Science Says About Longevity and Biological Age"
+  "Healthy Aging: What Science Says About Longevity and Biological Age",
+  "How Much Sleep Do Adults Need? What Science and Research Reveal"
  ],
  "photos": [
   "pb2067686",
@@ -60,7 +61,8 @@
   "pb556777",
   "pb4230596",
   "pb2325722",
-  "pb7602925"
+  "pb7602925",
+  "pb2197947"
  ],
  "trends": [
   {
@@ -222,6 +224,10 @@
   {
    "q": "ageing",
    "d": "2026-12-25"
+  },
+  {
+   "q": "how much sleep do adults need",
+   "d": "2026-12-26"
   }
  ]
 }
