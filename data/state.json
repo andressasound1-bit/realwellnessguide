@@ -30,7 +30,8 @@
   "Aloe Vera Juice for Gut Health: What Science Says About the Trend",
   "Loaded Tea Reviews: What Science Says About Ingredients and Safety",
   "Healthy Aging: What Science Says About Longevity and Biological Age",
-  "How Much Sleep Do Adults Need? What Science and Research Reveal"
+  "How Much Sleep Do Adults Need? What Science and Research Reveal",
+  "Couch to 5K Running Plan: A Beginner’s Guide to Safe Progress"
  ],
  "photos": [
   "pb2067686",
@@ -62,7 +63,8 @@
   "pb4230596",
   "pb2325722",
   "pb7602925",
-  "pb2197947"
+  "pb2197947",
+  "pb4782721"
  ],
  "trends": [
   {
@@ -228,6 +230,14 @@
   {
    "q": "how much sleep do adults need",
    "d": "2026-12-26"
+  },
+  {
+   "q": "couch to 5k plan",
+   "d": "2026-12-27"
+  },
+  {
+   "q": "couch to 5k running plan",
+   "d": "2026-12-27"
   }
  ]
 }

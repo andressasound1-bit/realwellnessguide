@@ -1,254 +1,340 @@
 {
- "date": "2026-12-26",
+ "date": "2026-12-27",
  "themes": [
-  "vitamin d",
-  "morning routine"
+  "burnout",
+  "strength training"
  ],
  "rising": [
   {
-   "query": "vitamin d recall",
+   "query": "what did maura higgins say about burnout after finishing blind date and dancing with the stars",
    "volume": 0,
-   "increase": 350,
-   "rise": "+350%",
+   "increase": 42900,
+   "rise": "Breakout",
    "related": [
-    "vitamin d"
+    "burnout"
    ],
-   "category": "Rising searches for \"vitamin d\"",
+   "category": "Rising searches for \"burnout\"",
    "news": []
   },
   {
-   "query": "how much sleep do adults need",
+   "query": "couch to 5k plan",
    "volume": 0,
-   "increase": 160,
-   "rise": "+160%",
+   "increase": 8900,
+   "rise": "Breakout",
    "related": [
-    "vitamin d"
+    "burnout"
    ],
-   "category": "Rising searches for \"vitamin d\"",
+   "category": "Rising searches for \"burnout\"",
    "news": []
   },
   {
-   "query": "is vitamin d milk the same as whole milk",
+   "query": "how to unclog a drain",
    "volume": 0,
-   "increase": 90,
-   "rise": "+90%",
+   "increase": 6800,
+   "rise": "Breakout",
    "related": [
-    "vitamin d"
+    "burnout"
    ],
-   "category": "Rising searches for \"vitamin d\"",
+   "category": "Rising searches for \"burnout\"",
    "news": []
   },
   {
-   "query": "lower back pain stretches",
+   "query": "75 f to c",
+   "volume": 0,
+   "increase": 6700,
+   "rise": "Breakout",
+   "related": [
+    "burnout"
+   ],
+   "category": "Rising searches for \"burnout\"",
+   "news": []
+  },
+  {
+   "query": "rejection sensitive dysphoria",
+   "volume": 0,
+   "increase": 6150,
+   "rise": "Breakout",
+   "related": [
+    "burnout"
+   ],
+   "category": "Rising searches for \"burnout\"",
+   "news": []
+  },
+  {
+   "query": "the autistic burnout workbook",
+   "volume": 0,
+   "increase": 4150,
+   "rise": "+4,150%",
+   "related": [
+    "burnout"
+   ],
+   "category": "Rising searches for \"burnout\"",
+   "news": []
+  },
+  {
+   "query": "usd to eur",
+   "volume": 0,
+   "increase": 3100,
+   "rise": "+3,100%",
+   "related": [
+    "burnout"
+   ],
+   "category": "Rising searches for \"burnout\"",
+   "news": []
+  },
+  {
+   "query": "cheap flights to denver",
+   "volume": 0,
+   "increase": 1000,
+   "rise": "+1,000%",
+   "related": [
+    "burnout"
+   ],
+   "category": "Rising searches for \"burnout\"",
+   "news": []
+  },
+  {
+   "query": "christmas burnout",
+   "volume": 0,
+   "increase": 140,
+   "rise": "+140%",
+   "related": [
+    "burnout"
+   ],
+   "category": "Rising searches for \"burnout\"",
+   "news": []
+  },
+  {
+   "query": "burnout xbox",
+   "volume": 0,
+   "increase": 50,
+   "rise": "+50%",
+   "related": [
+    "burnout"
+   ],
+   "category": "Rising searches for \"burnout\"",
+   "news": []
+  },
+  {
+   "query": "burnout paradise",
+   "volume": 0,
+   "increase": 50,
+   "rise": "+50%",
+   "related": [
+    "burnout"
+   ],
+   "category": "Rising searches for \"burnout\"",
+   "news": []
+  },
+  {
+   "query": "burnout revenge",
+   "volume": 0,
+   "increase": 50,
+   "rise": "+50%",
+   "related": [
+    "burnout"
+   ],
+   "category": "Rising searches for \"burnout\"",
+   "news": []
+  },
+  {
+   "query": "burnout ps2",
+   "volume": 0,
+   "increase": 50,
+   "rise": "+50%",
+   "related": [
+    "burnout"
+   ],
+   "category": "Rising searches for \"burnout\"",
+   "news": []
+  },
+  {
+   "query": "sourdough starter not rising",
+   "volume": 0,
+   "increase": 9900,
+   "rise": "Breakout",
+   "related": [
+    "strength training"
+   ],
+   "category": "Rising searches for \"strength training\"",
+   "news": []
+  },
+  {
+   "query": "tax credit for electric car",
+   "volume": 0,
+   "increase": 7000,
+   "rise": "Breakout",
+   "related": [
+    "strength training"
+   ],
+   "category": "Rising searches for \"strength training\"",
+   "news": []
+  },
+  {
+   "query": "how to fix a leaky faucet",
+   "volume": 0,
+   "increase": 5150,
+   "rise": "Breakout",
+   "related": [
+    "strength training"
+   ],
+   "category": "Rising searches for \"strength training\"",
+   "news": []
+  },
+  {
+   "query": "couch to 5k running plan",
+   "volume": 0,
+   "increase": 4700,
+   "rise": "+4,700%",
+   "related": [
+    "strength training"
+   ],
+   "category": "Rising searches for \"strength training\"",
+   "news": []
+  },
+  {
+   "query": "best crockpot recipes",
+   "volume": 0,
+   "increase": 4250,
+   "rise": "+4,250%",
+   "related": [
+    "strength training"
+   ],
+   "category": "Rising searches for \"strength training\"",
+   "news": []
+  },
+  {
+   "query": "air fryer reviews",
+   "volume": 0,
+   "increase": 4000,
+   "rise": "+4,000%",
+   "related": [
+    "strength training"
+   ],
+   "category": "Rising searches for \"strength training\"",
+   "news": []
+  },
+  {
+   "query": "how to unclog a drain",
+   "volume": 0,
+   "increase": 3150,
+   "rise": "+3,150%",
+   "related": [
+    "strength training"
+   ],
+   "category": "Rising searches for \"strength training\"",
+   "news": []
+  },
+  {
+   "query": "wireless earbuds under 100",
+   "volume": 0,
+   "increase": 2900,
+   "rise": "+2,900%",
+   "related": [
+    "strength training"
+   ],
+   "category": "Rising searches for \"strength training\"",
+   "news": []
+  },
+  {
+   "query": "gage strength training",
+   "volume": 0,
+   "increase": 2550,
+   "rise": "+2,550%",
+   "related": [
+    "strength training"
+   ],
+   "category": "Rising searches for \"strength training\"",
+   "news": []
+  },
+  {
+   "query": "how much does ladder app cost",
+   "volume": 0,
+   "increase": 2250,
+   "rise": "+2,250%",
+   "related": [
+    "strength training"
+   ],
+   "category": "Rising searches for \"strength training\"",
+   "news": []
+  },
+  {
+   "query": "garmin strength training",
    "volume": 0,
    "increase": 70,
    "rise": "+70%",
    "related": [
-    "vitamin d"
+    "strength training"
    ],
-   "category": "Rising searches for \"vitamin d\"",
+   "category": "Rising searches for \"strength training\"",
    "news": []
   },
   {
-   "query": "is vitamin d milk whole milk",
-   "volume": 0,
-   "increase": 60,
-   "rise": "+60%",
-   "related": [
-    "vitamin d"
-   ],
-   "category": "Rising searches for \"vitamin d\"",
-   "news": []
-  },
-  {
-   "query": "do you get vitamin d from the sun",
+   "query": "ladder",
    "volume": 0,
    "increase": 50,
    "rise": "+50%",
    "related": [
-    "vitamin d"
+    "strength training"
    ],
-   "category": "Rising searches for \"vitamin d\"",
+   "category": "Rising searches for \"strength training\"",
    "news": []
   },
   {
-   "query": "healthy cholesterol levels",
-   "volume": 0,
-   "increase": 50,
-   "rise": "+50%",
-   "related": [
-    "vitamin d"
-   ],
-   "category": "Rising searches for \"vitamin d\"",
-   "news": []
-  },
-  {
-   "query": "can you od on vitamin d",
-   "volume": 0,
-   "increase": 50,
-   "rise": "+50%",
-   "related": [
-    "vitamin d"
-   ],
-   "category": "Rising searches for \"vitamin d\"",
-   "news": []
-  },
-  {
-   "query": "best vitamin d drops for infants",
+   "query": "strength training app",
    "volume": 0,
    "increase": 40,
    "rise": "+40%",
    "related": [
-    "vitamin d"
+    "strength training"
    ],
-   "category": "Rising searches for \"vitamin d\"",
-   "news": []
-  },
-  {
-   "query": "huberman morning routine",
-   "volume": 0,
-   "increase": 300,
-   "rise": "+300%",
-   "related": [
-    "morning routine"
-   ],
-   "category": "Rising searches for \"morning routine\"",
-   "news": []
-  },
-  {
-   "query": "andrew huberman morning routine",
-   "volume": 0,
-   "increase": 250,
-   "rise": "+250%",
-   "related": [
-    "morning routine"
-   ],
-   "category": "Rising searches for \"morning routine\"",
-   "news": []
-  },
-  {
-   "query": "skin care routine order morning and night",
-   "volume": 0,
-   "increase": 200,
-   "rise": "+200%",
-   "related": [
-    "morning routine"
-   ],
-   "category": "Rising searches for \"morning routine\"",
-   "news": []
-  },
-  {
-   "query": "christmas morning routine",
-   "volume": 0,
-   "increase": 130,
-   "rise": "+130%",
-   "related": [
-    "morning routine"
-   ],
-   "category": "Rising searches for \"morning routine\"",
-   "news": []
-  },
-  {
-   "query": "patrick bateman morning routine",
-   "volume": 0,
-   "increase": 70,
-   "rise": "+70%",
-   "related": [
-    "morning routine"
-   ],
-   "category": "Rising searches for \"morning routine\"",
-   "news": []
-  },
-  {
-   "query": "morning skincare routine order",
-   "volume": 0,
-   "increase": 60,
-   "rise": "+60%",
-   "related": [
-    "morning routine"
-   ],
-   "category": "Rising searches for \"morning routine\"",
-   "news": []
-  },
-  {
-   "query": "ashton hall morning routine",
-   "volume": 0,
-   "increase": 60,
-   "rise": "+60%",
-   "related": [
-    "morning routine"
-   ],
-   "category": "Rising searches for \"morning routine\"",
+   "category": "Rising searches for \"strength training\"",
    "news": []
   }
  ],
  "items": [
   {
-   "query": "fast food open on christmas day",
+   "query": "restaurants open near me on christmas day",
    "volume": 500000,
    "increase": 1000,
    "related": [
-    "what fast food is open on christmas",
-    "what restaurants are open on christmas day near me",
+    "food open on christmas day",
     "is taco bell open on christmas",
     "mcdonald's christmas hours",
-    "open on christmas day",
-    "food places open near me"
-   ],
-   "category": "Food and Drink",
-   "news": []
-  },
-  {
-   "query": "safeway",
-   "volume": 200000,
-   "increase": 300,
-   "related": [
-    "safeway christmas hours",
-    "safeway near me",
-    "albertsons christmas hours",
-    "is albertsons open on christmas day",
-    "is albertsons open on christmas",
-    "safeway christmas eve hours"
+    "food open on christmas",
+    "is waffle house open on christmas",
+    "mcdonalds christmas hours"
    ],
    "category": "Food and Drink",
    "news": []
   },
   {
    "query": "home run inn pizza recall",
-   "volume": 10000,
-   "increase": 1000,
+   "volume": 20000,
+   "increase": 600,
    "related": [],
    "category": "Food and Drink",
    "news": []
   },
   {
-   "query": "starbucks",
-   "volume": 200000,
-   "increase": 300,
-   "related": [
-    "is starbucks open",
-    "is sheetz open on christmas",
-    "starbucks christmas eve hours",
-    "coffee places open on christmas day",
-    "sheetz near me",
-    "starbucks hours christmas day"
-   ],
-   "category": "Food and Drink",
-   "news": []
-  },
-  {
-   "query": "wendys",
-   "volume": 50000,
+   "query": "waffle house near me",
+   "volume": 10000,
    "increase": 100,
    "related": [],
    "category": "Food and Drink",
    "news": []
   },
   {
-   "query": "martha stewart",
-   "volume": 2000,
-   "increase": 600,
-   "related": [],
+   "query": "albertsons christmas hours",
+   "volume": 10000,
+   "increase": 100,
+   "related": [
+    "is albertsons open on christmas day",
+    "is albertsons open on christmas",
+    "is winco open on christmas day",
+    "is king soopers open on christmas",
+    "safeway hours christmas day"
+   ],
    "category": "Food and Drink",
    "news": []
   },
@@ -269,43 +355,17 @@
    "news": []
   },
   {
-   "query": "chinese new year 2027",
-   "volume": 5000,
+   "query": "gas stations near me",
+   "volume": 2000,
    "increase": 50,
-   "related": [
-    "lunar new year 2027"
-   ],
-   "category": "Food and Drink",
-   "news": []
-  },
-  {
-   "query": "liquor store open christmas day",
-   "volume": 5000,
-   "increase": 100,
    "related": [],
    "category": "Food and Drink",
    "news": []
   },
   {
-   "query": "waffle house near me",
-   "volume": 10000,
-   "increase": 100,
-   "related": [],
-   "category": "Food and Drink",
-   "news": []
-  },
-  {
-   "query": "liquor stores open on christmas day",
-   "volume": 5000,
-   "increase": 100,
-   "related": [],
-   "category": "Food and Drink",
-   "news": []
-  },
-  {
-   "query": "little caesars",
-   "volume": 20000,
-   "increase": 75,
+   "query": "bars open on christmas day near me",
+   "volume": 2000,
+   "increase": 50,
    "related": [],
    "category": "Food and Drink",
    "news": []
@@ -319,16 +379,19 @@
    "news": []
   },
   {
-   "query": "aldis",
-   "volume": 10000,
+   "query": "mcdonald",
+   "volume": 2000,
+   "increase": 50,
+   "related": [],
+   "category": "Food and Drink",
+   "news": []
+  },
+  {
+   "query": "coffee places open on christmas day",
+   "volume": 2000,
    "increase": 100,
    "related": [
-    "is giant eagle open on christmas",
-    "is acme open on christmas day",
-    "giant eagle christmas eve hours",
-    "acme christmas hours",
-    "is acme open on christmas",
-    "market hours christmas eve"
+    "starbucks."
    ],
    "category": "Food and Drink",
    "news": []
@@ -342,19 +405,21 @@
    "news": []
   },
   {
-   "query": "wendy's",
-   "volume": 5000,
-   "increase": 200,
+   "query": "is giant eagle open on christmas",
+   "volume": 2000,
+   "increase": 50,
    "related": [
-    "163"
+    "is acme open on christmas day",
+    "acme christmas hours",
+    "is acme open on christmas"
    ],
    "category": "Food and Drink",
    "news": []
   },
   {
-   "query": "bars open christmas eve near me",
-   "volume": 2000,
-   "increase": 50,
+   "query": "anthony bourdain",
+   "volume": 500,
+   "increase": 100,
    "related": [],
    "category": "Food and Drink",
    "news": []
@@ -370,16 +435,6 @@
    "news": []
   },
   {
-   "query": "chick fil a hours christmas eve",
-   "volume": 2000,
-   "increase": 50,
-   "related": [
-    "is chick fil a open christmas eve"
-   ],
-   "category": "Food and Drink",
-   "news": []
-  },
-  {
    "query": "giada de laurentiis",
    "volume": 200,
    "increase": 100,
@@ -389,10 +444,20 @@
   },
   {
    "query": "martin short",
-   "volume": 500,
-   "increase": 75,
+   "volume": 200,
+   "increase": 50,
    "related": [],
    "category": "Food and Drink",
+   "news": []
+  },
+  {
+   "query": "heart health",
+   "volume": 10000,
+   "increase": 200,
+   "related": [
+    "cardiovascular disease"
+   ],
+   "category": "Health",
    "news": []
   },
   {
@@ -404,7 +469,7 @@
    "news": []
   },
   {
-   "query": "ageing",
+   "query": "fox",
    "volume": 2000,
    "increase": 100,
    "related": [],
@@ -412,23 +477,23 @@
    "news": []
   },
   {
-   "query": "ozempic",
-   "volume": 200,
+   "query": "terry crews",
+   "volume": 1000,
    "increase": 50,
    "related": [],
    "category": "Health",
    "news": []
   },
   {
-   "query": "what is mers",
-   "volume": 200,
-   "increase": 100,
+   "query": "covid symptoms",
+   "volume": 500,
+   "increase": 50,
    "related": [],
    "category": "Health",
    "news": []
   },
   {
-   "query": "rodney perry",
+   "query": "ozempic",
    "volume": 200,
    "increase": 50,
    "related": [],
