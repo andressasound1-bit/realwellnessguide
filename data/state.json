@@ -33,7 +33,8 @@
   "How Much Sleep Do Adults Need? What Science and Research Reveal",
   "Couch to 5K Running Plan: A Beginner’s Guide to Safe Progress",
   "How a Strength Training App Can Support Sustainable Progress",
-  "Rejection Sensitive Dysphoria: What the Science Actually Tells Us"
+  "Rejection Sensitive Dysphoria: What the Science Actually Tells Us",
+  "Christmas Burnout: Why You Feel Drained and How to Recover"
  ],
  "photos": [
   "pb2067686",
@@ -68,7 +69,8 @@
   "pb2197947",
   "pb4782721",
   "pb410324",
-  "pb8282467"
+  "pb8282467",
+  "pb4677221"
  ],
  "trends": [
   {
@@ -249,6 +251,10 @@
   },
   {
    "q": "rejection sensitive dysphoria",
+   "d": "2026-12-27"
+  },
+  {
+   "q": "christmas burnout",
    "d": "2026-12-27"
   }
  ]
