@@ -32,7 +32,8 @@
   "Healthy Aging: What Science Says About Longevity and Biological Age",
   "How Much Sleep Do Adults Need? What Science and Research Reveal",
   "Couch to 5K Running Plan: A Beginner’s Guide to Safe Progress",
-  "How a Strength Training App Can Support Sustainable Progress"
+  "How a Strength Training App Can Support Sustainable Progress",
+  "Rejection Sensitive Dysphoria: What the Science Actually Tells Us"
  ],
  "photos": [
   "pb2067686",
@@ -66,7 +67,8 @@
   "pb7602925",
   "pb2197947",
   "pb4782721",
-  "pb410324"
+  "pb410324",
+  "pb8282467"
  ],
  "trends": [
   {
@@ -243,6 +245,10 @@
   },
   {
    "q": "strength training app",
+   "d": "2026-12-27"
+  },
+  {
+   "q": "rejection sensitive dysphoria",
    "d": "2026-12-27"
   }
  ]
