@@ -31,7 +31,8 @@
   "Loaded Tea Reviews: What Science Says About Ingredients and Safety",
   "Healthy Aging: What Science Says About Longevity and Biological Age",
   "How Much Sleep Do Adults Need? What Science and Research Reveal",
-  "Couch to 5K Running Plan: A Beginner’s Guide to Safe Progress"
+  "Couch to 5K Running Plan: A Beginner’s Guide to Safe Progress",
+  "How a Strength Training App Can Support Sustainable Progress"
  ],
  "photos": [
   "pb2067686",
@@ -64,7 +65,8 @@
   "pb2325722",
   "pb7602925",
   "pb2197947",
-  "pb4782721"
+  "pb4782721",
+  "pb410324"
  ],
  "trends": [
   {
@@ -237,6 +239,10 @@
   },
   {
    "q": "couch to 5k running plan",
+   "d": "2026-12-27"
+  },
+  {
+   "q": "strength training app",
    "d": "2026-12-27"
   }
  ]
