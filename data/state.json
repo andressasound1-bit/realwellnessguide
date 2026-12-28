@@ -34,7 +34,8 @@
   "Couch to 5K Running Plan: A Beginner’s Guide to Safe Progress",
   "How a Strength Training App Can Support Sustainable Progress",
   "Rejection Sensitive Dysphoria: What the Science Actually Tells Us",
-  "Christmas Burnout: Why You Feel Drained and How to Recover"
+  "Christmas Burnout: Why You Feel Drained and How to Recover",
+  "Cortisol Triggering Foods: What the Science Actually Says"
  ],
  "photos": [
   "pb2067686",
@@ -70,7 +71,8 @@
   "pb4782721",
   "pb410324",
   "pb8282467",
-  "pb4677221"
+  "pb4677221",
+  "pb4681835"
  ],
  "trends": [
   {
@@ -256,6 +258,10 @@
   {
    "q": "christmas burnout",
    "d": "2026-12-27"
+  },
+  {
+   "q": "cortisol triggering foods",
+   "d": "2026-12-28"
   }
  ]
 }
