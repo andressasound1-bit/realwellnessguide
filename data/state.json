@@ -36,7 +36,8 @@
   "Rejection Sensitive Dysphoria: What the Science Actually Tells Us",
   "Christmas Burnout: Why You Feel Drained and How to Recover",
   "Cortisol Triggering Foods: What the Science Actually Says",
-  "Stretching Exercises for Beginners: A Practical, Science-Backed Guide"
+  "Stretching Exercises for Beginners: A Practical, Science-Backed Guide",
+  "What Is Cortisol and How Does It Affect the Body?"
  ],
  "photos": [
   "pb2067686",
@@ -74,7 +75,8 @@
   "pb8282467",
   "pb4677221",
   "pb4681835",
-  "pb3108037"
+  "pb3108037",
+  "pb462072"
  ],
  "trends": [
   {
@@ -267,6 +269,10 @@
   },
   {
    "q": "stretching exercises for beginners",
+   "d": "2026-12-28"
+  },
+  {
+   "q": "what is cortisol and how does it affect the body",
    "d": "2026-12-28"
   }
  ]
