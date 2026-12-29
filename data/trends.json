@@ -1,426 +1,244 @@
 {
- "date": "2026-12-28",
+ "date": "2026-12-29",
  "themes": [
-  "stretching",
-  "cortisol"
+  "dopamine",
+  "mindfulness"
  ],
  "rising": [
   {
-   "query": "ear weights for stretching",
+   "query": "foodnevercomes",
    "volume": 0,
-   "increase": 2350,
-   "rise": "+2,350%",
+   "increase": 3100,
+   "rise": "+3,100%",
    "related": [
-    "stretching"
+    "dopamine"
    ],
-   "category": "Rising searches for \"stretching\"",
+   "category": "Rising searches for \"dopamine\"",
    "news": []
   },
   {
-   "query": "david goggins stretching routine",
+   "query": "level 99",
+   "volume": 0,
+   "increase": 350,
+   "rise": "+350%",
+   "related": [
+    "dopamine"
+   ],
+   "category": "Rising searches for \"dopamine\"",
+   "news": []
+  },
+  {
+   "query": "between dopamine movie",
+   "volume": 0,
+   "increase": 200,
+   "rise": "+200%",
+   "related": [
+    "dopamine"
+   ],
+   "category": "Rising searches for \"dopamine\"",
+   "news": []
+  },
+  {
+   "query": "dopamine anchoring",
+   "volume": 0,
+   "increase": 200,
+   "rise": "+200%",
+   "related": [
+    "dopamine"
+   ],
+   "category": "Rising searches for \"dopamine\"",
+   "news": []
+  },
+  {
+   "query": "dopamine shop",
    "volume": 0,
    "increase": 180,
    "rise": "+180%",
    "related": [
-    "stretching"
+    "dopamine"
    ],
-   "category": "Rising searches for \"stretching\"",
+   "category": "Rising searches for \"dopamine\"",
    "news": []
   },
   {
-   "query": "homedics air compression back stretching mat",
+   "query": "tyrosine rich foods",
+   "volume": 0,
+   "increase": 180,
+   "rise": "+180%",
+   "related": [
+    "dopamine"
+   ],
+   "category": "Rising searches for \"dopamine\"",
+   "news": []
+  },
+  {
+   "query": "dopamine land a multisensory experience",
    "volume": 0,
    "increase": 160,
    "rise": "+160%",
    "related": [
-    "stretching"
+    "dopamine"
    ],
-   "category": "Rising searches for \"stretching\"",
+   "category": "Rising searches for \"dopamine\"",
    "news": []
   },
   {
-   "query": "boot stretcher",
-   "volume": 0,
-   "increase": 140,
-   "rise": "+140%",
-   "related": [
-    "stretching"
-   ],
-   "category": "Rising searches for \"stretching\"",
-   "news": []
-  },
-  {
-   "query": "veeze stretching",
-   "volume": 0,
-   "increase": 140,
-   "rise": "+140%",
-   "related": [
-    "stretching"
-   ],
-   "category": "Rising searches for \"stretching\"",
-   "news": []
-  },
-  {
-   "query": "wemby stretching",
+   "query": "florida mall",
    "volume": 0,
    "increase": 130,
    "rise": "+130%",
    "related": [
-    "stretching"
+    "dopamine"
    ],
-   "category": "Rising searches for \"stretching\"",
+   "category": "Rising searches for \"dopamine\"",
    "news": []
   },
   {
-   "query": "glass ear stretching kit",
+   "query": "how to trigger dopamine in a woman",
    "volume": 0,
    "increase": 110,
    "rise": "+110%",
    "related": [
-    "stretching"
+    "dopamine"
    ],
-   "category": "Rising searches for \"stretching\"",
+   "category": "Rising searches for \"dopamine\"",
    "news": []
   },
   {
-   "query": "bikini stretching",
+   "query": "in between dopamine movie",
    "volume": 0,
    "increase": 100,
    "rise": "+100%",
    "related": [
-    "stretching"
+    "dopamine"
    ],
-   "category": "Rising searches for \"stretching\"",
+   "category": "Rising searches for \"dopamine\"",
    "news": []
   },
   {
-   "query": "shoe stretching near me",
-   "volume": 0,
-   "increase": 90,
-   "rise": "+90%",
-   "related": [
-    "stretching"
-   ],
-   "category": "Rising searches for \"stretching\"",
-   "news": []
-  },
-  {
-   "query": "septum stretching kit",
+   "query": "dopamine land nj",
    "volume": 0,
    "increase": 70,
    "rise": "+70%",
    "related": [
-    "stretching"
+    "dopamine"
    ],
-   "category": "Rising searches for \"stretching\"",
+   "category": "Rising searches for \"dopamine\"",
    "news": []
   },
   {
-   "query": "assisted stretching near me",
+   "query": "dopamine land",
    "volume": 0,
    "increase": 70,
    "rise": "+70%",
    "related": [
-    "stretching"
+    "dopamine"
    ],
-   "category": "Rising searches for \"stretching\"",
+   "category": "Rising searches for \"dopamine\"",
    "news": []
   },
   {
-   "query": "jojoba oil",
+   "query": "dopamine sites",
+   "volume": 0,
+   "increase": 70,
+   "rise": "+70%",
+   "related": [
+    "dopamine"
+   ],
+   "category": "Rising searches for \"dopamine\"",
+   "news": []
+  },
+  {
+   "query": "anna lembke",
    "volume": 0,
    "increase": 60,
    "rise": "+60%",
    "related": [
-    "stretching"
+    "dopamine"
    ],
-   "category": "Rising searches for \"stretching\"",
+   "category": "Rising searches for \"dopamine\"",
    "news": []
   },
   {
-   "query": "stretching exercises for beginners",
+   "query": "time in london",
    "volume": 0,
-   "increase": 60,
-   "rise": "+60%",
+   "increase": 9250,
+   "rise": "Breakout",
    "related": [
-    "stretching"
+    "mindfulness"
    ],
-   "category": "Rising searches for \"stretching\"",
+   "category": "Rising searches for \"mindfulness\"",
    "news": []
   },
   {
-   "query": "boot stretching",
+   "query": "explain what a black hole is using the hotel california analogy",
    "volume": 0,
-   "increase": 50,
-   "rise": "+50%",
+   "increase": 7650,
+   "rise": "Breakout",
    "related": [
-    "stretching"
+    "mindfulness"
    ],
-   "category": "Rising searches for \"stretching\"",
+   "category": "Rising searches for \"mindfulness\"",
    "news": []
   },
   {
-   "query": "what are cortisol triggering foods",
+   "query": "20 minute mindfulness meditation",
    "volume": 0,
-   "increase": 450,
-   "rise": "+450%",
+   "increase": 200,
+   "rise": "+200%",
    "related": [
-    "cortisol"
+    "mindfulness"
    ],
-   "category": "Rising searches for \"cortisol\"",
+   "category": "Rising searches for \"mindfulness\"",
    "news": []
   },
   {
-   "query": "cortisol triggering foods",
+   "query": "miracle of mindfulness",
    "volume": 0,
-   "increase": 190,
-   "rise": "+190%",
+   "increase": 170,
+   "rise": "+170%",
    "related": [
-    "cortisol"
+    "mindfulness"
    ],
-   "category": "Rising searches for \"cortisol\"",
+   "category": "Rising searches for \"mindfulness\"",
    "news": []
   },
   {
-   "query": "night shred reviews",
-   "volume": 0,
-   "increase": 180,
-   "rise": "+180%",
-   "related": [
-    "cortisol"
-   ],
-   "category": "Rising searches for \"cortisol\"",
-   "news": []
-  },
-  {
-   "query": "what is cortisol and how does it affect the body",
+   "query": "mindfulness for beginners",
    "volume": 0,
    "increase": 130,
    "rise": "+130%",
    "related": [
-    "cortisol"
+    "mindfulness"
    ],
-   "category": "Rising searches for \"cortisol\"",
+   "category": "Rising searches for \"mindfulness\"",
    "news": []
   },
   {
-   "query": "does magnesium lower cortisol",
-   "volume": 0,
-   "increase": 110,
-   "rise": "+110%",
-   "related": [
-    "cortisol"
-   ],
-   "category": "Rising searches for \"cortisol\"",
-   "news": []
-  },
-  {
-   "query": "how to know if you have high cortisol",
-   "volume": 0,
-   "increase": 100,
-   "rise": "+100%",
-   "related": [
-    "cortisol"
-   ],
-   "category": "Rising searches for \"cortisol\"",
-   "news": []
-  },
-  {
-   "query": "how to get rid of cortisol in your body",
-   "volume": 0,
-   "increase": 90,
-   "rise": "+90%",
-   "related": [
-    "cortisol"
-   ],
-   "category": "Rising searches for \"cortisol\"",
-   "news": []
-  },
-  {
-   "query": "magnesium bisglycinate",
-   "volume": 0,
-   "increase": 80,
-   "rise": "+80%",
-   "related": [
-    "cortisol"
-   ],
-   "category": "Rising searches for \"cortisol\"",
-   "news": []
-  },
-  {
-   "query": "natural ways to lower cortisol",
-   "volume": 0,
-   "increase": 80,
-   "rise": "+80%",
-   "related": [
-    "cortisol"
-   ],
-   "category": "Rising searches for \"cortisol\"",
-   "news": []
-  },
-  {
-   "query": "best cortisol supplements for weight loss",
-   "volume": 0,
-   "increase": 70,
-   "rise": "+70%",
-   "related": [
-    "cortisol"
-   ],
-   "category": "Rising searches for \"cortisol\"",
-   "news": []
-  },
-  {
-   "query": "cortisol 中文",
-   "volume": 0,
-   "increase": 60,
-   "rise": "+60%",
-   "related": [
-    "cortisol"
-   ],
-   "category": "Rising searches for \"cortisol\"",
-   "news": []
-  },
-  {
-   "query": "how to get rid of high cortisol",
-   "volume": 0,
-   "increase": 60,
-   "rise": "+60%",
-   "related": [
-    "cortisol"
-   ],
-   "category": "Rising searches for \"cortisol\"",
-   "news": []
-  },
-  {
-   "query": "how to fix high cortisol levels",
-   "volume": 0,
-   "increase": 60,
-   "rise": "+60%",
-   "related": [
-    "cortisol"
-   ],
-   "category": "Rising searches for \"cortisol\"",
-   "news": []
-  },
-  {
-   "query": "what is cortisol belly",
-   "volume": 0,
-   "increase": 60,
-   "rise": "+60%",
-   "related": [
-    "cortisol"
-   ],
-   "category": "Rising searches for \"cortisol\"",
-   "news": []
-  },
-  {
-   "query": "how to test cortisol levels at home",
-   "volume": 0,
-   "increase": 60,
-   "rise": "+60%",
-   "related": [
-    "cortisol"
-   ],
-   "category": "Rising searches for \"cortisol\"",
-   "news": []
-  },
-  {
-   "query": "how to.lower cortisol",
-   "volume": 0,
-   "increase": 60,
-   "rise": "+60%",
-   "related": [
-    "cortisol"
-   ],
-   "category": "Rising searches for \"cortisol\"",
-   "news": []
-  },
-  {
-   "query": "phosphatidylserine",
+   "query": "mindfulness apps",
    "volume": 0,
    "increase": 50,
    "rise": "+50%",
    "related": [
-    "cortisol"
+    "mindfulness"
    ],
-   "category": "Rising searches for \"cortisol\"",
-   "news": []
-  },
-  {
-   "query": "best cortisol supplement",
-   "volume": 0,
-   "increase": 50,
-   "rise": "+50%",
-   "related": [
-    "cortisol"
-   ],
-   "category": "Rising searches for \"cortisol\"",
-   "news": []
-  },
-  {
-   "query": "cortisol diet for women",
-   "volume": 0,
-   "increase": 50,
-   "rise": "+50%",
-   "related": [
-    "cortisol"
-   ],
-   "category": "Rising searches for \"cortisol\"",
-   "news": []
-  },
-  {
-   "query": "how to fix cortisol levels",
-   "volume": 0,
-   "increase": 50,
-   "rise": "+50%",
-   "related": [
-    "cortisol"
-   ],
-   "category": "Rising searches for \"cortisol\"",
-   "news": []
-  },
-  {
-   "query": "lymphatic drainage",
-   "volume": 0,
-   "increase": 50,
-   "rise": "+50%",
-   "related": [
-    "cortisol"
-   ],
-   "category": "Rising searches for \"cortisol\"",
-   "news": []
-  },
-  {
-   "query": "how to drop cortisol levels",
-   "volume": 0,
-   "increase": 50,
-   "rise": "+50%",
-   "related": [
-    "cortisol"
-   ],
-   "category": "Rising searches for \"cortisol\"",
+   "category": "Rising searches for \"mindfulness\"",
    "news": []
   }
  ],
  "items": [
   {
-   "query": "christmas day fast food restaurants open",
-   "volume": 1000,
-   "increase": 200,
-   "related": [],
+   "query": "blue star donuts",
+   "volume": 50000,
+   "increase": 1000,
+   "related": [
+    "doughnut"
+   ],
    "category": "Food and Drink",
    "news": []
   },
   {
-   "query": "anthony bourdain",
-   "volume": 500,
-   "increase": 100,
-   "related": [],
-   "category": "Food and Drink",
-   "news": []
-  },
-  {
-   "query": "martin short",
+   "query": "sacramento weather",
    "volume": 200,
    "increase": 50,
    "related": [],
@@ -428,27 +246,51 @@
    "news": []
   },
   {
-   "query": "illinois man dies from tick bite",
+   "query": "camryn manheim",
    "volume": 20000,
-   "increase": 400,
+   "increase": 600,
    "related": [
-    "powassan virus"
+    "camryn manheim 110 pounds lost"
    ],
    "category": "Health",
    "news": []
   },
   {
-   "query": "heart health",
-   "volume": 5000,
+   "query": "cancer",
+   "volume": 20000,
+   "increase": 1000,
+   "related": [],
+   "category": "Health",
+   "news": []
+  },
+  {
+   "query": "top 5 news",
+   "volume": 1000,
    "increase": 100,
    "related": [],
    "category": "Health",
    "news": []
   },
   {
-   "query": "cardiovascular disease",
+   "query": "illinois man dies from tick bite",
+   "volume": 10000,
+   "increase": 300,
+   "related": [],
+   "category": "Health",
+   "news": []
+  },
+  {
+   "query": "cholangiocarcinoma",
    "volume": 2000,
-   "increase": 400,
+   "increase": 75,
+   "related": [],
+   "category": "Health",
+   "news": []
+  },
+  {
+   "query": "the new york times",
+   "volume": 5000,
+   "increase": 200,
    "related": [],
    "category": "Health",
    "news": []
@@ -456,14 +298,22 @@
   {
    "query": "terry crews",
    "volume": 2000,
-   "increase": 75,
+   "increase": 100,
    "related": [],
    "category": "Health",
    "news": []
   },
   {
    "query": "covid symptoms",
-   "volume": 500,
+   "volume": 1000,
+   "increase": 50,
+   "related": [],
+   "category": "Health",
+   "news": []
+  },
+  {
+   "query": "covid symptoms",
+   "volume": 200,
    "increase": 50,
    "related": [],
    "category": "Health",
@@ -471,8 +321,16 @@
   },
   {
    "query": "ozempic",
-   "volume": 500,
+   "volume": 200,
    "increase": 75,
+   "related": [],
+   "category": "Health",
+   "news": []
+  },
+  {
+   "query": "ozempic",
+   "volume": 100,
+   "increase": 50,
    "related": [],
    "category": "Health",
    "news": []
