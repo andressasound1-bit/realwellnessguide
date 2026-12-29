@@ -37,7 +37,8 @@
   "Christmas Burnout: Why You Feel Drained and How to Recover",
   "Cortisol Triggering Foods: What the Science Actually Says",
   "Stretching Exercises for Beginners: A Practical, Science-Backed Guide",
-  "What Is Cortisol and How Does It Affect the Body?"
+  "What Is Cortisol and How Does It Affect the Body?",
+  "Tyrosine Rich Foods: What Science Says About Food and Dopamine"
  ],
  "photos": [
   "pb2067686",
@@ -76,7 +77,8 @@
   "pb4677221",
   "pb4681835",
   "pb3108037",
-  "pb462072"
+  "pb462072",
+  "pb1979272"
  ],
  "trends": [
   {
@@ -274,6 +276,10 @@
   {
    "q": "what is cortisol and how does it affect the body",
    "d": "2026-12-28"
+  },
+  {
+   "q": "tyrosine rich foods",
+   "d": "2026-12-29"
   }
  ]
 }
