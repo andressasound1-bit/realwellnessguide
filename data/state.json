@@ -39,7 +39,8 @@
   "Stretching Exercises for Beginners: A Practical, Science-Backed Guide",
   "What Is Cortisol and How Does It Affect the Body?",
   "Tyrosine Rich Foods: What Science Says About Food and Dopamine",
-  "Dopamine Anchoring: How to Ground Your Focus and Energy Daily"
+  "Dopamine Anchoring: How to Ground Your Focus and Energy Daily",
+  "Are Seaweed Snacks Healthy? What the Science Actually Says"
  ],
  "photos": [
   "pb2067686",
@@ -80,7 +81,8 @@
   "pb3108037",
   "pb462072",
   "pb1979272",
-  "pb5517755"
+  "pb5517755",
+  "pb1768792"
  ],
  "trends": [
   {
@@ -286,6 +288,10 @@
   {
    "q": "dopamine anchoring",
    "d": "2026-12-29"
+  },
+  {
+   "q": "are seaweed snacks healthy",
+   "d": "2026-12-30"
   }
  ]
 }

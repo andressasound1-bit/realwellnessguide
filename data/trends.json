@@ -1,228 +1,239 @@
 {
- "date": "2026-12-29",
+ "date": "2026-12-30",
  "themes": [
-  "dopamine",
-  "mindfulness"
+  "healthy snacks",
+  "journaling"
  ],
  "rising": [
   {
-   "query": "foodnevercomes",
+   "query": "healthy snacks for new years eve",
    "volume": 0,
-   "increase": 3100,
-   "rise": "+3,100%",
+   "increase": 25000,
+   "rise": "Breakout",
    "related": [
-    "dopamine"
+    "healthy snacks"
    ],
-   "category": "Rising searches for \"dopamine\"",
+   "category": "Rising searches for \"healthy snacks\"",
    "news": []
   },
   {
-   "query": "level 99",
+   "query": "healthy new years eve snacks",
+   "volume": 0,
+   "increase": 550,
+   "rise": "+550%",
+   "related": [
+    "healthy snacks"
+   ],
+   "category": "Rising searches for \"healthy snacks\"",
+   "news": []
+  },
+  {
+   "query": "healthy new years snacks",
    "volume": 0,
    "increase": 350,
    "rise": "+350%",
    "related": [
-    "dopamine"
+    "healthy snacks"
    ],
-   "category": "Rising searches for \"dopamine\"",
+   "category": "Rising searches for \"healthy snacks\"",
    "news": []
   },
   {
-   "query": "between dopamine movie",
+   "query": "overnight oats",
    "volume": 0,
-   "increase": 200,
-   "rise": "+200%",
+   "increase": 250,
+   "rise": "+250%",
    "related": [
-    "dopamine"
+    "healthy snacks"
    ],
-   "category": "Rising searches for \"dopamine\"",
+   "category": "Rising searches for \"healthy snacks\"",
    "news": []
   },
   {
-   "query": "dopamine anchoring",
-   "volume": 0,
-   "increase": 200,
-   "rise": "+200%",
-   "related": [
-    "dopamine"
-   ],
-   "category": "Rising searches for \"dopamine\"",
-   "news": []
-  },
-  {
-   "query": "dopamine shop",
-   "volume": 0,
-   "increase": 180,
-   "rise": "+180%",
-   "related": [
-    "dopamine"
-   ],
-   "category": "Rising searches for \"dopamine\"",
-   "news": []
-  },
-  {
-   "query": "tyrosine rich foods",
-   "volume": 0,
-   "increase": 180,
-   "rise": "+180%",
-   "related": [
-    "dopamine"
-   ],
-   "category": "Rising searches for \"dopamine\"",
-   "news": []
-  },
-  {
-   "query": "dopamine land a multisensory experience",
-   "volume": 0,
-   "increase": 160,
-   "rise": "+160%",
-   "related": [
-    "dopamine"
-   ],
-   "category": "Rising searches for \"dopamine\"",
-   "news": []
-  },
-  {
-   "query": "florida mall",
+   "query": "healthy snacks for picky eaters",
    "volume": 0,
    "increase": 130,
    "rise": "+130%",
    "related": [
-    "dopamine"
+    "healthy snacks"
    ],
-   "category": "Rising searches for \"dopamine\"",
+   "category": "Rising searches for \"healthy snacks\"",
    "news": []
   },
   {
-   "query": "how to trigger dopamine in a woman",
+   "query": "are seaweed snacks healthy",
    "volume": 0,
    "increase": 110,
    "rise": "+110%",
    "related": [
-    "dopamine"
+    "healthy snacks"
    ],
-   "category": "Rising searches for \"dopamine\"",
+   "category": "Rising searches for \"healthy snacks\"",
    "news": []
   },
   {
-   "query": "in between dopamine movie",
+   "query": "healthy midnight snacks",
    "volume": 0,
-   "increase": 100,
-   "rise": "+100%",
+   "increase": 90,
+   "rise": "+90%",
    "related": [
-    "dopamine"
+    "healthy snacks"
    ],
-   "category": "Rising searches for \"dopamine\"",
+   "category": "Rising searches for \"healthy snacks\"",
    "news": []
   },
   {
-   "query": "dopamine land nj",
+   "query": "healthy game day snacks",
    "volume": 0,
-   "increase": 70,
-   "rise": "+70%",
+   "increase": 90,
+   "rise": "+90%",
    "related": [
-    "dopamine"
+    "healthy snacks"
    ],
-   "category": "Rising searches for \"dopamine\"",
+   "category": "Rising searches for \"healthy snacks\"",
    "news": []
   },
   {
-   "query": "dopamine land",
-   "volume": 0,
-   "increase": 70,
-   "rise": "+70%",
-   "related": [
-    "dopamine"
-   ],
-   "category": "Rising searches for \"dopamine\"",
-   "news": []
-  },
-  {
-   "query": "dopamine sites",
-   "volume": 0,
-   "increase": 70,
-   "rise": "+70%",
-   "related": [
-    "dopamine"
-   ],
-   "category": "Rising searches for \"dopamine\"",
-   "news": []
-  },
-  {
-   "query": "anna lembke",
+   "query": "seaweed snacks",
    "volume": 0,
    "increase": 60,
    "rise": "+60%",
    "related": [
-    "dopamine"
+    "healthy snacks"
    ],
-   "category": "Rising searches for \"dopamine\"",
+   "category": "Rising searches for \"healthy snacks\"",
    "news": []
   },
   {
-   "query": "time in london",
+   "query": "healthy snacks for work",
    "volume": 0,
-   "increase": 9250,
-   "rise": "Breakout",
+   "increase": 60,
+   "rise": "+60%",
    "related": [
-    "mindfulness"
+    "healthy snacks"
    ],
-   "category": "Rising searches for \"mindfulness\"",
+   "category": "Rising searches for \"healthy snacks\"",
    "news": []
   },
   {
-   "query": "explain what a black hole is using the hotel california analogy",
+   "query": "healthy shelf stable snacks",
    "volume": 0,
-   "increase": 7650,
-   "rise": "Breakout",
+   "increase": 60,
+   "rise": "+60%",
    "related": [
-    "mindfulness"
+    "healthy snacks"
    ],
-   "category": "Rising searches for \"mindfulness\"",
+   "category": "Rising searches for \"healthy snacks\"",
    "news": []
   },
   {
-   "query": "20 minute mindfulness meditation",
-   "volume": 0,
-   "increase": 200,
-   "rise": "+200%",
-   "related": [
-    "mindfulness"
-   ],
-   "category": "Rising searches for \"mindfulness\"",
-   "news": []
-  },
-  {
-   "query": "miracle of mindfulness",
-   "volume": 0,
-   "increase": 170,
-   "rise": "+170%",
-   "related": [
-    "mindfulness"
-   ],
-   "category": "Rising searches for \"mindfulness\"",
-   "news": []
-  },
-  {
-   "query": "mindfulness for beginners",
-   "volume": 0,
-   "increase": 130,
-   "rise": "+130%",
-   "related": [
-    "mindfulness"
-   ],
-   "category": "Rising searches for \"mindfulness\"",
-   "news": []
-  },
-  {
-   "query": "mindfulness apps",
+   "query": "healthy snacks for weight loss",
    "volume": 0,
    "increase": 50,
    "rise": "+50%",
    "related": [
-    "mindfulness"
+    "healthy snacks"
    ],
-   "category": "Rising searches for \"mindfulness\"",
+   "category": "Rising searches for \"healthy snacks\"",
+   "news": []
+  },
+  {
+   "query": "healthy easy snacks",
+   "volume": 0,
+   "increase": 40,
+   "rise": "+40%",
+   "related": [
+    "healthy snacks"
+   ],
+   "category": "Rising searches for \"healthy snacks\"",
+   "news": []
+  },
+  {
+   "query": "healthy weight loss snacks",
+   "volume": 0,
+   "increase": 40,
+   "rise": "+40%",
+   "related": [
+    "healthy snacks"
+   ],
+   "category": "Rising searches for \"healthy snacks\"",
+   "news": []
+  },
+  {
+   "query": "new in town journaling game",
+   "volume": 0,
+   "increase": 12300,
+   "rise": "Breakout",
+   "related": [
+    "journaling"
+   ],
+   "category": "Rising searches for \"journaling\"",
+   "news": []
+  },
+  {
+   "query": "antagonistic journaling",
+   "volume": 0,
+   "increase": 450,
+   "rise": "+450%",
+   "related": [
+    "journaling"
+   ],
+   "category": "Rising searches for \"journaling\"",
+   "news": []
+  },
+  {
+   "query": "the laws guide to nature drawing and journaling",
+   "volume": 0,
+   "increase": 180,
+   "rise": "+180%",
+   "related": [
+    "journaling"
+   ],
+   "category": "Rising searches for \"journaling\"",
+   "news": []
+  },
+  {
+   "query": "journaling ideas for beginners",
+   "volume": 0,
+   "increase": 170,
+   "rise": "+170%",
+   "related": [
+    "journaling"
+   ],
+   "category": "Rising searches for \"journaling\"",
+   "news": []
+  },
+  {
+   "query": "canon ivy 2",
+   "volume": 0,
+   "increase": 150,
+   "rise": "+150%",
+   "related": [
+    "journaling"
+   ],
+   "category": "Rising searches for \"journaling\"",
+   "news": []
+  },
+  {
+   "query": "best journaling app for ipad",
+   "volume": 0,
+   "increase": 150,
+   "rise": "+150%",
+   "related": [
+    "journaling"
+   ],
+   "category": "Rising searches for \"journaling\"",
+   "news": []
+  },
+  {
+   "query": "new year journaling prompts",
+   "volume": 0,
+   "increase": 120,
+   "rise": "+120%",
+   "related": [
+    "journaling"
+   ],
+   "category": "Rising searches for \"journaling\"",
    "news": []
   }
  ],
@@ -232,8 +243,50 @@
    "volume": 50000,
    "increase": 1000,
    "related": [
+    "popular donut chain closes stores",
+    "blue",
     "doughnut"
    ],
+   "category": "Food and Drink",
+   "news": []
+  },
+  {
+   "query": "dairy queen rival closures",
+   "volume": 20000,
+   "increase": 600,
+   "related": [],
+   "category": "Food and Drink",
+   "news": []
+  },
+  {
+   "query": "arby's",
+   "volume": 2000,
+   "increase": 300,
+   "related": [],
+   "category": "Food and Drink",
+   "news": []
+  },
+  {
+   "query": "coca-cola ceo pricing comments",
+   "volume": 1000,
+   "increase": 100,
+   "related": [],
+   "category": "Food and Drink",
+   "news": []
+  },
+  {
+   "query": "starbucks upcoming food items 2027",
+   "volume": 200,
+   "increase": 100,
+   "related": [],
+   "category": "Food and Drink",
+   "news": []
+  },
+  {
+   "query": "mta",
+   "volume": 200,
+   "increase": 75,
+   "related": [],
    "category": "Food and Drink",
    "news": []
   },
@@ -248,33 +301,29 @@
   {
    "query": "camryn manheim",
    "volume": 20000,
-   "increase": 600,
+   "increase": 400,
    "related": [
-    "camryn manheim 110 pounds lost"
+    "camryn manheim 110 pounds lost",
+    "people magazine"
    ],
    "category": "Health",
    "news": []
   },
   {
-   "query": "cancer",
-   "volume": 20000,
-   "increase": 1000,
-   "related": [],
-   "category": "Health",
-   "news": []
-  },
-  {
-   "query": "top 5 news",
-   "volume": 1000,
+   "query": "diverticulitis",
+   "volume": 50000,
    "increase": 100,
-   "related": [],
+   "related": [
+    "cancer",
+    "snooki"
+   ],
    "category": "Health",
    "news": []
   },
   {
-   "query": "illinois man dies from tick bite",
-   "volume": 10000,
-   "increase": 300,
+   "query": "wisconsin",
+   "volume": 1000,
+   "increase": 75,
    "related": [],
    "category": "Health",
    "news": []
@@ -288,8 +337,8 @@
    "news": []
   },
   {
-   "query": "the new york times",
-   "volume": 5000,
+   "query": "谭秦东",
+   "volume": 1000,
    "increase": 200,
    "related": [],
    "category": "Health",
@@ -297,7 +346,15 @@
   },
   {
    "query": "terry crews",
-   "volume": 2000,
+   "volume": 1000,
+   "increase": 100,
+   "related": [],
+   "category": "Health",
+   "news": []
+  },
+  {
+   "query": "weight loss",
+   "volume": 1000,
    "increase": 100,
    "related": [],
    "category": "Health",
@@ -307,22 +364,6 @@
    "query": "covid symptoms",
    "volume": 1000,
    "increase": 50,
-   "related": [],
-   "category": "Health",
-   "news": []
-  },
-  {
-   "query": "covid symptoms",
-   "volume": 200,
-   "increase": 50,
-   "related": [],
-   "category": "Health",
-   "news": []
-  },
-  {
-   "query": "ozempic",
-   "volume": 200,
-   "increase": 75,
    "related": [],
    "category": "Health",
    "news": []
