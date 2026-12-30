@@ -41,7 +41,8 @@
   "Tyrosine Rich Foods: What Science Says About Food and Dopamine",
   "Dopamine Anchoring: How to Ground Your Focus and Energy Daily",
   "Are Seaweed Snacks Healthy? What the Science Actually Says",
-  "The Science of Overnight Oats: Satiety, Blood Sugar, and Easy Prep"
+  "The Science of Overnight Oats: Satiety, Blood Sugar, and Easy Prep",
+  "Journaling Ideas for Beginners: Low-Stress Prompts to Get Started"
  ],
  "photos": [
   "pb2067686",
@@ -84,7 +85,8 @@
   "pb1979272",
   "pb5517755",
   "pb1768792",
-  "pb428094"
+  "pb428094",
+  "pb594090"
  ],
  "trends": [
   {
@@ -297,6 +299,10 @@
   },
   {
    "q": "overnight oats",
+   "d": "2026-12-30"
+  },
+  {
+   "q": "journaling ideas for beginners",
    "d": "2026-12-30"
   }
  ]
