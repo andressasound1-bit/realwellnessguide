@@ -43,7 +43,8 @@
   "Are Seaweed Snacks Healthy? What the Science Actually Says",
   "The Science of Overnight Oats: Satiety, Blood Sugar, and Easy Prep",
   "Journaling Ideas for Beginners: Low-Stress Prompts to Get Started",
-  "What Is an Anxiety Pen? Understanding the Science of Calm"
+  "What Is an Anxiety Pen? Understanding the Science of Calm",
+  "Where Does Anxiety Start? Why It Isn't Just in Your Head"
  ],
  "photos": [
   "pb2067686",
@@ -88,7 +89,8 @@
   "pb1768792",
   "pb428094",
   "pb594090",
-  "pb3053492"
+  "pb3053492",
+  "pb7140566"
  ],
  "trends": [
   {
@@ -321,6 +323,10 @@
   },
   {
    "q": "whats an anxiety pen",
+   "d": "2026-12-31"
+  },
+  {
+   "q": "most people think anxiety starts in the brain",
    "d": "2026-12-31"
   }
  ]
