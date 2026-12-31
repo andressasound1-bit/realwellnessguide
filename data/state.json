@@ -44,7 +44,8 @@
   "The Science of Overnight Oats: Satiety, Blood Sugar, and Easy Prep",
   "Journaling Ideas for Beginners: Low-Stress Prompts to Get Started",
   "What Is an Anxiety Pen? Understanding the Science of Calm",
-  "Where Does Anxiety Start? Why It Isn't Just in Your Head"
+  "Where Does Anxiety Start? Why It Isn't Just in Your Head",
+  "Do Weighted Blankets Help with Anxiety? What the Science Says"
  ],
  "photos": [
   "pb2067686",
@@ -90,7 +91,8 @@
   "pb428094",
   "pb594090",
   "pb3053492",
-  "pb7140566"
+  "pb7140566",
+  "pb7544821"
  ],
  "trends": [
   {
@@ -327,6 +329,10 @@
   },
   {
    "q": "most people think anxiety starts in the brain",
+   "d": "2026-12-31"
+  },
+  {
+   "q": "do weighted blankets help with anxiety",
    "d": "2026-12-31"
   }
  ]
