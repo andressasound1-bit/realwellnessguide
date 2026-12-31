@@ -1,260 +1,126 @@
 {
- "date": "2026-12-30",
+ "date": "2026-12-31",
  "themes": [
-  "healthy snacks",
-  "journaling"
+  "hydration",
+  "anxiety"
  ],
  "rising": [
   {
-   "query": "healthy snacks for new years eve",
+   "query": "most people think anxiety starts in the brain",
    "volume": 0,
-   "increase": 25000,
-   "rise": "Breakout",
+   "increase": 4600,
+   "rise": "+4,600%",
    "related": [
-    "healthy snacks"
+    "anxiety"
    ],
-   "category": "Rising searches for \"healthy snacks\"",
+   "category": "Rising searches for \"anxiety\"",
    "news": []
   },
   {
-   "query": "healthy new years eve snacks",
+   "query": "moby anxiety playlist",
    "volume": 0,
-   "increase": 550,
-   "rise": "+550%",
+   "increase": 3750,
+   "rise": "+3,750%",
    "related": [
-    "healthy snacks"
+    "anxiety"
    ],
-   "category": "Rising searches for \"healthy snacks\"",
+   "category": "Rising searches for \"anxiety\"",
    "news": []
   },
   {
-   "query": "healthy new years snacks",
+   "query": "strait of hormuz drives global oil anxiety",
+   "volume": 0,
+   "increase": 3500,
+   "rise": "+3,500%",
+   "related": [
+    "anxiety"
+   ],
+   "category": "Rising searches for \"anxiety\"",
+   "news": []
+  },
+  {
+   "query": "whats an anxiety pen",
+   "volume": 0,
+   "increase": 800,
+   "rise": "+800%",
+   "related": [
+    "anxiety"
+   ],
+   "category": "Rising searches for \"anxiety\"",
+   "news": []
+  },
+  {
+   "query": "what is an anxiety pen",
    "volume": 0,
    "increase": 350,
    "rise": "+350%",
    "related": [
-    "healthy snacks"
+    "anxiety"
    ],
-   "category": "Rising searches for \"healthy snacks\"",
+   "category": "Rising searches for \"anxiety\"",
    "news": []
   },
   {
-   "query": "overnight oats",
+   "query": "anxiety pen",
    "volume": 0,
-   "increase": 250,
-   "rise": "+250%",
+   "increase": 190,
+   "rise": "+190%",
    "related": [
-    "healthy snacks"
+    "anxiety"
    ],
-   "category": "Rising searches for \"healthy snacks\"",
+   "category": "Rising searches for \"anxiety\"",
    "news": []
   },
   {
-   "query": "healthy snacks for picky eaters",
-   "volume": 0,
-   "increase": 130,
-   "rise": "+130%",
-   "related": [
-    "healthy snacks"
-   ],
-   "category": "Rising searches for \"healthy snacks\"",
-   "news": []
-  },
-  {
-   "query": "are seaweed snacks healthy",
-   "volume": 0,
-   "increase": 110,
-   "rise": "+110%",
-   "related": [
-    "healthy snacks"
-   ],
-   "category": "Rising searches for \"healthy snacks\"",
-   "news": []
-  },
-  {
-   "query": "healthy midnight snacks",
+   "query": "anxiety bookshelf",
    "volume": 0,
    "increase": 90,
    "rise": "+90%",
    "related": [
-    "healthy snacks"
+    "anxiety"
    ],
-   "category": "Rising searches for \"healthy snacks\"",
+   "category": "Rising searches for \"anxiety\"",
    "news": []
   },
   {
-   "query": "healthy game day snacks",
-   "volume": 0,
-   "increase": 90,
-   "rise": "+90%",
-   "related": [
-    "healthy snacks"
-   ],
-   "category": "Rising searches for \"healthy snacks\"",
-   "news": []
-  },
-  {
-   "query": "seaweed snacks",
+   "query": "anxiety ring for women",
    "volume": 0,
    "increase": 60,
    "rise": "+60%",
    "related": [
-    "healthy snacks"
+    "anxiety"
    ],
-   "category": "Rising searches for \"healthy snacks\"",
+   "category": "Rising searches for \"anxiety\"",
    "news": []
   },
   {
-   "query": "healthy snacks for work",
-   "volume": 0,
-   "increase": 60,
-   "rise": "+60%",
-   "related": [
-    "healthy snacks"
-   ],
-   "category": "Rising searches for \"healthy snacks\"",
-   "news": []
-  },
-  {
-   "query": "healthy shelf stable snacks",
-   "volume": 0,
-   "increase": 60,
-   "rise": "+60%",
-   "related": [
-    "healthy snacks"
-   ],
-   "category": "Rising searches for \"healthy snacks\"",
-   "news": []
-  },
-  {
-   "query": "healthy snacks for weight loss",
-   "volume": 0,
-   "increase": 50,
-   "rise": "+50%",
-   "related": [
-    "healthy snacks"
-   ],
-   "category": "Rising searches for \"healthy snacks\"",
-   "news": []
-  },
-  {
-   "query": "healthy easy snacks",
+   "query": "do weighted blankets help with anxiety",
    "volume": 0,
    "increase": 40,
    "rise": "+40%",
    "related": [
-    "healthy snacks"
+    "anxiety"
    ],
-   "category": "Rising searches for \"healthy snacks\"",
-   "news": []
-  },
-  {
-   "query": "healthy weight loss snacks",
-   "volume": 0,
-   "increase": 40,
-   "rise": "+40%",
-   "related": [
-    "healthy snacks"
-   ],
-   "category": "Rising searches for \"healthy snacks\"",
-   "news": []
-  },
-  {
-   "query": "new in town journaling game",
-   "volume": 0,
-   "increase": 12300,
-   "rise": "Breakout",
-   "related": [
-    "journaling"
-   ],
-   "category": "Rising searches for \"journaling\"",
-   "news": []
-  },
-  {
-   "query": "antagonistic journaling",
-   "volume": 0,
-   "increase": 450,
-   "rise": "+450%",
-   "related": [
-    "journaling"
-   ],
-   "category": "Rising searches for \"journaling\"",
-   "news": []
-  },
-  {
-   "query": "the laws guide to nature drawing and journaling",
-   "volume": 0,
-   "increase": 180,
-   "rise": "+180%",
-   "related": [
-    "journaling"
-   ],
-   "category": "Rising searches for \"journaling\"",
-   "news": []
-  },
-  {
-   "query": "journaling ideas for beginners",
-   "volume": 0,
-   "increase": 170,
-   "rise": "+170%",
-   "related": [
-    "journaling"
-   ],
-   "category": "Rising searches for \"journaling\"",
-   "news": []
-  },
-  {
-   "query": "canon ivy 2",
-   "volume": 0,
-   "increase": 150,
-   "rise": "+150%",
-   "related": [
-    "journaling"
-   ],
-   "category": "Rising searches for \"journaling\"",
-   "news": []
-  },
-  {
-   "query": "best journaling app for ipad",
-   "volume": 0,
-   "increase": 150,
-   "rise": "+150%",
-   "related": [
-    "journaling"
-   ],
-   "category": "Rising searches for \"journaling\"",
-   "news": []
-  },
-  {
-   "query": "new year journaling prompts",
-   "volume": 0,
-   "increase": 120,
-   "rise": "+120%",
-   "related": [
-    "journaling"
-   ],
-   "category": "Rising searches for \"journaling\"",
+   "category": "Rising searches for \"anxiety\"",
    "news": []
   }
  ],
  "items": [
   {
-   "query": "blue star donuts",
-   "volume": 50000,
-   "increase": 1000,
-   "related": [
-    "popular donut chain closes stores",
-    "blue",
-    "doughnut"
-   ],
+   "query": "when is new years eve",
+   "volume": 10000,
+   "increase": 100,
+   "related": [],
    "category": "Food and Drink",
    "news": []
   },
   {
-   "query": "dairy queen rival closures",
-   "volume": 20000,
-   "increase": 600,
-   "related": [],
+   "query": "wendy's",
+   "volume": 2000,
+   "increase": 1000,
+   "related": [
+    "national bacon day"
+   ],
    "category": "Food and Drink",
    "news": []
   },
@@ -275,6 +141,16 @@
    "news": []
   },
   {
+   "query": "popular donut chain closes stores",
+   "volume": 1000,
+   "increase": 100,
+   "related": [
+    "blue"
+   ],
+   "category": "Food and Drink",
+   "news": []
+  },
+  {
    "query": "starbucks upcoming food items 2027",
    "volume": 200,
    "increase": 100,
@@ -283,40 +159,30 @@
    "news": []
   },
   {
-   "query": "mta",
-   "volume": 200,
-   "increase": 75,
-   "related": [],
-   "category": "Food and Drink",
-   "news": []
-  },
-  {
-   "query": "sacramento weather",
-   "volume": 200,
-   "increase": 50,
-   "related": [],
-   "category": "Food and Drink",
-   "news": []
-  },
-  {
-   "query": "camryn manheim",
-   "volume": 20000,
+   "query": "adenoviruses",
+   "volume": 10000,
    "increase": 400,
    "related": [
-    "camryn manheim 110 pounds lost",
-    "people magazine"
+    "mystery virus"
    ],
    "category": "Health",
    "news": []
   },
   {
-   "query": "diverticulitis",
-   "volume": 50000,
-   "increase": 100,
+   "query": "busy philipps",
+   "volume": 2000,
+   "increase": 200,
    "related": [
-    "cancer",
-    "snooki"
+    "brain"
    ],
+   "category": "Health",
+   "news": []
+  },
+  {
+   "query": "bipartisan healthcare bill trump signed",
+   "volume": 5000,
+   "increase": 200,
+   "related": [],
    "category": "Health",
    "news": []
   },
@@ -329,49 +195,9 @@
    "news": []
   },
   {
-   "query": "cholangiocarcinoma",
-   "volume": 2000,
-   "increase": 75,
-   "related": [],
-   "category": "Health",
-   "news": []
-  },
-  {
-   "query": "谭秦东",
-   "volume": 1000,
-   "increase": 200,
-   "related": [],
-   "category": "Health",
-   "news": []
-  },
-  {
-   "query": "terry crews",
-   "volume": 1000,
-   "increase": 100,
-   "related": [],
-   "category": "Health",
-   "news": []
-  },
-  {
    "query": "weight loss",
    "volume": 1000,
    "increase": 100,
-   "related": [],
-   "category": "Health",
-   "news": []
-  },
-  {
-   "query": "covid symptoms",
-   "volume": 1000,
-   "increase": 50,
-   "related": [],
-   "category": "Health",
-   "news": []
-  },
-  {
-   "query": "ozempic",
-   "volume": 100,
-   "increase": 50,
    "related": [],
    "category": "Health",
    "news": []
