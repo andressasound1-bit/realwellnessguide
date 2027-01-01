@@ -45,7 +45,8 @@
   "Journaling Ideas for Beginners: Low-Stress Prompts to Get Started",
   "What Is an Anxiety Pen? Understanding the Science of Calm",
   "Where Does Anxiety Start? Why It Isn't Just in Your Head",
-  "Do Weighted Blankets Help with Anxiety? What the Science Says"
+  "Do Weighted Blankets Help with Anxiety? What the Science Says",
+  "Clean Ingredient Breakfast Sausage: What to Look for and What to Skip"
  ],
  "photos": [
   "pb2067686",
@@ -92,7 +93,8 @@
   "pb594090",
   "pb3053492",
   "pb7140566",
-  "pb7544821"
+  "pb7544821",
+  "pb703904"
  ],
  "trends": [
   {
@@ -334,6 +336,10 @@
   {
    "q": "do weighted blankets help with anxiety",
    "d": "2026-12-31"
+  },
+  {
+   "q": "clean ingredient breakfast sausage",
+   "d": "2027-01-01"
   }
  ]
 }

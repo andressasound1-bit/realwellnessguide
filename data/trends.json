@@ -1,115 +1,413 @@
 {
- "date": "2026-12-31",
+ "date": "2027-01-01",
  "themes": [
-  "hydration",
-  "anxiety"
+  "breakfast",
+  "motivation"
  ],
  "rising": [
   {
-   "query": "most people think anxiety starts in the brain",
+   "query": "mcdonald's steak patties breakfast",
    "volume": 0,
-   "increase": 4600,
-   "rise": "+4,600%",
+   "increase": 87900,
+   "rise": "Breakout",
    "related": [
-    "anxiety"
+    "breakfast"
    ],
-   "category": "Rising searches for \"anxiety\"",
+   "category": "Rising searches for \"breakfast\"",
    "news": []
   },
   {
-   "query": "moby anxiety playlist",
+   "query": "clean ingredient breakfast sausage",
    "volume": 0,
-   "increase": 3750,
-   "rise": "+3,750%",
+   "increase": 5850,
+   "rise": "Breakout",
    "related": [
-    "anxiety"
+    "breakfast"
    ],
-   "category": "Rising searches for \"anxiety\"",
+   "category": "Rising searches for \"breakfast\"",
    "news": []
   },
   {
-   "query": "strait of hormuz drives global oil anxiety",
+   "query": "breakfast club pinpoint",
    "volume": 0,
-   "increase": 3500,
-   "rise": "+3,500%",
+   "increase": 5450,
+   "rise": "Breakout",
    "related": [
-    "anxiety"
+    "breakfast"
    ],
-   "category": "Rising searches for \"anxiety\"",
+   "category": "Rising searches for \"breakfast\"",
    "news": []
   },
   {
-   "query": "whats an anxiety pen",
+   "query": "breakfast club cucumber pinpoint",
    "volume": 0,
-   "increase": 800,
-   "rise": "+800%",
+   "increase": 1900,
+   "rise": "+1,900%",
    "related": [
-    "anxiety"
+    "breakfast"
    ],
-   "category": "Rising searches for \"anxiety\"",
+   "category": "Rising searches for \"breakfast\"",
    "news": []
   },
   {
-   "query": "what is an anxiety pen",
+   "query": "breakfast open christmas day near me",
+   "volume": 0,
+   "increase": 600,
+   "rise": "+600%",
+   "related": [
+    "breakfast"
+   ],
+   "category": "Rising searches for \"breakfast\"",
+   "news": []
+  },
+  {
+   "query": "breakfast near me open on christmas",
+   "volume": 0,
+   "increase": 450,
+   "rise": "+450%",
+   "related": [
+    "breakfast"
+   ],
+   "category": "Rising searches for \"breakfast\"",
+   "news": []
+  },
+  {
+   "query": "breakfast places open on christmas day",
    "volume": 0,
    "increase": 350,
    "rise": "+350%",
    "related": [
-    "anxiety"
+    "breakfast"
    ],
-   "category": "Rising searches for \"anxiety\"",
+   "category": "Rising searches for \"breakfast\"",
    "news": []
   },
   {
-   "query": "anxiety pen",
+   "query": "any breakfast places open on christmas",
    "volume": 0,
-   "increase": 190,
-   "rise": "+190%",
+   "increase": 300,
+   "rise": "+300%",
    "related": [
-    "anxiety"
+    "breakfast"
    ],
-   "category": "Rising searches for \"anxiety\"",
+   "category": "Rising searches for \"breakfast\"",
    "news": []
   },
   {
-   "query": "anxiety bookshelf",
+   "query": "breakfast spots open on christmas day",
+   "volume": 0,
+   "increase": 300,
+   "rise": "+300%",
+   "related": [
+    "breakfast"
+   ],
+   "category": "Rising searches for \"breakfast\"",
+   "news": []
+  },
+  {
+   "query": "is ihop open on christmas day",
+   "volume": 0,
+   "increase": 300,
+   "rise": "+300%",
+   "related": [
+    "breakfast"
+   ],
+   "category": "Rising searches for \"breakfast\"",
+   "news": []
+  },
+  {
+   "query": "breakfast open christmas day",
+   "volume": 0,
+   "increase": 300,
+   "rise": "+300%",
+   "related": [
+    "breakfast"
+   ],
+   "category": "Rising searches for \"breakfast\"",
+   "news": []
+  },
+  {
+   "query": "breakfast open on christmas day",
+   "volume": 0,
+   "increase": 250,
+   "rise": "+250%",
+   "related": [
+    "breakfast"
+   ],
+   "category": "Rising searches for \"breakfast\"",
+   "news": []
+  },
+  {
+   "query": "what breakfast places are open on christmas",
+   "volume": 0,
+   "increase": 250,
+   "rise": "+250%",
+   "related": [
+    "breakfast"
+   ],
+   "category": "Rising searches for \"breakfast\"",
+   "news": []
+  },
+  {
+   "query": "what breakfast restaurants are open on christmas day",
+   "volume": 0,
+   "increase": 250,
+   "rise": "+250%",
+   "related": [
+    "breakfast"
+   ],
+   "category": "Rising searches for \"breakfast\"",
+   "news": []
+  },
+  {
+   "query": "breakfast of champions sf",
+   "volume": 0,
+   "increase": 150,
+   "rise": "+150%",
+   "related": [
+    "breakfast"
+   ],
+   "category": "Rising searches for \"breakfast\"",
+   "news": []
+  },
+  {
+   "query": "breakfast restaurants open on christmas day",
+   "volume": 0,
+   "increase": 140,
+   "rise": "+140%",
+   "related": [
+    "breakfast"
+   ],
+   "category": "Rising searches for \"breakfast\"",
+   "news": []
+  },
+  {
+   "query": "breakfast open near me",
+   "volume": 0,
+   "increase": 140,
+   "rise": "+140%",
+   "related": [
+    "breakfast"
+   ],
+   "category": "Rising searches for \"breakfast\"",
+   "news": []
+  },
+  {
+   "query": "breakfast open",
+   "volume": 0,
+   "increase": 130,
+   "rise": "+130%",
+   "related": [
+    "breakfast"
+   ],
+   "category": "Rising searches for \"breakfast\"",
+   "news": []
+  },
+  {
+   "query": "the breakfast club cast",
+   "volume": 0,
+   "increase": 110,
+   "rise": "+110%",
+   "related": [
+    "breakfast"
+   ],
+   "category": "Rising searches for \"breakfast\"",
+   "news": []
+  },
+  {
+   "query": "breakfast club cast",
+   "volume": 0,
+   "increase": 100,
+   "rise": "+100%",
+   "related": [
+    "breakfast"
+   ],
+   "category": "Rising searches for \"breakfast\"",
+   "news": []
+  },
+  {
+   "query": "crockett's breakfast camp",
    "volume": 0,
    "increase": 90,
    "rise": "+90%",
    "related": [
-    "anxiety"
+    "breakfast"
    ],
-   "category": "Rising searches for \"anxiety\"",
+   "category": "Rising searches for \"breakfast\"",
    "news": []
   },
   {
-   "query": "anxiety ring for women",
+   "query": "breakfast near me open now",
+   "volume": 0,
+   "increase": 80,
+   "rise": "+80%",
+   "related": [
+    "breakfast"
+   ],
+   "category": "Rising searches for \"breakfast\"",
+   "news": []
+  },
+  {
+   "query": "ihop near me",
    "volume": 0,
    "increase": 60,
    "rise": "+60%",
    "related": [
-    "anxiety"
+    "breakfast"
    ],
-   "category": "Rising searches for \"anxiety\"",
+   "category": "Rising searches for \"breakfast\"",
    "news": []
   },
   {
-   "query": "do weighted blankets help with anxiety",
+   "query": "audrey hepburn",
+   "volume": 0,
+   "increase": 60,
+   "rise": "+60%",
+   "related": [
+    "breakfast"
+   ],
+   "category": "Rising searches for \"breakfast\"",
+   "news": []
+  },
+  {
+   "query": "high protein breakfast ideas",
+   "volume": 0,
+   "increase": 50,
+   "rise": "+50%",
+   "related": [
+    "breakfast"
+   ],
+   "category": "Rising searches for \"breakfast\"",
+   "news": []
+  },
+  {
+   "query": "new years eve motivation",
+   "volume": 0,
+   "increase": 700,
+   "rise": "+700%",
+   "related": [
+    "motivation"
+   ],
+   "category": "Rising searches for \"motivation\"",
+   "news": []
+  },
+  {
+   "query": "gym motivation wallpaper",
+   "volume": 0,
+   "increase": 400,
+   "rise": "+400%",
+   "related": [
+    "motivation"
+   ],
+   "category": "Rising searches for \"motivation\"",
+   "news": []
+  },
+  {
+   "query": "new year motivation quotes",
+   "volume": 0,
+   "increase": 400,
+   "rise": "+400%",
+   "related": [
+    "motivation"
+   ],
+   "category": "Rising searches for \"motivation\"",
+   "news": []
+  },
+  {
+   "query": "new year motivation",
+   "volume": 0,
+   "increase": 200,
+   "rise": "+200%",
+   "related": [
+    "motivation"
+   ],
+   "category": "Rising searches for \"motivation\"",
+   "news": []
+  },
+  {
+   "query": "dreamwithjeff.com motivation",
+   "volume": 0,
+   "increase": 60,
+   "rise": "+60%",
+   "related": [
+    "motivation"
+   ],
+   "category": "Rising searches for \"motivation\"",
+   "news": []
+  },
+  {
+   "query": "i have no motivation to do anything",
    "volume": 0,
    "increase": 40,
    "rise": "+40%",
    "related": [
-    "anxiety"
+    "motivation"
    ],
-   "category": "Rising searches for \"anxiety\"",
+   "category": "Rising searches for \"motivation\"",
+   "news": []
+  },
+  {
+   "query": "running motivation",
+   "volume": 0,
+   "increase": 40,
+   "rise": "+40%",
+   "related": [
+    "motivation"
+   ],
+   "category": "Rising searches for \"motivation\"",
    "news": []
   }
  ],
  "items": [
   {
-   "query": "when is new years eve",
-   "volume": 10000,
+   "query": "restaurants open on new years eve",
+   "volume": 5000,
    "increase": 100,
+   "related": [
+    "what restaurants are open new years eve",
+    "is chick fil a open on new year's day",
+    "is mcdonald's open on new year's eve",
+    "mcdonalds new years eve hours"
+   ],
+   "category": "Food and Drink",
+   "news": []
+  },
+  {
+   "query": "risotto",
+   "volume": 1000,
+   "increase": 50,
+   "related": [],
+   "category": "Food and Drink",
+   "news": []
+  },
+  {
+   "query": "kristen bell",
+   "volume": 2000,
+   "increase": 100,
+   "related": [],
+   "category": "Food and Drink",
+   "news": []
+  },
+  {
+   "query": "cracker barrel all you can eat pancakes",
+   "volume": 2000,
+   "increase": 100,
+   "related": [],
+   "category": "Food and Drink",
+   "news": []
+  },
+  {
+   "query": "bobby flay",
+   "volume": 200,
+   "increase": 75,
+   "related": [],
+   "category": "Food and Drink",
+   "news": []
+  },
+  {
+   "query": "appetizers for new years eve",
+   "volume": 500,
+   "increase": 50,
    "related": [],
    "category": "Food and Drink",
    "news": []
@@ -125,53 +423,51 @@
    "news": []
   },
   {
-   "query": "arby's",
-   "volume": 2000,
+   "query": "flu outbreak",
+   "volume": 20000,
+   "increase": 800,
+   "related": [
+    "covid news today"
+   ],
+   "category": "Health",
+   "news": []
+  },
+  {
+   "query": "adenovirus 2026",
+   "volume": 50000,
+   "increase": 100,
+   "related": [
+    "adenoviruses",
+    "mystery virus",
+    "adenovirus",
+    "virus",
+    "the mystery virus of 2026"
+   ],
+   "category": "Health",
+   "news": []
+  },
+  {
+   "query": "neonatal withdrawal",
+   "volume": 5000,
    "increase": 300,
    "related": [],
-   "category": "Food and Drink",
+   "category": "Health",
    "news": []
   },
   {
-   "query": "coca-cola ceo pricing comments",
-   "volume": 1000,
-   "increase": 100,
-   "related": [],
-   "category": "Food and Drink",
-   "news": []
-  },
-  {
-   "query": "popular donut chain closes stores",
-   "volume": 1000,
-   "increase": 100,
+   "query": "health insurance",
+   "volume": 5000,
+   "increase": 75,
    "related": [
-    "blue"
-   ],
-   "category": "Food and Drink",
-   "news": []
-  },
-  {
-   "query": "starbucks upcoming food items 2027",
-   "volume": 200,
-   "increase": 100,
-   "related": [],
-   "category": "Food and Drink",
-   "news": []
-  },
-  {
-   "query": "adenoviruses",
-   "volume": 10000,
-   "increase": 400,
-   "related": [
-    "mystery virus"
+    "cleveland clinic anthem"
    ],
    "category": "Health",
    "news": []
   },
   {
    "query": "busy philipps",
-   "volume": 2000,
-   "increase": 200,
+   "volume": 5000,
+   "increase": 100,
    "related": [
     "brain"
    ],
@@ -187,17 +483,17 @@
    "news": []
   },
   {
-   "query": "wisconsin",
+   "query": "north carolina",
    "volume": 1000,
-   "increase": 75,
+   "increase": 50,
    "related": [],
    "category": "Health",
    "news": []
   },
   {
-   "query": "weight loss",
-   "volume": 1000,
-   "increase": 100,
+   "query": "blood donation",
+   "volume": 200,
+   "increase": 400,
    "related": [],
    "category": "Health",
    "news": []
