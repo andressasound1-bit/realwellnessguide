@@ -49,7 +49,8 @@
   "Clean Ingredient Breakfast Sausage: What to Look for and What to Skip",
   "Blood Donation: A Practical Guide to Giving and Safety",
   "When I Have No Motivation to Do Anything: How to Move Forward",
-  "Tai Chi Walking: The Science of Mindful Movement for Better Balance"
+  "Tai Chi Walking: The Science of Mindful Movement for Better Balance",
+  "Japanese Walking Method: The Science of Interval Walking"
  ],
  "photos": [
   "pb2067686",
@@ -100,7 +101,8 @@
   "pb703904",
   "pb732297",
   "pb6136425",
-  "pb2827317"
+  "pb2827317",
+  "pb4209944"
  ],
  "trends": [
   {
@@ -361,6 +363,10 @@
   },
   {
    "q": "tai chi walking",
+   "d": "2027-01-02"
+  },
+  {
+   "q": "japanese walking method",
    "d": "2027-01-02"
   }
  ]
