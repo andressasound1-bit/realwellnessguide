@@ -1,373 +1,637 @@
 {
- "date": "2027-01-01",
+ "date": "2027-01-02",
  "themes": [
-  "breakfast",
-  "motivation"
+  "protein",
+  "walking"
  ],
  "rising": [
   {
-   "query": "mcdonald's steak patties breakfast",
+   "query": "best high fiber protein bread",
    "volume": 0,
-   "increase": 87900,
+   "increase": 7900,
    "rise": "Breakout",
    "related": [
-    "breakfast"
+    "protein"
    ],
-   "category": "Rising searches for \"breakfast\"",
+   "category": "Rising searches for \"protein\"",
    "news": []
   },
   {
-   "query": "clean ingredient breakfast sausage",
+   "query": "eatingwell high protein recipes 2026",
    "volume": 0,
-   "increase": 5850,
-   "rise": "Breakout",
+   "increase": 2050,
+   "rise": "+2,050%",
    "related": [
-    "breakfast"
+    "protein"
    ],
-   "category": "Rising searches for \"breakfast\"",
+   "category": "Rising searches for \"protein\"",
    "news": []
   },
   {
-   "query": "breakfast club pinpoint",
-   "volume": 0,
-   "increase": 5450,
-   "rise": "Breakout",
-   "related": [
-    "breakfast"
-   ],
-   "category": "Rising searches for \"breakfast\"",
-   "news": []
-  },
-  {
-   "query": "breakfast club cucumber pinpoint",
-   "volume": 0,
-   "increase": 1900,
-   "rise": "+1,900%",
-   "related": [
-    "breakfast"
-   ],
-   "category": "Rising searches for \"breakfast\"",
-   "news": []
-  },
-  {
-   "query": "breakfast open christmas day near me",
-   "volume": 0,
-   "increase": 600,
-   "rise": "+600%",
-   "related": [
-    "breakfast"
-   ],
-   "category": "Rising searches for \"breakfast\"",
-   "news": []
-  },
-  {
-   "query": "breakfast near me open on christmas",
-   "volume": 0,
-   "increase": 450,
-   "rise": "+450%",
-   "related": [
-    "breakfast"
-   ],
-   "category": "Rising searches for \"breakfast\"",
-   "news": []
-  },
-  {
-   "query": "breakfast places open on christmas day",
-   "volume": 0,
-   "increase": 350,
-   "rise": "+350%",
-   "related": [
-    "breakfast"
-   ],
-   "category": "Rising searches for \"breakfast\"",
-   "news": []
-  },
-  {
-   "query": "any breakfast places open on christmas",
-   "volume": 0,
-   "increase": 300,
-   "rise": "+300%",
-   "related": [
-    "breakfast"
-   ],
-   "category": "Rising searches for \"breakfast\"",
-   "news": []
-  },
-  {
-   "query": "breakfast spots open on christmas day",
-   "volume": 0,
-   "increase": 300,
-   "rise": "+300%",
-   "related": [
-    "breakfast"
-   ],
-   "category": "Rising searches for \"breakfast\"",
-   "news": []
-  },
-  {
-   "query": "is ihop open on christmas day",
-   "volume": 0,
-   "increase": 300,
-   "rise": "+300%",
-   "related": [
-    "breakfast"
-   ],
-   "category": "Rising searches for \"breakfast\"",
-   "news": []
-  },
-  {
-   "query": "breakfast open christmas day",
-   "volume": 0,
-   "increase": 300,
-   "rise": "+300%",
-   "related": [
-    "breakfast"
-   ],
-   "category": "Rising searches for \"breakfast\"",
-   "news": []
-  },
-  {
-   "query": "breakfast open on christmas day",
-   "volume": 0,
-   "increase": 250,
-   "rise": "+250%",
-   "related": [
-    "breakfast"
-   ],
-   "category": "Rising searches for \"breakfast\"",
-   "news": []
-  },
-  {
-   "query": "what breakfast places are open on christmas",
-   "volume": 0,
-   "increase": 250,
-   "rise": "+250%",
-   "related": [
-    "breakfast"
-   ],
-   "category": "Rising searches for \"breakfast\"",
-   "news": []
-  },
-  {
-   "query": "what breakfast restaurants are open on christmas day",
-   "volume": 0,
-   "increase": 250,
-   "rise": "+250%",
-   "related": [
-    "breakfast"
-   ],
-   "category": "Rising searches for \"breakfast\"",
-   "news": []
-  },
-  {
-   "query": "breakfast of champions sf",
-   "volume": 0,
-   "increase": 150,
-   "rise": "+150%",
-   "related": [
-    "breakfast"
-   ],
-   "category": "Rising searches for \"breakfast\"",
-   "news": []
-  },
-  {
-   "query": "breakfast restaurants open on christmas day",
-   "volume": 0,
-   "increase": 140,
-   "rise": "+140%",
-   "related": [
-    "breakfast"
-   ],
-   "category": "Rising searches for \"breakfast\"",
-   "news": []
-  },
-  {
-   "query": "breakfast open near me",
-   "volume": 0,
-   "increase": 140,
-   "rise": "+140%",
-   "related": [
-    "breakfast"
-   ],
-   "category": "Rising searches for \"breakfast\"",
-   "news": []
-  },
-  {
-   "query": "breakfast open",
-   "volume": 0,
-   "increase": 130,
-   "rise": "+130%",
-   "related": [
-    "breakfast"
-   ],
-   "category": "Rising searches for \"breakfast\"",
-   "news": []
-  },
-  {
-   "query": "the breakfast club cast",
-   "volume": 0,
-   "increase": 110,
-   "rise": "+110%",
-   "related": [
-    "breakfast"
-   ],
-   "category": "Rising searches for \"breakfast\"",
-   "news": []
-  },
-  {
-   "query": "breakfast club cast",
-   "volume": 0,
-   "increase": 100,
-   "rise": "+100%",
-   "related": [
-    "breakfast"
-   ],
-   "category": "Rising searches for \"breakfast\"",
-   "news": []
-  },
-  {
-   "query": "crockett's breakfast camp",
-   "volume": 0,
-   "increase": 90,
-   "rise": "+90%",
-   "related": [
-    "breakfast"
-   ],
-   "category": "Rising searches for \"breakfast\"",
-   "news": []
-  },
-  {
-   "query": "breakfast near me open now",
-   "volume": 0,
-   "increase": 80,
-   "rise": "+80%",
-   "related": [
-    "breakfast"
-   ],
-   "category": "Rising searches for \"breakfast\"",
-   "news": []
-  },
-  {
-   "query": "ihop near me",
-   "volume": 0,
-   "increase": 60,
-   "rise": "+60%",
-   "related": [
-    "breakfast"
-   ],
-   "category": "Rising searches for \"breakfast\"",
-   "news": []
-  },
-  {
-   "query": "audrey hepburn",
-   "volume": 0,
-   "increase": 60,
-   "rise": "+60%",
-   "related": [
-    "breakfast"
-   ],
-   "category": "Rising searches for \"breakfast\"",
-   "news": []
-  },
-  {
-   "query": "high protein breakfast ideas",
-   "volume": 0,
-   "increase": 50,
-   "rise": "+50%",
-   "related": [
-    "breakfast"
-   ],
-   "category": "Rising searches for \"breakfast\"",
-   "news": []
-  },
-  {
-   "query": "new years eve motivation",
+   "query": "jelly roll protein powder",
    "volume": 0,
    "increase": 700,
    "rise": "+700%",
    "related": [
-    "motivation"
+    "protein"
    ],
-   "category": "Rising searches for \"motivation\"",
+   "category": "Rising searches for \"protein\"",
    "news": []
   },
   {
-   "query": "gym motivation wallpaper",
+   "query": "javvy protein creamer",
    "volume": 0,
-   "increase": 400,
-   "rise": "+400%",
+   "increase": 300,
+   "rise": "+300%",
    "related": [
-    "motivation"
+    "protein"
    ],
-   "category": "Rising searches for \"motivation\"",
+   "category": "Rising searches for \"protein\"",
    "news": []
   },
   {
-   "query": "new year motivation quotes",
-   "volume": 0,
-   "increase": 400,
-   "rise": "+400%",
-   "related": [
-    "motivation"
-   ],
-   "category": "Rising searches for \"motivation\"",
-   "news": []
-  },
-  {
-   "query": "new year motivation",
+   "query": "protein cold foam starbucks",
    "volume": 0,
    "increase": 200,
    "rise": "+200%",
    "related": [
-    "motivation"
+    "protein"
    ],
-   "category": "Rising searches for \"motivation\"",
+   "category": "Rising searches for \"protein\"",
    "news": []
   },
   {
-   "query": "dreamwithjeff.com motivation",
+   "query": "protein cold foam",
+   "volume": 0,
+   "increase": 200,
+   "rise": "+200%",
+   "related": [
+    "protein"
+   ],
+   "category": "Rising searches for \"protein\"",
+   "news": []
+  },
+  {
+   "query": "protein creamer",
+   "volume": 0,
+   "increase": 190,
+   "rise": "+190%",
+   "related": [
+    "protein"
+   ],
+   "category": "Rising searches for \"protein\"",
+   "news": []
+  },
+  {
+   "query": "ghost protein drink",
+   "volume": 0,
+   "increase": 190,
+   "rise": "+190%",
+   "related": [
+    "protein"
+   ],
+   "category": "Rising searches for \"protein\"",
+   "news": []
+  },
+  {
+   "query": "high protein meals for weight loss",
+   "volume": 0,
+   "increase": 180,
+   "rise": "+180%",
+   "related": [
+    "protein"
+   ],
+   "category": "Rising searches for \"protein\"",
+   "news": []
+  },
+  {
+   "query": "laminin protein",
+   "volume": 0,
+   "increase": 170,
+   "rise": "+170%",
+   "related": [
+    "protein"
+   ],
+   "category": "Rising searches for \"protein\"",
+   "news": []
+  },
+  {
+   "query": "javy protein creamer",
+   "volume": 0,
+   "increase": 160,
+   "rise": "+160%",
+   "related": [
+    "protein"
+   ],
+   "category": "Rising searches for \"protein\"",
+   "news": []
+  },
+  {
+   "query": "ghost protein drinks",
+   "volume": 0,
+   "increase": 150,
+   "rise": "+150%",
+   "related": [
+    "protein"
+   ],
+   "category": "Rising searches for \"protein\"",
+   "news": []
+  },
+  {
+   "query": "protein vape",
+   "volume": 0,
+   "increase": 120,
+   "rise": "+120%",
+   "related": [
+    "protein"
+   ],
+   "category": "Rising searches for \"protein\"",
+   "news": []
+  },
+  {
+   "query": "protein coffee creamer",
+   "volume": 0,
+   "increase": 100,
+   "rise": "+100%",
+   "related": [
+    "protein"
+   ],
+   "category": "Rising searches for \"protein\"",
+   "news": []
+  },
+  {
+   "query": "javvy protein",
+   "volume": 0,
+   "increase": 90,
+   "rise": "+90%",
+   "related": [
+    "protein"
+   ],
+   "category": "Rising searches for \"protein\"",
+   "news": []
+  },
+  {
+   "query": "protein smoothie recipes",
+   "volume": 0,
+   "increase": 70,
+   "rise": "+70%",
+   "related": [
+    "protein"
+   ],
+   "category": "Rising searches for \"protein\"",
+   "news": []
+  },
+  {
+   "query": "high protein low carb meals",
+   "volume": 0,
+   "increase": 70,
+   "rise": "+70%",
+   "related": [
+    "protein"
+   ],
+   "category": "Rising searches for \"protein\"",
+   "news": []
+  },
+  {
+   "query": "high protein meal prep",
+   "volume": 0,
+   "increase": 70,
+   "rise": "+70%",
+   "related": [
+    "protein"
+   ],
+   "category": "Rising searches for \"protein\"",
+   "news": []
+  },
+  {
+   "query": "high protein low calorie meals",
+   "volume": 0,
+   "increase": 70,
+   "rise": "+70%",
+   "related": [
+    "protein"
+   ],
+   "category": "Rising searches for \"protein\"",
+   "news": []
+  },
+  {
+   "query": "bloom clear protein",
    "volume": 0,
    "increase": 60,
    "rise": "+60%",
    "related": [
-    "motivation"
+    "protein"
    ],
-   "category": "Rising searches for \"motivation\"",
+   "category": "Rising searches for \"protein\"",
    "news": []
   },
   {
-   "query": "i have no motivation to do anything",
+   "query": "bloom clear protein powder",
    "volume": 0,
-   "increase": 40,
-   "rise": "+40%",
+   "increase": 60,
+   "rise": "+60%",
    "related": [
-    "motivation"
+    "protein"
    ],
-   "category": "Rising searches for \"motivation\"",
+   "category": "Rising searches for \"protein\"",
    "news": []
   },
   {
-   "query": "running motivation",
+   "query": "high protein meals",
    "volume": 0,
-   "increase": 40,
-   "rise": "+40%",
+   "increase": 60,
+   "rise": "+60%",
    "related": [
-    "motivation"
+    "protein"
    ],
-   "category": "Rising searches for \"motivation\"",
+   "category": "Rising searches for \"protein\"",
+   "news": []
+  },
+  {
+   "query": "overnight oats recipe",
+   "volume": 0,
+   "increase": 60,
+   "rise": "+60%",
+   "related": [
+    "protein"
+   ],
+   "category": "Rising searches for \"protein\"",
+   "news": []
+  },
+  {
+   "query": "protein overnight oats",
+   "volume": 0,
+   "increase": 60,
+   "rise": "+60%",
+   "related": [
+    "protein"
+   ],
+   "category": "Rising searches for \"protein\"",
+   "news": []
+  },
+  {
+   "query": "best protein powder for weight loss",
+   "volume": 0,
+   "increase": 60,
+   "rise": "+60%",
+   "related": [
+    "protein"
+   ],
+   "category": "Rising searches for \"protein\"",
+   "news": []
+  },
+  {
+   "query": "the walking the essential episodes",
+   "volume": 0,
+   "increase": 14750,
+   "rise": "Breakout",
+   "related": [
+    "walking"
+   ],
+   "category": "Rising searches for \"walking\"",
+   "news": []
+  },
+  {
+   "query": "height difference",
+   "volume": 0,
+   "increase": 2450,
+   "rise": "+2,450%",
+   "related": [
+    "walking"
+   ],
+   "category": "Rising searches for \"walking\"",
+   "news": []
+  },
+  {
+   "query": "height difference simulator",
+   "volume": 0,
+   "increase": 2250,
+   "rise": "+2,250%",
+   "related": [
+    "walking"
+   ],
+   "category": "Rising searches for \"walking\"",
+   "news": []
+  },
+  {
+   "query": "height difference walking",
+   "volume": 0,
+   "increase": 2200,
+   "rise": "+2,200%",
+   "related": [
+    "walking"
+   ],
+   "category": "Rising searches for \"walking\"",
+   "news": []
+  },
+  {
+   "query": "height comparison walking",
+   "volume": 0,
+   "increase": 1800,
+   "rise": "+1,800%",
+   "related": [
+    "walking"
+   ],
+   "category": "Rising searches for \"walking\"",
+   "news": []
+  },
+  {
+   "query": "height comparison",
+   "volume": 0,
+   "increase": 1450,
+   "rise": "+1,450%",
+   "related": [
+    "walking"
+   ],
+   "category": "Rising searches for \"walking\"",
+   "news": []
+  },
+  {
+   "query": "height animation walking",
+   "volume": 0,
+   "increase": 1050,
+   "rise": "+1,050%",
+   "related": [
+    "walking"
+   ],
+   "category": "Rising searches for \"walking\"",
+   "news": []
+  },
+  {
+   "query": "the walking dead daryl the road to the final season",
+   "volume": 0,
+   "increase": 1000,
+   "rise": "+1,000%",
+   "related": [
+    "walking"
+   ],
+   "category": "Rising searches for \"walking\"",
+   "news": []
+  },
+  {
+   "query": "walking dead world beyond",
+   "volume": 0,
+   "increase": 250,
+   "rise": "+250%",
+   "related": [
+    "walking"
+   ],
+   "category": "Rising searches for \"walking\"",
+   "news": []
+  },
+  {
+   "query": "what is tai chi walking",
+   "volume": 0,
+   "increase": 200,
+   "rise": "+200%",
+   "related": [
+    "walking"
+   ],
+   "category": "Rising searches for \"walking\"",
+   "news": []
+  },
+  {
+   "query": "the walking dead world beyond",
+   "volume": 0,
+   "increase": 170,
+   "rise": "+170%",
+   "related": [
+    "walking"
+   ],
+   "category": "Rising searches for \"walking\"",
+   "news": []
+  },
+  {
+   "query": "lymphatic tai chi walking",
+   "volume": 0,
+   "increase": 170,
+   "rise": "+170%",
+   "related": [
+    "walking"
+   ],
+   "category": "Rising searches for \"walking\"",
+   "news": []
+  },
+  {
+   "query": "japanese walking method",
+   "volume": 0,
+   "increase": 140,
+   "rise": "+140%",
+   "related": [
+    "walking"
+   ],
+   "category": "Rising searches for \"walking\"",
+   "news": []
+  },
+  {
+   "query": "tai chi walking",
+   "volume": 0,
+   "increase": 140,
+   "rise": "+140%",
+   "related": [
+    "walking"
+   ],
+   "category": "Rising searches for \"walking\"",
+   "news": []
+  },
+  {
+   "query": "does tai chi walking really work",
+   "volume": 0,
+   "increase": 130,
+   "rise": "+130%",
+   "related": [
+    "walking"
+   ],
+   "category": "Rising searches for \"walking\"",
+   "news": []
+  },
+  {
+   "query": "superfit walking pad",
+   "volume": 0,
+   "increase": 130,
+   "rise": "+130%",
+   "related": [
+    "walking"
+   ],
+   "category": "Rising searches for \"walking\"",
+   "news": []
+  },
+  {
+   "query": "tales of the walking dead",
+   "volume": 0,
+   "increase": 110,
+   "rise": "+110%",
+   "related": [
+    "walking"
+   ],
+   "category": "Rising searches for \"walking\"",
+   "news": []
+  },
+  {
+   "query": "lymphatic walking",
+   "volume": 0,
+   "increase": 100,
+   "rise": "+100%",
+   "related": [
+    "walking"
+   ],
+   "category": "Rising searches for \"walking\"",
+   "news": []
+  },
+  {
+   "query": "tkw walking pad",
+   "volume": 0,
+   "increase": 90,
+   "rise": "+90%",
+   "related": [
+    "walking"
+   ],
+   "category": "Rising searches for \"walking\"",
+   "news": []
+  },
+  {
+   "query": "what is lymphatic walking",
+   "volume": 0,
+   "increase": 90,
+   "rise": "+90%",
+   "related": [
+    "walking"
+   ],
+   "category": "Rising searches for \"walking\"",
+   "news": []
+  },
+  {
+   "query": "umay walking pad",
+   "volume": 0,
+   "increase": 80,
+   "rise": "+80%",
+   "related": [
+    "walking"
+   ],
+   "category": "Rising searches for \"walking\"",
+   "news": []
+  },
+  {
+   "query": "walking challenge",
+   "volume": 0,
+   "increase": 80,
+   "rise": "+80%",
+   "related": [
+    "walking"
+   ],
+   "category": "Rising searches for \"walking\"",
+   "news": []
+  },
+  {
+   "query": "ancheer walking pad",
+   "volume": 0,
+   "increase": 70,
+   "rise": "+70%",
+   "related": [
+    "walking"
+   ],
+   "category": "Rising searches for \"walking\"",
+   "news": []
+  },
+  {
+   "query": "chaoke walking pad",
+   "volume": 0,
+   "increase": 60,
+   "rise": "+60%",
+   "related": [
+    "walking"
+   ],
+   "category": "Rising searches for \"walking\"",
+   "news": []
+  },
+  {
+   "query": "deer run walking pad",
+   "volume": 0,
+   "increase": 60,
+   "rise": "+60%",
+   "related": [
+    "walking"
+   ],
+   "category": "Rising searches for \"walking\"",
    "news": []
   }
  ],
  "items": [
   {
-   "query": "restaurants open on new years eve",
-   "volume": 5000,
-   "increase": 100,
+   "query": "is chick fil a open on new year's day",
+   "volume": 50000,
+   "increase": 1000,
    "related": [
-    "what restaurants are open new years eve",
-    "is chick fil a open on new year's day",
+    "is mcdonalds open on new years day",
     "is mcdonald's open on new year's eve",
-    "mcdonalds new years eve hours"
+    "is canes open on new year's day",
+    "chick fil a open on new year's day",
+    "is mcdonalds open on new years eve",
+    "is chick-fil-a open on new year's day"
+   ],
+   "category": "Food and Drink",
+   "news": []
+  },
+  {
+   "query": "aldi",
+   "volume": 20000,
+   "increase": 200,
+   "related": [],
+   "category": "Food and Drink",
+   "news": []
+  },
+  {
+   "query": "trader joe's",
+   "volume": 20000,
+   "increase": 200,
+   "related": [],
+   "category": "Food and Drink",
+   "news": []
+  },
+  {
+   "query": "brie cheese recalled",
+   "volume": 10000,
+   "increase": 200,
+   "related": [
+    "nationwide cheese recall listeria"
+   ],
+   "category": "Food and Drink",
+   "news": []
+  },
+  {
+   "query": "is safeway open on new year's day",
+   "volume": 2000,
+   "increase": 75,
+   "related": [],
+   "category": "Food and Drink",
+   "news": []
+  },
+  {
+   "query": "is market basket open on new year's day",
+   "volume": 1000,
+   "increase": 50,
+   "related": [
+    "is hannaford open on new year's day"
+   ],
+   "category": "Food and Drink",
+   "news": []
+  },
+  {
+   "query": "cracker barrel all you can eat pancakes",
+   "volume": 2000,
+   "increase": 100,
+   "related": [],
+   "category": "Food and Drink",
+   "news": []
+  },
+  {
+   "query": "dunkin free coffee 2027",
+   "volume": 1000,
+   "increase": 75,
+   "related": [
+    "dunkin free coffee",
+    "dunkin free coffee code",
+    "dunkin code"
    ],
    "category": "Food and Drink",
    "news": []
@@ -381,17 +645,17 @@
    "news": []
   },
   {
-   "query": "kristen bell",
-   "volume": 2000,
-   "increase": 100,
+   "query": "appetizers for new years eve",
+   "volume": 500,
+   "increase": 50,
    "related": [],
    "category": "Food and Drink",
    "news": []
   },
   {
-   "query": "cracker barrel all you can eat pancakes",
-   "volume": 2000,
-   "increase": 100,
+   "query": "eric adams",
+   "volume": 200,
+   "increase": 75,
    "related": [],
    "category": "Food and Drink",
    "news": []
@@ -405,27 +669,39 @@
    "news": []
   },
   {
-   "query": "appetizers for new years eve",
-   "volume": 500,
-   "increase": 50,
-   "related": [],
-   "category": "Food and Drink",
+   "query": "adenovirus 2026",
+   "volume": 20000,
+   "increase": 100,
+   "related": [
+    "virus",
+    "the mystery virus of 2026"
+   ],
+   "category": "Health",
    "news": []
   },
   {
-   "query": "wendy's",
-   "volume": 2000,
-   "increase": 1000,
+   "query": "tobacco ban",
+   "volume": 5000,
+   "increase": 200,
    "related": [
-    "national bacon day"
+    "generational tobacco ban",
+    "tobacco"
    ],
-   "category": "Food and Drink",
+   "category": "Health",
+   "news": []
+  },
+  {
+   "query": "brooke valentine",
+   "volume": 10000,
+   "increase": 100,
+   "related": [],
+   "category": "Health",
    "news": []
   },
   {
    "query": "flu outbreak",
    "volume": 20000,
-   "increase": 800,
+   "increase": 700,
    "related": [
     "covid news today"
    ],
@@ -433,16 +709,18 @@
    "news": []
   },
   {
-   "query": "adenovirus 2026",
-   "volume": 50000,
+   "query": "prince harry",
+   "volume": 2000,
+   "increase": 300,
+   "related": [],
+   "category": "Health",
+   "news": []
+  },
+  {
+   "query": "food",
+   "volume": 2000,
    "increase": 100,
-   "related": [
-    "adenoviruses",
-    "mystery virus",
-    "adenovirus",
-    "virus",
-    "the mystery virus of 2026"
-   ],
+   "related": [],
    "category": "Health",
    "news": []
   },
@@ -455,29 +733,17 @@
    "news": []
   },
   {
-   "query": "health insurance",
-   "volume": 5000,
-   "increase": 75,
-   "related": [
-    "cleveland clinic anthem"
-   ],
+   "query": "bbc persian",
+   "volume": 200,
+   "increase": 50,
+   "related": [],
    "category": "Health",
    "news": []
   },
   {
-   "query": "busy philipps",
-   "volume": 5000,
-   "increase": 100,
-   "related": [
-    "brain"
-   ],
-   "category": "Health",
-   "news": []
-  },
-  {
-   "query": "bipartisan healthcare bill trump signed",
-   "volume": 5000,
-   "increase": 200,
+   "query": "emergency department",
+   "volume": 500,
+   "increase": 400,
    "related": [],
    "category": "Health",
    "news": []
@@ -486,6 +752,30 @@
    "query": "north carolina",
    "volume": 1000,
    "increase": 50,
+   "related": [],
+   "category": "Health",
+   "news": []
+  },
+  {
+   "query": "ken jeong",
+   "volume": 200,
+   "increase": 200,
+   "related": [],
+   "category": "Health",
+   "news": []
+  },
+  {
+   "query": "cleveland clinic anthem",
+   "volume": 200,
+   "increase": 50,
+   "related": [],
+   "category": "Health",
+   "news": []
+  },
+  {
+   "query": "jamie lee curtis",
+   "volume": 200,
+   "increase": 100,
    "related": [],
    "category": "Health",
    "news": []

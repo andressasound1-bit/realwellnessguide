@@ -48,7 +48,8 @@
   "Do Weighted Blankets Help with Anxiety? What the Science Says",
   "Clean Ingredient Breakfast Sausage: What to Look for and What to Skip",
   "Blood Donation: A Practical Guide to Giving and Safety",
-  "When I Have No Motivation to Do Anything: How to Move Forward"
+  "When I Have No Motivation to Do Anything: How to Move Forward",
+  "Tai Chi Walking: The Science of Mindful Movement for Better Balance"
  ],
  "photos": [
   "pb2067686",
@@ -98,7 +99,8 @@
   "pb7544821",
   "pb703904",
   "pb732297",
-  "pb6136425"
+  "pb6136425",
+  "pb2827317"
  ],
  "trends": [
   {
@@ -352,6 +354,14 @@
   {
    "q": "i have no motivation to do anything",
    "d": "2027-01-01"
+  },
+  {
+   "q": "does tai chi walking really work",
+   "d": "2027-01-02"
+  },
+  {
+   "q": "tai chi walking",
+   "d": "2027-01-02"
   }
  ]
 }
